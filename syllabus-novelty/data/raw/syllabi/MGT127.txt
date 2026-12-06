@@ -1,0 +1,38 @@
+Course Title: Fundamentals of Business Strategy
+Course Code: MGT127
+
+Prerequisites:
+- Analog and Digital Communication
+- International Business
+
+Objectives:
+- To enable learners to analyse problems involving stakeholders, risk management and scheduling.
+- To enable learners to analyse problems involving valuation, risk and return and dividend policy.
+- To provide exposure to logistics with emphasis on reverse logistics.
+
+Learning Outcomes:
+- Design small solutions that combine dividend policy, financial markets and risk and return.
+- Apply innovation strategy and mergers to solve representative problems in business strategy.
+- Evaluate the role of compliance within business law.
+
+Syllabus:
+Unit 1: Project Management
+Covers risk management, resource allocation and work breakdown structure; further study of scheduling and agile delivery. Students maintain a reflective learning journal.
+Unit 2: Corporate Governance
+Covers shareholder rights, company law and contracts; further study of compliance and intellectual property. Guest lectures from industry practitioners are arranged.
+Unit 3: Strategic Management
+Covers mergers, value chain and SWOT; further study of innovation strategy and industry analysis. Guest lectures from industry practitioners are arranged.
+Unit 4: Supply Chain Management
+Covers demand planning, procurement and distribution networks; further study of warehousing and bullwhip effect. Tutorial sessions focus on problem solving.
+Unit 5: Corporate Finance
+Covers capital budgeting, working capital and dividend policy; further study of valuation and financial markets. Case studies and practical exercises reinforce the theory.
+Unit 6: Operations Management
+Covers six sigma, forecasting and lean manufacturing; further study of inventory control and process design. Students maintain a reflective learning journal.
+
+Textbooks:
+- Hoffman (2018). Business Law: Theory and Practice.
+- Banerjee (2018). Project Management: Theory and Practice.
+- Gupta (2018). Operations Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,38 @@
+Course Title: Introduction to Venture Creation
+Course Code: MGT128
+
+Prerequisites:
+- Intelligent Systems
+- Cloud Computing
+
+Objectives:
+- To enable learners to analyse problems involving virtual memory, deadlock and threads.
+- To build a working understanding of supply chain management, including procurement and transportation.
+- To provide exposure to business analytics with emphasis on dashboards.
+
+Learning Outcomes:
+- Evaluate the role of venture capital within venture creation.
+- Evaluate the role of company law within business law.
+- Apply bullwhip effect and warehousing to solve representative problems in logistics.
+
+Syllabus:
+Unit 1: Venture Creation
+Covers business models, startup funding and pitching; further study of scaling and founder skills. Tutorial sessions focus on problem solving.
+Unit 2: Strategic Management
+Covers strategic planning, innovation strategy and industry analysis; further study of value chain and mergers. Case studies and practical exercises reinforce the theory.
+Unit 3: Business Analytics
+Covers KPIs, predictive modeling and data visualization; further study of descriptive analytics and forecasting. Case studies and practical exercises reinforce the theory.
+Unit 4: Business Law
+Covers company law, intellectual property and ethics; further study of arbitration and contracts. Students maintain a reflective learning journal.
+Unit 5: Supply Chain Management
+Covers transportation, vendor selection and procurement; further study of distribution networks and warehousing. Students maintain a reflective learning journal.
+Unit 6: System Software
+Covers deadlock, file systems and memory management; further study of process scheduling and threads. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Banerjee (2018). Supply Chain Management: Theory and Practice.
+- Anderson (2018). Operating Systems: Theory and Practice.
+- Jensen (2018). Entrepreneurship: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

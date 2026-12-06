@@ -1,0 +1,36 @@
+Course Title: Principles of Human Resource Management
+Course Code: MGT123
+
+Prerequisites:
+- Statistics
+- Operations Research
+
+Objectives:
+- To provide exposure to human resource management with emphasis on organizational culture.
+- To provide exposure to corporate finance with emphasis on dividend policy.
+- To enable learners to analyse problems involving scheduling, process design and inventory control.
+
+Learning Outcomes:
+- Apply customer analytics and dashboards to solve representative problems in business analytics.
+- Design small solutions that combine recruitment, leadership and team dynamics.
+- Evaluate the role of quality management within production systems.
+
+Syllabus:
+Unit 1: Operations Management
+Covers process design, lean manufacturing and scheduling; further study of six sigma and quality management. Students maintain a reflective learning journal.
+Unit 2: Organizational Behavior
+Covers compensation, motivation and team dynamics; further study of leadership and performance appraisal. Case studies and practical exercises reinforce the theory.
+Unit 3: Business Analytics
+Covers forecasting, dashboards and customer analytics; further study of KPIs and predictive modeling. Students maintain a reflective learning journal.
+Unit 4: Corporate Finance
+Covers financial markets, valuation and leverage; further study of capital budgeting and dividend policy. Students maintain a reflective learning journal.
+Unit 5: Communication Systems
+Covers error coding, noise and channel capacity; further study of PCM and modulation. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Jensen (2018). Communication Systems: Theory and Practice.
+- Dasgupta (2018). Human Resource Management: Theory and Practice.
+- Chen (2018). Corporate Finance: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

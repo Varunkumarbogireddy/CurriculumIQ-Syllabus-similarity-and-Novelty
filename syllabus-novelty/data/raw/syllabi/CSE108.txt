@@ -1,0 +1,36 @@
+Course Title: Introduction to Distributed Systems
+Course Code: CSE108
+
+Prerequisites:
+- Network Protocols
+- Signals and Systems
+
+Objectives:
+- To build a working understanding of language processors, including code generation and lexical analysis.
+- To enable learners to analyse problems involving normalization, SQL and relational model.
+- To enable learners to analyse problems involving routing, OSI model and DNS.
+
+Learning Outcomes:
+- Apply sorting and graphs to solve representative problems in algorithm design.
+- Apply SQL and ER diagrams to solve representative problems in data management.
+- Evaluate the role of intermediate code within language processors.
+
+Syllabus:
+Unit 1: Database Systems
+Covers SQL, relational model and transactions; further study of indexing and ER diagrams. Guest lectures from industry practitioners are arranged.
+Unit 2: Computer Networks
+Covers HTTP, congestion control and TCP; further study of switching and routing. Tutorial sessions focus on problem solving.
+Unit 3: Cloud Computing
+Covers microservices, replication and scalability; further study of virtualization and serverless. Case studies and practical exercises reinforce the theory.
+Unit 4: Language Processors
+Covers grammars, intermediate code and code generation; further study of lexical analysis and symbol tables. Students maintain a reflective learning journal.
+Unit 5: Data Structures and Algorithms
+Covers sorting, graphs and heaps; further study of greedy methods and trees. Students maintain a reflective learning journal.
+
+Textbooks:
+- Fischer (2018). Computer Networks: Theory and Practice.
+- Dasgupta (2018). Database Systems: Theory and Practice.
+- Gupta (2018). Data Structures and Algorithms: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

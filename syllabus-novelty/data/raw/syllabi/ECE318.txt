@@ -1,0 +1,34 @@
+Course Title: Applied Analog and Digital Communication
+Course Code: ECE318
+
+Prerequisites:
+- Matrix Theory
+- Marketing Management
+
+Objectives:
+- To provide exposure to signals and systems with emphasis on Z transform.
+- To enable learners to analyse problems involving handoff, propagation models and spectrum allocation.
+- To provide exposure to vlsi design with emphasis on fabrication.
+
+Learning Outcomes:
+- Apply Z transform and Laplace analysis to solve representative problems in signals and systems.
+- Design small solutions that combine bandwidth, channel capacity and error coding.
+- Evaluate the role of layout within integrated circuits.
+
+Syllabus:
+Unit 1: Mobile Communication
+Covers fading, cellular systems and handoff; further study of spectrum allocation and propagation models. Guest lectures from industry practitioners are arranged.
+Unit 2: Integrated Circuits
+Covers layout, timing analysis and CMOS; further study of fabrication and standard cells. Students maintain a reflective learning journal.
+Unit 3: Signal Analysis
+Covers Laplace analysis, frequency response and convolution; further study of Fourier transform and filters. Case studies and practical exercises reinforce the theory.
+Unit 4: Analog and Digital Communication
+Covers noise, modulation and AM FM; further study of multiplexing and bandwidth. Students maintain a reflective learning journal.
+
+Textbooks:
+- Anderson (2018). VLSI Design: Theory and Practice.
+- Jensen (2018). Communication Systems: Theory and Practice.
+- Hoffman (2018). Wireless Networks: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

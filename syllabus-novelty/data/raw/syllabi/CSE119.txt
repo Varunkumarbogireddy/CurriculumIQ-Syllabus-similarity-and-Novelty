@@ -1,0 +1,36 @@
+Course Title: Principles of Cyber Security
+Course Code: CSE119
+
+Prerequisites:
+- Entrepreneurship
+- Digital Signal Processing
+
+Objectives:
+- To enable learners to analyse problems involving process scheduling, file systems and threads.
+- To provide exposure to visual computing with emphasis on rasterization.
+- To provide exposure to information security with emphasis on firewalls.
+
+Learning Outcomes:
+- Evaluate the role of overfitting within statistical learning.
+- Evaluate the role of deadlock within operating systems.
+- Apply dynamic programming and graphs to solve representative problems in data structures and algorithms.
+
+Syllabus:
+Unit 1: Information Security
+Covers authentication, malware and intrusion detection; further study of public key and access control. Case studies and practical exercises reinforce the theory.
+Unit 2: Machine Learning
+Covers overfitting, regression and gradient descent; further study of feature engineering and neural networks. Case studies and practical exercises reinforce the theory.
+Unit 3: Algorithm Design
+Covers dynamic programming, trees and complexity analysis; further study of hashing and heaps. Case studies and practical exercises reinforce the theory.
+Unit 4: Computer Graphics
+Covers transformations, clipping and shading; further study of textures and rasterization. Students maintain a reflective learning journal.
+Unit 5: Operating Systems
+Covers process scheduling, memory management and file systems; further study of synchronization and deadlock. Students maintain a reflective learning journal.
+
+Textbooks:
+- Chen (2018). Machine Learning: Theory and Practice.
+- Anderson (2018). Operating Systems: Theory and Practice.
+- Gupta (2018). Data Structures and Algorithms: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

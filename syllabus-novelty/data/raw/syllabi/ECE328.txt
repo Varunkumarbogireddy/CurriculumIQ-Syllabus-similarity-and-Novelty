@@ -1,0 +1,36 @@
+Course Title: Applied Integrated Circuits
+Course Code: ECE328
+
+Prerequisites:
+- Marketing Management
+- Digital Electronics
+
+Objectives:
+- To enable learners to analyse problems involving noise, bandwidth and channel capacity.
+- To enable learners to analyse problems involving interrupts, sensor interfacing and timers.
+- To build a working understanding of integrated circuits, including synthesis and power dissipation.
+
+Learning Outcomes:
+- Evaluate the role of timing analysis within vlsi design.
+- Design small solutions that combine Bode plots, state space and root locus.
+- Evaluate the role of GPIO within embedded systems.
+
+Syllabus:
+Unit 1: Analog and Digital Communication
+Covers bandwidth, channel capacity and multiplexing; further study of modulation and error coding. Students maintain a reflective learning journal.
+Unit 2: Sensor Networks
+Covers LoRa, edge computing and sensors; further study of gateways and smart devices. Guest lectures from industry practitioners are arranged.
+Unit 3: Embedded Systems
+Covers timers, interrupts and RTOS; further study of sensor interfacing and microcontrollers. Students maintain a reflective learning journal.
+Unit 4: Control Systems
+Covers root locus, compensators and steady state error; further study of PID controllers and Bode plots. Tutorial sessions focus on problem solving.
+Unit 5: Integrated Circuits
+Covers CMOS, standard cells and fabrication; further study of Verilog and power dissipation. Students maintain a reflective learning journal.
+
+Textbooks:
+- Jensen (2018). Communication Systems: Theory and Practice.
+- Fischer (2018). Internet of Things: Theory and Practice.
+- Anderson (2018). VLSI Design: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

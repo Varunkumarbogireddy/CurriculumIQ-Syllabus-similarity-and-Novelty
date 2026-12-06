@@ -1,0 +1,38 @@
+Course Title: Introduction to Strategic Management
+Course Code: MGT130
+
+Prerequisites:
+- Corporate Governance
+- Integrated Circuits
+
+Objectives:
+- To build a working understanding of consumer marketing, including positioning and advertising.
+- To provide exposure to human resource management with emphasis on training.
+- To provide exposure to corporate governance with emphasis on shareholder rights.
+
+Learning Outcomes:
+- Apply distribution channels and branding to solve representative problems in marketing management.
+- Apply value chain and strategic planning to solve representative problems in strategic management.
+- Apply performance appraisal and motivation to solve representative problems in organizational behavior.
+
+Syllabus:
+Unit 1: Business Strategy
+Covers SWOT, innovation strategy and value chain; further study of strategic planning and competitive advantage. Tutorial sessions focus on problem solving.
+Unit 2: Business Law
+Covers shareholder rights, compliance and ethics; further study of regulation and contracts. Guest lectures from industry practitioners are arranged.
+Unit 3: Consumer Marketing
+Covers positioning, pricing strategy and market research; further study of distribution channels and consumer behavior. Case studies and practical exercises reinforce the theory.
+Unit 4: Organizational Behavior
+Covers compensation, motivation and training; further study of leadership and performance appraisal. Case studies and practical exercises reinforce the theory.
+Unit 5: Logistics
+Covers vendor selection, demand planning and procurement; further study of reverse logistics and warehousing. Guest lectures from industry practitioners are arranged.
+Unit 6: Project Management
+Covers critical path, work breakdown structure and stakeholders; further study of scheduling and resource allocation. Students maintain a reflective learning journal.
+
+Textbooks:
+- Dasgupta (2018). Human Resource Management: Theory and Practice.
+- Banerjee (2018). Project Management: Theory and Practice.
+- Hoffman (2018). Business Law: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

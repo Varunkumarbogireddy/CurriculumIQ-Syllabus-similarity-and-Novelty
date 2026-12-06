@@ -1,0 +1,36 @@
+Course Title: Applied Financial Management
+Course Code: MGT110
+
+Prerequisites:
+- Algebraic Structures
+- Data Driven Decisions
+
+Objectives:
+- To provide exposure to corporate governance with emphasis on regulation.
+- To build a working understanding of strategic management, including innovation strategy and value chain.
+- To build a working understanding of entrepreneurship, including scaling and venture capital.
+
+Learning Outcomes:
+- Design small solutions that combine inventory control, capacity planning and forecasting.
+- Apply shareholder rights and regulation to solve representative problems in corporate governance.
+- Design small solutions that combine startup funding, scaling and business models.
+
+Syllabus:
+Unit 1: Corporate Finance
+Covers risk and return, dividend policy and cost of capital; further study of valuation and working capital. Tutorial sessions focus on problem solving.
+Unit 2: Business Strategy
+Covers competitive advantage, innovation strategy and strategic planning; further study of value chain and mergers. Tutorial sessions focus on problem solving.
+Unit 3: Operations Management
+Covers scheduling, six sigma and process design; further study of capacity planning and quality management. Guest lectures from industry practitioners are arranged.
+Unit 4: Venture Creation
+Covers venture capital, founder skills and scaling; further study of pitching and market validation. Case studies and practical exercises reinforce the theory.
+Unit 5: Business Law
+Covers company law, ethics and compliance; further study of shareholder rights and regulation. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Gupta (2018). Operations Management: Theory and Practice.
+- Chen (2018). Strategic Management: Theory and Practice.
+- Chen (2018). Corporate Finance: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

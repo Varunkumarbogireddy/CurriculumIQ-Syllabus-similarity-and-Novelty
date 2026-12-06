@@ -1,0 +1,36 @@
+Course Title: Advanced Feedback Control
+Course Code: ECE102
+
+Prerequisites:
+- Business Law
+- Wireless Networks
+
+Objectives:
+- To build a working understanding of electromagnetic theory, including wave propagation and transmission lines.
+- To enable learners to analyse problems involving Bode plots, transfer functions and steady state error.
+- To enable learners to analyse problems involving RTOS, interrupts and firmware.
+
+Learning Outcomes:
+- Apply interrupts and timers to solve representative problems in microcontroller programming.
+- Design small solutions that combine wave propagation, Maxwell equations and waveguides.
+- Design small solutions that combine bandwidth, multiplexing and noise.
+
+Syllabus:
+Unit 1: Control Systems
+Covers Bode plots, stability criteria and state space; further study of root locus and compensators. Case studies and practical exercises reinforce the theory.
+Unit 2: Communication Systems
+Covers multiplexing, error coding and noise; further study of channel capacity and bandwidth. Guest lectures from industry practitioners are arranged.
+Unit 3: Fields and Waves
+Covers Maxwell equations, antennas and polarization; further study of boundary conditions and waveguides. Case studies and practical exercises reinforce the theory.
+Unit 4: Electronic Devices
+Covers transistors, biasing and oscillators; further study of frequency response of amplifiers and operational amplifiers. Students maintain a reflective learning journal.
+Unit 5: Microcontroller Programming
+Covers RTOS, firmware and interrupts; further study of serial communication and microcontrollers. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Anderson (2018). Control Systems: Theory and Practice.
+- Dasgupta (2018). Analog Circuits: Theory and Practice.
+- Iyer (2018). Embedded Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

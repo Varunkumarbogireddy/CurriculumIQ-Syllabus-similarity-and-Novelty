@@ -1,0 +1,38 @@
+Course Title: Principles of Statistics
+Course Code: MAT121
+
+Prerequisites:
+- Software Development Methods
+- Analog and Digital Communication
+
+Objectives:
+- To provide exposure to statistics with emphasis on sampling.
+- To provide exposure to probability theory with emphasis on Markov chains.
+- To enable learners to analyse problems involving continuity proofs, completeness and uniform convergence.
+
+Learning Outcomes:
+- Apply hypothesis testing and sampling to solve representative problems in statistical inference.
+- Apply Bayes rule and conditional probability to solve representative problems in random processes.
+- Apply completeness and metric spaces to solve representative problems in mathematical analysis.
+
+Syllabus:
+Unit 1: Scientific Computing
+Covers error analysis, iterative solvers and stability; further study of numerical integration and finite differences. Tutorial sessions focus on problem solving.
+Unit 2: Mathematical Analysis
+Covers uniform convergence, completeness and sequences; further study of metric spaces and measure. Case studies and practical exercises reinforce the theory.
+Unit 3: Probability Theory
+Covers moments, central limit theorem and conditional probability; further study of expectation and Markov chains. Students maintain a reflective learning journal.
+Unit 4: Statistics
+Covers hypothesis testing, confidence intervals and nonparametric tests; further study of sampling and p values. Case studies and practical exercises reinforce the theory.
+Unit 5: Abstract Algebra
+Covers subgroups, fields and rings; further study of homomorphisms and groups. Case studies and practical exercises reinforce the theory.
+Unit 6: Cryptographic Mathematics
+Covers modular arithmetic, primes and Diophantine equations; further study of congruences and Euler function. Students maintain a reflective learning journal.
+
+Textbooks:
+- Anderson (2018). Statistics: Theory and Practice.
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

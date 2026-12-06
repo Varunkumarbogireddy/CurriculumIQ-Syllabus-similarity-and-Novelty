@@ -1,0 +1,36 @@
+Course Title: Fundamentals of International Business
+Course Code: MGT103
+
+Prerequisites:
+- Dynamical Systems
+- Software Engineering
+
+Objectives:
+- To enable learners to analyse problems involving demand planning, vendor selection and bullwhip effect.
+- To enable learners to analyse problems involving training, team dynamics and compensation.
+- To enable learners to analyse problems involving regulation, compliance and intellectual property.
+
+Learning Outcomes:
+- Design small solutions that combine lean canvas, venture capital and business models.
+- Apply recruitment and organizational culture to solve representative problems in organizational behavior.
+- Design small solutions that combine foreign investment, cultural differences and cross border strategy.
+
+Syllabus:
+Unit 1: Global Trade
+Covers trade policy, export import and exchange rates; further study of cross border strategy and globalization. Tutorial sessions focus on problem solving.
+Unit 2: Logistics
+Covers distribution networks, demand planning and warehousing; further study of procurement and vendor selection. Students maintain a reflective learning journal.
+Unit 3: Organizational Behavior
+Covers leadership, organizational culture and recruitment; further study of performance appraisal and compensation. Students maintain a reflective learning journal.
+Unit 4: Entrepreneurship
+Covers pitching, business models and market validation; further study of lean canvas and startup funding. Tutorial sessions focus on problem solving.
+Unit 5: Business Law
+Covers compliance, contracts and intellectual property; further study of regulation and company law. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Jensen (2018). Entrepreneurship: Theory and Practice.
+- Chen (2018). International Business: Theory and Practice.
+- Banerjee (2018). Supply Chain Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

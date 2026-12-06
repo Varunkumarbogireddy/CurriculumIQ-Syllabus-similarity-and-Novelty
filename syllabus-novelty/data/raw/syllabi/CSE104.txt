@@ -1,0 +1,36 @@
+Course Title: Applied Software Development Methods
+Course Code: CSE104
+
+Prerequisites:
+- Cryptographic Mathematics
+- Artificial Intelligence
+
+Objectives:
+- To provide exposure to statistical learning with emphasis on decision trees.
+- To provide exposure to algorithm design with emphasis on graphs.
+- To provide exposure to software development methods with emphasis on UML.
+
+Learning Outcomes:
+- Design small solutions that combine cross validation, overfitting and regression.
+- Apply syntax trees and symbol tables to solve representative problems in compiler design.
+- Evaluate the role of version control within software engineering.
+
+Syllabus:
+Unit 1: Statistical Learning
+Covers cross validation, neural networks and classification; further study of gradient descent and regression. Case studies and practical exercises reinforce the theory.
+Unit 2: System Software
+Covers paging, virtual memory and threads; further study of synchronization and file systems. Case studies and practical exercises reinforce the theory.
+Unit 3: Compiler Design
+Covers syntax trees, grammars and parsing; further study of optimization passes and code generation. Guest lectures from industry practitioners are arranged.
+Unit 4: Software Development Methods
+Covers requirements, project estimation and design patterns; further study of version control and UML. Tutorial sessions focus on problem solving.
+Unit 5: Algorithm Design
+Covers heaps, graphs and trees; further study of greedy methods and hashing. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Chen (2018). Machine Learning: Theory and Practice.
+- Anderson (2018). Operating Systems: Theory and Practice.
+- Gupta (2018). Data Structures and Algorithms: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

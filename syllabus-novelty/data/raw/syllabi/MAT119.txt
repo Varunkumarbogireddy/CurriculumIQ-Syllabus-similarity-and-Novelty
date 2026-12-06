@@ -1,0 +1,38 @@
+Course Title: Principles of Mathematical Analysis
+Course Code: MAT119
+
+Prerequisites:
+- Distributed Systems
+- Internet of Things
+
+Objectives:
+- To enable learners to analyse problems involving Riemann integral, metric spaces and uniform convergence.
+- To enable learners to analyse problems involving centrality, shortest paths and matching.
+- To provide exposure to digital signal processing with emphasis on multirate processing.
+
+Learning Outcomes:
+- Design small solutions that combine central limit theorem, Bayes rule and distributions.
+- Design small solutions that combine Lagrange multipliers, simplex and sensitivity analysis.
+- Apply rank and linear maps to solve representative problems in matrix theory.
+
+Syllabus:
+Unit 1: Matrix Theory
+Covers rank, eigenvalues and matrix decomposition; further study of orthogonality and determinants. Students maintain a reflective learning journal.
+Unit 2: Optimization
+Covers integer programming, sensitivity analysis and Lagrange multipliers; further study of linear programming and convexity. Guest lectures from industry practitioners are arranged.
+Unit 3: Mathematical Analysis
+Covers sequences, metric spaces and compactness; further study of uniform convergence and continuity proofs. Students maintain a reflective learning journal.
+Unit 4: Network Science
+Covers spanning trees, matching and centrality; further study of random graphs and shortest paths. Case studies and practical exercises reinforce the theory.
+Unit 5: Probability Theory
+Covers Bayes rule, random variables and expectation; further study of central limit theorem and distributions. Students maintain a reflective learning journal.
+Unit 6: DSP Algorithms
+Covers spectral analysis, IIR filters and adaptive filters; further study of multirate processing and windowing. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Chen (2018). Graph Theory: Theory and Practice.
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Iyer (2018). Real Analysis: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

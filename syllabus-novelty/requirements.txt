@@ -1,0 +1,23 @@
+# core (needed to train and run everything)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.3
+pypdf>=4.0
+python-docx>=1.1
+# app / API
+streamlit>=1.35
+plotly>=5.20
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+# recommended (the code falls back gracefully when these are missing)
+sentence-transformers>=2.7   # semantic embeddings (else TF-IDF+LSA fallback is used)
+xgboost>=2.0                 # extra boosted model in the comparison
+lightgbm>=4.3
+shap>=0.45                   # SHAP explanations (else permutation/occlusion fallback)
+optuna>=3.6                  # Bayesian hyper-parameter optimisation
+pytest>=8.0

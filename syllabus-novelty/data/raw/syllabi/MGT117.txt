@@ -1,0 +1,36 @@
+Course Title: Fundamentals of Corporate Finance
+Course Code: MGT117
+
+Prerequisites:
+- Compiler Design
+- Signal Analysis
+
+Objectives:
+- To enable learners to analyse problems involving dividend policy, financial markets and working capital.
+- To provide exposure to supply chain management with emphasis on vendor selection.
+- To provide exposure to marketing management with emphasis on consumer behavior.
+
+Learning Outcomes:
+- Design small solutions that combine dividend policy, financial markets and valuation.
+- Apply segmentation and market research to solve representative problems in marketing management.
+- Apply value chain and strategic planning to solve representative problems in strategic management.
+
+Syllabus:
+Unit 1: International Business
+Covers foreign investment, globalization and cross border strategy; further study of tariffs and trade policy. Tutorial sessions focus on problem solving.
+Unit 2: Logistics
+Covers distribution networks, demand planning and reverse logistics; further study of bullwhip effect and transportation. Tutorial sessions focus on problem solving.
+Unit 3: Corporate Finance
+Covers cost of capital, leverage and working capital; further study of valuation and risk and return. Tutorial sessions focus on problem solving.
+Unit 4: Consumer Marketing
+Covers positioning, distribution channels and branding; further study of advertising and segmentation. Tutorial sessions focus on problem solving.
+Unit 5: Business Strategy
+Covers corporate strategy, mergers and SWOT; further study of value chain and industry analysis. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Banerjee (2018). Supply Chain Management: Theory and Practice.
+- Chen (2018). Strategic Management: Theory and Practice.
+- Chen (2018). Corporate Finance: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

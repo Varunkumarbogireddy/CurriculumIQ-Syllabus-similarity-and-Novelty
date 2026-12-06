@@ -1,0 +1,34 @@
+Course Title: Applied Discrete Mathematics
+Course Code: MAT311
+
+Prerequisites:
+- Scientific Computing
+- Consumer Marketing
+
+Objectives:
+- To provide exposure to combinatorics with emphasis on recurrences.
+- To provide exposure to probability theory with emphasis on expectation.
+- To provide exposure to graph theory with emphasis on spanning trees.
+
+Learning Outcomes:
+- Apply distributions and random variables to solve representative problems in probability theory.
+- Apply coloring and random graphs to solve representative problems in network science.
+- Evaluate the role of logic within combinatorics.
+
+Syllabus:
+Unit 1: Discrete Mathematics
+Covers sets, generating functions and counting; further study of recurrences and logic. Guest lectures from industry practitioners are arranged.
+Unit 2: Scientific Computing
+Covers iterative solvers, stability and least squares; further study of error analysis and root finding. Guest lectures from industry practitioners are arranged.
+Unit 3: Graph Theory
+Covers connectivity, coloring and centrality; further study of shortest paths and spanning trees. Tutorial sessions focus on problem solving.
+Unit 4: Random Processes
+Covers moments, expectation and Bayes rule; further study of random variables and conditional probability. Students maintain a reflective learning journal.
+
+Textbooks:
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Iyer (2018). Numerical Methods: Theory and Practice.
+- Anderson (2018). Discrete Mathematics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

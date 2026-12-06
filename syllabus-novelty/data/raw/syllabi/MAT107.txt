@@ -1,0 +1,38 @@
+Course Title: Fundamentals of Random Processes
+Course Code: MAT107
+
+Prerequisites:
+- Database Systems
+- Probability Theory
+
+Objectives:
+- To provide exposure to probability theory with emphasis on distributions.
+- To provide exposure to graph theory with emphasis on centrality.
+- To provide exposure to numerical methods with emphasis on root finding.
+
+Learning Outcomes:
+- Design small solutions that combine random graphs, planar graphs and connectivity.
+- Apply least squares and finite differences to solve representative problems in numerical methods.
+- Apply quadratic residues and Diophantine equations to solve representative problems in cryptographic mathematics.
+
+Syllabus:
+Unit 1: Network Science
+Covers matching, planar graphs and connectivity; further study of spanning trees and shortest paths. Case studies and practical exercises reinforce the theory.
+Unit 2: Random Processes
+Covers distributions, conditional probability and moments; further study of central limit theorem and Markov chains. Guest lectures from industry practitioners are arranged.
+Unit 3: Linear Algebra
+Covers matrix decomposition, rank and vector spaces; further study of determinants and eigenvalues. Tutorial sessions focus on problem solving.
+Unit 4: Number Theory
+Covers Diophantine equations, RSA and Euler function; further study of modular arithmetic and congruences. Case studies and practical exercises reinforce the theory.
+Unit 5: Calculus
+Covers derivatives, limits and multivariable functions; further study of series and continuity. Case studies and practical exercises reinforce the theory.
+Unit 6: Scientific Computing
+Covers interpolation, numerical integration and finite differences; further study of least squares and error analysis. Students maintain a reflective learning journal.
+
+Textbooks:
+- Anderson (2018). Number Theory: Theory and Practice.
+- Chen (2018). Graph Theory: Theory and Practice.
+- Hoffman (2018). Calculus: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

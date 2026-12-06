@@ -1,0 +1,36 @@
+Course Title: Fundamentals of Matrix Theory
+Course Code: MAT127
+
+Prerequisites:
+- Electromagnetic Theory
+- Corporate Governance
+
+Objectives:
+- To provide exposure to linear algebra with emphasis on vector spaces.
+- To enable learners to analyse problems involving random variables, distributions and central limit theorem.
+- To build a working understanding of calculus, including continuity and series.
+
+Learning Outcomes:
+- Evaluate the role of generating functions within discrete mathematics.
+- Design small solutions that combine multivariable functions, series and limits.
+- Evaluate the role of compactness within real analysis.
+
+Syllabus:
+Unit 1: Random Processes
+Covers distributions, Markov chains and conditional probability; further study of central limit theorem and moments. Guest lectures from industry practitioners are arranged.
+Unit 2: Mathematical Analysis
+Covers compactness, uniform convergence and continuity proofs; further study of measure and Riemann integral. Guest lectures from industry practitioners are arranged.
+Unit 3: Discrete Mathematics
+Covers recurrences, induction and relations; further study of logic and permutations. Students maintain a reflective learning journal.
+Unit 4: Matrix Theory
+Covers determinants, vector spaces and eigenvalues; further study of orthogonality and matrix decomposition. Case studies and practical exercises reinforce the theory.
+Unit 5: Differential and Integral Calculus
+Covers derivatives, continuity and integration; further study of Taylor expansion and limits. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Anderson (2018). Linear Algebra: Theory and Practice.
+- Anderson (2018). Discrete Mathematics: Theory and Practice.
+- Iyer (2018). Real Analysis: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

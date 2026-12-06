@@ -1,0 +1,36 @@
+Course Title: Applied Cryptographic Mathematics
+Course Code: MAT104
+
+Prerequisites:
+- International Business
+- Analog Circuits
+
+Objectives:
+- To enable learners to analyse problems involving Euler function, factorization and quadratic residues.
+- To provide exposure to random processes with emphasis on expectation.
+- To provide exposure to real analysis with emphasis on compactness.
+
+Learning Outcomes:
+- Evaluate the role of moments within probability theory.
+- Evaluate the role of metric spaces within mathematical analysis.
+- Design small solutions that combine rank, orthogonality and vector spaces.
+
+Syllabus:
+Unit 1: Linear Algebra
+Covers vectors, eigenvalues and determinants; further study of vector spaces and orthogonality. Tutorial sessions focus on problem solving.
+Unit 2: Random Processes
+Covers Markov chains, expectation and distributions; further study of Bayes rule and random variables. Case studies and practical exercises reinforce the theory.
+Unit 3: Numerical Methods
+Covers stability, root finding and interpolation; further study of iterative solvers and finite differences. Guest lectures from industry practitioners are arranged.
+Unit 4: Number Theory
+Covers Diophantine equations, modular arithmetic and RSA; further study of Euler function and primes. Tutorial sessions focus on problem solving.
+Unit 5: Real Analysis
+Covers compactness, Riemann integral and metric spaces; further study of measure and sequences. Students maintain a reflective learning journal.
+
+Textbooks:
+- Iyer (2018). Real Analysis: Theory and Practice.
+- Iyer (2018). Numerical Methods: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

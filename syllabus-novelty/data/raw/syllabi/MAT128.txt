@@ -1,0 +1,36 @@
+Course Title: Fundamentals of Numerical Methods
+Course Code: MAT128
+
+Prerequisites:
+- Compiler Design
+- Computer Graphics
+
+Objectives:
+- To build a working understanding of calculus, including series and multivariable functions.
+- To enable learners to analyse problems involving finite differences, root finding and least squares.
+- To enable learners to analyse problems involving random graphs, shortest paths and centrality.
+
+Learning Outcomes:
+- Apply matching and coloring to solve representative problems in graph theory.
+- Evaluate the role of limits within differential and integral calculus.
+- Apply convexity and network flows to solve representative problems in optimization.
+
+Syllabus:
+Unit 1: Cryptographic Mathematics
+Covers congruences, Euler function and Diophantine equations; further study of quadratic residues and RSA. Tutorial sessions focus on problem solving.
+Unit 2: Operations Research
+Covers convexity, sensitivity analysis and Lagrange multipliers; further study of linear programming and network flows. Tutorial sessions focus on problem solving.
+Unit 3: Numerical Methods
+Covers root finding, iterative solvers and least squares; further study of error analysis and stability. Guest lectures from industry practitioners are arranged.
+Unit 4: Graph Theory
+Covers centrality, shortest paths and connectivity; further study of spanning trees and planar graphs. Guest lectures from industry practitioners are arranged.
+Unit 5: Differential and Integral Calculus
+Covers multivariable functions, series and Taylor expansion; further study of integration and continuity. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Chen (2018). Graph Theory: Theory and Practice.
+- Iyer (2018). Numerical Methods: Theory and Practice.
+- Hoffman (2018). Calculus: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

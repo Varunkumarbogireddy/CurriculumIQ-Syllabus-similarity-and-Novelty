@@ -1,0 +1,36 @@
+Course Title: Introduction to Algorithm Design
+Course Code: CSE319
+
+Prerequisites:
+- Real Analysis
+- Corporate Finance
+
+Objectives:
+- To provide exposure to cyber security with emphasis on intrusion detection.
+- To provide exposure to data structures and algorithms with emphasis on hashing.
+- To provide exposure to electromagnetic theory with emphasis on transmission lines.
+
+Learning Outcomes:
+- Evaluate the role of Poynting vector within fields and waves.
+- Design small solutions that combine public key, malware and authentication.
+- Evaluate the role of graphs within algorithm design.
+
+Syllabus:
+Unit 1: Cyber Security
+Covers cryptography, access control and intrusion detection; further study of public key and malware. Students maintain a reflective learning journal.
+Unit 2: Electromagnetic Theory
+Covers Poynting vector, transmission lines and wave propagation; further study of polarization and Maxwell equations. Tutorial sessions focus on problem solving.
+Unit 3: Algorithm Design
+Covers hashing, heaps and greedy methods; further study of graphs and sorting. Students maintain a reflective learning journal.
+Unit 4: Visual Computing
+Covers shading, rasterization and animation; further study of clipping and ray tracing. Guest lectures from industry practitioners are arranged.
+Unit 5: Linear Algebra
+Covers determinants, rank and linear maps; further study of orthogonality and vectors. Students maintain a reflective learning journal.
+
+Textbooks:
+- Iyer (2018). Electromagnetic Theory: Theory and Practice.
+- Fischer (2018). Information Security: Theory and Practice.
+- Hoffman (2018). Computer Graphics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

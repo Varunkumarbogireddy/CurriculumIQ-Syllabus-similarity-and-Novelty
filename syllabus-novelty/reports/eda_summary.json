@@ -1,0 +1,61 @@
+{
+  "n_courses": 160,
+  "missing_sections": 0,
+  "mean_tokens": 152.94375,
+  "length_outliers": 0,
+  "class_balance": {
+    "Low": 1499,
+    "Medium": 1458,
+    "High": 308
+  },
+  "top_terms_by_dept": {
+    "CSE": [
+      "study",
+      "theory",
+      "learn",
+      "problem",
+      "practice",
+      "system",
+      "design",
+      "network",
+      "software",
+      "control"
+    ],
+    "ECE": [
+      "study",
+      "theory",
+      "system",
+      "problem",
+      "practice",
+      "learn",
+      "design",
+      "communic",
+      "digital",
+      "power"
+    ],
+    "MAT": [
+      "theory",
+      "study",
+      "problem",
+      "practice",
+      "analysi",
+      "learn",
+      "linear",
+      "solv",
+      "mathematic",
+      "network"
+    ],
+    "MGT": [
+      "manage",
+      "study",
+      "theory",
+      "problem",
+      "busi",
+      "practice",
+      "learn",
+      "market",
+      "strategy",
+      "industry"
+    ]
+  }
+}

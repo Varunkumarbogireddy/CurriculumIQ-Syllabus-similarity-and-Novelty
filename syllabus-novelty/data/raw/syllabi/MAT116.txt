@@ -1,0 +1,38 @@
+Course Title: Advanced Production Systems
+Course Code: MAT116
+
+Prerequisites:
+- Cryptographic Mathematics
+- Operating Systems
+
+Objectives:
+- To enable learners to analyse problems involving Laplace transform, phase portraits and existence theorems.
+- To enable learners to analyse problems involving scheduling, forecasting and process design.
+- To provide exposure to graph theory with emphasis on spanning trees.
+
+Learning Outcomes:
+- Apply primes and Diophantine equations to solve representative problems in cryptographic mathematics.
+- Apply forecasting and quality management to solve representative problems in production systems.
+- Evaluate the role of modules within algebraic structures.
+
+Syllabus:
+Unit 1: Algebraic Structures
+Covers subgroups, polynomials and homomorphisms; further study of rings and Galois theory. Guest lectures from industry practitioners are arranged.
+Unit 2: Combinatorics
+Covers induction, logic and permutations; further study of recurrences and counting. Students maintain a reflective learning journal.
+Unit 3: Network Science
+Covers centrality, shortest paths and coloring; further study of connectivity and random graphs. Guest lectures from industry practitioners are arranged.
+Unit 4: Differential Equations
+Covers Laplace transform, existence theorems and boundary value problems; further study of phase portraits and stability. Guest lectures from industry practitioners are arranged.
+Unit 5: Cryptographic Mathematics
+Covers factorization, RSA and primes; further study of Euler function and congruences. Tutorial sessions focus on problem solving.
+Unit 6: Operations Management
+Covers inventory control, process design and quality management; further study of six sigma and capacity planning. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Gupta (2018). Operations Management: Theory and Practice.
+- Chen (2018). Differential Equations: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Applied Optimization
+Course Code: MAT111
+
+Prerequisites:
+- Operations Management
+- Analog and Digital Communication
+
+Objectives:
+- To build a working understanding of signals and systems, including Z transform and sampling.
+- To provide exposure to calculus with emphasis on integration.
+- To enable learners to analyse problems involving linear maps, vectors and vector spaces.
+
+Learning Outcomes:
+- Evaluate the role of integration within calculus.
+- Design small solutions that combine convolution, Fourier transform and sampling.
+- Design small solutions that combine orthogonality, vector spaces and rank.
+
+Syllabus:
+Unit 1: Optimization
+Covers simplex, Lagrange multipliers and network flows; further study of duality and sensitivity analysis. Case studies and practical exercises reinforce the theory.
+Unit 2: Calculus
+Covers integration, series and multivariable functions; further study of partial derivatives and Taylor expansion. Students maintain a reflective learning journal.
+Unit 3: Matrix Theory
+Covers vector spaces, eigenvalues and matrix decomposition; further study of determinants and orthogonality. Students maintain a reflective learning journal.
+Unit 4: Differential Equations
+Covers phase portraits, partial differential equations and boundary value problems; further study of Fourier series and existence theorems. Case studies and practical exercises reinforce the theory.
+Unit 5: Signals and Systems
+Covers frequency response, Z transform and Fourier transform; further study of LTI systems and Laplace analysis. Students maintain a reflective learning journal.
+
+Textbooks:
+- Chen (2018). Differential Equations: Theory and Practice.
+- Evans (2018). Optimization: Theory and Practice.
+- Hoffman (2018). Calculus: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

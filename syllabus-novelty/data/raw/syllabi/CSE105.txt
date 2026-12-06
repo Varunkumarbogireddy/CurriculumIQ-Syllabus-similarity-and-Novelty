@@ -1,0 +1,36 @@
+Course Title: Introduction to Software Engineering
+Course Code: CSE105
+
+Prerequisites:
+- Operations Research
+- Analog and Digital Communication
+
+Objectives:
+- To build a working understanding of software development methods, including version control and UML.
+- To provide exposure to text analytics with emphasis on machine translation.
+- To enable learners to analyse problems involving consensus, virtualization and containers.
+
+Learning Outcomes:
+- Evaluate the role of SQL within data management.
+- Evaluate the role of scalability within distributed systems.
+- Design small solutions that combine language models, embeddings and parsing.
+
+Syllabus:
+Unit 1: Database Systems
+Covers query optimization, relational model and transactions; further study of ER diagrams and concurrency control. Tutorial sessions focus on problem solving.
+Unit 2: Distributed Systems
+Covers containers, scalability and microservices; further study of consensus and load balancing. Tutorial sessions focus on problem solving.
+Unit 3: Compiler Design
+Covers optimization passes, lexical analysis and code generation; further study of grammars and syntax trees. Tutorial sessions focus on problem solving.
+Unit 4: Text Analytics
+Covers named entities, tokenization and parsing; further study of machine translation and embeddings. Tutorial sessions focus on problem solving.
+Unit 5: Software Development Methods
+Covers UML, testing and agile; further study of design patterns and project estimation. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Dasgupta (2018). Database Systems: Theory and Practice.
+- Hoffman (2018). Software Engineering: Theory and Practice.
+- Gupta (2018). Compiler Design: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

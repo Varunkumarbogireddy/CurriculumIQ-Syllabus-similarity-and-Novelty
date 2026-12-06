@@ -1,0 +1,38 @@
+Course Title: Principles of Machine Learning
+Course Code: CSE330
+
+Prerequisites:
+- Integrated Circuits
+- Software Engineering
+
+Objectives:
+- To provide exposure to statistical learning with emphasis on overfitting.
+- To provide exposure to intelligent systems with emphasis on reasoning.
+- To enable learners to analyse problems involving scalability, serverless and virtualization.
+
+Learning Outcomes:
+- Design small solutions that combine DNS, OSI model and congestion control.
+- Evaluate the role of containers within distributed systems.
+- Evaluate the role of search strategies within intelligent systems.
+
+Syllabus:
+Unit 1: Cloud Computing
+Covers load balancing, consensus and scalability; further study of serverless and replication. Tutorial sessions focus on problem solving.
+Unit 2: Software Development Methods
+Covers version control, requirements and maintenance; further study of testing and project estimation. Case studies and practical exercises reinforce the theory.
+Unit 3: Computer Networks
+Covers DNS, routing and congestion control; further study of OSI model and HTTP. Students maintain a reflective learning journal.
+Unit 4: Intelligent Systems
+Covers logic, reasoning and constraint satisfaction; further study of planning and search strategies. Students maintain a reflective learning journal.
+Unit 5: Language Processors
+Covers optimization passes, symbol tables and lexical analysis; further study of intermediate code and grammars. Case studies and practical exercises reinforce the theory.
+Unit 6: Machine Learning
+Covers decision trees, classification and neural networks; further study of regression and cross validation. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Chen (2018). Machine Learning: Theory and Practice.
+- Jensen (2018). Artificial Intelligence: Theory and Practice.
+- Gupta (2018). Compiler Design: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,38 @@
+Course Title: Introduction to Calculus
+Course Code: MAT109
+
+Prerequisites:
+- Sensor Networks
+- Accounting Principles
+
+Objectives:
+- To enable learners to analyse problems involving continuity proofs, completeness and measure.
+- To build a working understanding of matrix theory, including rank and vector spaces.
+- To enable learners to analyse problems involving root finding, least squares and error analysis.
+
+Learning Outcomes:
+- Design small solutions that combine simplex, Lagrange multipliers and integer programming.
+- Evaluate the role of Bayes rule within random processes.
+- Apply matrix decomposition and linear maps to solve representative problems in matrix theory.
+
+Syllabus:
+Unit 1: Matrix Theory
+Covers matrix decomposition, orthogonality and linear maps; further study of rank and vector spaces. Tutorial sessions focus on problem solving.
+Unit 2: Mathematical Analysis
+Covers metric spaces, sequences and Riemann integral; further study of continuity proofs and completeness. Students maintain a reflective learning journal.
+Unit 3: Calculus
+Covers multivariable functions, continuity and Taylor expansion; further study of integration and limits. Guest lectures from industry practitioners are arranged.
+Unit 4: Scientific Computing
+Covers least squares, interpolation and finite differences; further study of error analysis and root finding. Guest lectures from industry practitioners are arranged.
+Unit 5: Optimization
+Covers convexity, linear programming and sensitivity analysis; further study of simplex and network flows. Students maintain a reflective learning journal.
+Unit 6: Random Processes
+Covers distributions, Bayes rule and conditional probability; further study of random variables and central limit theorem. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Evans (2018). Optimization: Theory and Practice.
+- Iyer (2018). Real Analysis: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

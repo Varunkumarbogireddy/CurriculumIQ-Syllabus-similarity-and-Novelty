@@ -1,0 +1,38 @@
+Course Title: Advanced Corporate Finance
+Course Code: MGT126
+
+Prerequisites:
+- Information Security
+- Machine Learning
+
+Objectives:
+- To build a working understanding of strategic management, including corporate strategy and strategic planning.
+- To enable learners to analyse problems involving performance appraisal, training and compensation.
+- To provide exposure to program delivery with emphasis on critical path.
+
+Learning Outcomes:
+- Apply innovation strategy and SWOT to solve representative problems in business strategy.
+- Apply risk management and scheduling to solve representative problems in program delivery.
+- Apply positioning and advertising to solve representative problems in marketing management.
+
+Syllabus:
+Unit 1: Human Resource Management
+Covers leadership, recruitment and performance appraisal; further study of organizational culture and training. Students maintain a reflective learning journal.
+Unit 2: Business Strategy
+Covers mergers, SWOT and strategic planning; further study of value chain and competitive advantage. Guest lectures from industry practitioners are arranged.
+Unit 3: Project Management
+Covers risk management, resource allocation and scheduling; further study of work breakdown structure and stakeholders. Students maintain a reflective learning journal.
+Unit 4: Corporate Finance
+Covers cost of capital, valuation and capital budgeting; further study of working capital and financial markets. Tutorial sessions focus on problem solving.
+Unit 5: Consumer Marketing
+Covers consumer behavior, advertising and positioning; further study of pricing strategy and distribution channels. Students maintain a reflective learning journal.
+Unit 6: Data Driven Decisions
+Covers KPIs, dashboards and forecasting; further study of data visualization and predictive modeling. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Dasgupta (2018). Human Resource Management: Theory and Practice.
+- Chen (2018). Strategic Management: Theory and Practice.
+- Dasgupta (2018). Marketing Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Principles of Global Trade
+Course Code: MAT102
+
+Prerequisites:
+- Corporate Governance
+- Database Systems
+
+Objectives:
+- To build a working understanding of international business, including exchange rates and foreign investment.
+- To provide exposure to cryptographic mathematics with emphasis on factorization.
+- To build a working understanding of differential equations, including boundary value problems and stability.
+
+Learning Outcomes:
+- Evaluate the role of Euler function within number theory.
+- Design small solutions that combine export import, cultural differences and globalization.
+- Apply phase portraits and ordinary differential equations to solve representative problems in differential equations.
+
+Syllabus:
+Unit 1: Dynamical Systems
+Covers boundary value problems, ordinary differential equations and phase portraits; further study of partial differential equations and stability. Tutorial sessions focus on problem solving.
+Unit 2: Statistics
+Covers nonparametric tests, p values and estimation; further study of hypothesis testing and ANOVA. Students maintain a reflective learning journal.
+Unit 3: Differential and Integral Calculus
+Covers Taylor expansion, integration and derivatives; further study of series and limits. Tutorial sessions focus on problem solving.
+Unit 4: Number Theory
+Covers Euler function, modular arithmetic and congruences; further study of factorization and primes. Case studies and practical exercises reinforce the theory.
+Unit 5: International Business
+Covers trade policy, globalization and tariffs; further study of export import and cross border strategy. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Anderson (2018). Number Theory: Theory and Practice.
+- Chen (2018). International Business: Theory and Practice.
+- Hoffman (2018). Calculus: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

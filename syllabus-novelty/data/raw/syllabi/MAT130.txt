@@ -1,0 +1,38 @@
+Course Title: Fundamentals of Abstract Algebra
+Course Code: MAT130
+
+Prerequisites:
+- Network Protocols
+- Financial Accounting
+
+Objectives:
+- To build a working understanding of cryptographic mathematics, including RSA and primes.
+- To enable learners to analyse problems involving fields, rings and polynomials.
+- To enable learners to analyse problems involving nonparametric tests, p values and sampling.
+
+Learning Outcomes:
+- Evaluate the role of groups within abstract algebra.
+- Apply sampling and ANOVA to solve representative problems in statistical inference.
+- Design small solutions that combine finite differences, iterative solvers and error analysis.
+
+Syllabus:
+Unit 1: Algebraic Structures
+Covers homomorphisms, subgroups and groups; further study of polynomials and Galois theory. Students maintain a reflective learning journal.
+Unit 2: Number Theory
+Covers factorization, quadratic residues and modular arithmetic; further study of RSA and Euler function. Tutorial sessions focus on problem solving.
+Unit 3: Statistical Inference
+Covers nonparametric tests, ANOVA and confidence intervals; further study of sampling and p values. Guest lectures from industry practitioners are arranged.
+Unit 4: Optimization
+Covers linear programming, sensitivity analysis and Lagrange multipliers; further study of convexity and network flows. Tutorial sessions focus on problem solving.
+Unit 5: Numerical Methods
+Covers stability, root finding and numerical integration; further study of finite differences and interpolation. Guest lectures from industry practitioners are arranged.
+Unit 6: Matrix Theory
+Covers orthogonality, determinants and vectors; further study of linear maps and rank. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Banerjee (2018). Abstract Algebra: Theory and Practice.
+- Anderson (2018). Statistics: Theory and Practice.
+- Iyer (2018). Numerical Methods: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

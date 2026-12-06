@@ -1,0 +1,36 @@
+Course Title: Advanced Compiler Design
+Course Code: CSE117
+
+Prerequisites:
+- Statistics
+- Program Delivery
+
+Objectives:
+- To build a working understanding of visual computing, including ray tracing and rendering pipeline.
+- To provide exposure to intelligent systems with emphasis on planning.
+- To build a working understanding of information security, including public key and authentication.
+
+Learning Outcomes:
+- Design small solutions that combine rasterization, textures and rendering pipeline.
+- Apply intrusion detection and access control to solve representative problems in cyber security.
+- Evaluate the role of heuristics within intelligent systems.
+
+Syllabus:
+Unit 1: Language Processors
+Covers grammars, parsing and syntax trees; further study of code generation and intermediate code. Guest lectures from industry practitioners are arranged.
+Unit 2: Artificial Intelligence
+Covers planning, logic and agents; further study of knowledge representation and reasoning. Tutorial sessions focus on problem solving.
+Unit 3: Information Security
+Covers intrusion detection, access control and risk assessment; further study of authentication and malware. Students maintain a reflective learning journal.
+Unit 4: Visual Computing
+Covers ray tracing, shading and clipping; further study of rasterization and animation. Case studies and practical exercises reinforce the theory.
+Unit 5: Data Structures and Algorithms
+Covers dynamic programming, sorting and graphs; further study of heaps and greedy methods. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Gupta (2018). Data Structures and Algorithms: Theory and Practice.
+- Jensen (2018). Artificial Intelligence: Theory and Practice.
+- Hoffman (2018). Computer Graphics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,38 @@
+Course Title: Principles of Statistics
+Course Code: MAT129
+
+Prerequisites:
+- Integrated Circuits
+- Financial Accounting
+
+Objectives:
+- To provide exposure to abstract algebra with emphasis on fields.
+- To enable learners to analyse problems involving completeness, uniform convergence and compactness.
+- To provide exposure to statistics with emphasis on estimation.
+
+Learning Outcomes:
+- Design small solutions that combine finite differences, least squares and stability.
+- Design small solutions that combine confidence intervals, hypothesis testing and regression analysis.
+- Design small solutions that combine matrix decomposition, vectors and orthogonality.
+
+Syllabus:
+Unit 1: Statistics
+Covers estimation, ANOVA and sampling; further study of regression analysis and hypothesis testing. Students maintain a reflective learning journal.
+Unit 2: Combinatorics
+Covers counting, relations and permutations; further study of induction and sets. Students maintain a reflective learning journal.
+Unit 3: Linear Algebra
+Covers orthogonality, matrix decomposition and vector spaces; further study of determinants and eigenvalues. Guest lectures from industry practitioners are arranged.
+Unit 4: Scientific Computing
+Covers error analysis, root finding and iterative solvers; further study of numerical integration and stability. Tutorial sessions focus on problem solving.
+Unit 5: Real Analysis
+Covers continuity proofs, measure and sequences; further study of completeness and uniform convergence. Guest lectures from industry practitioners are arranged.
+Unit 6: Abstract Algebra
+Covers modules, homomorphisms and Galois theory; further study of polynomials and groups. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Iyer (2018). Real Analysis: Theory and Practice.
+- Anderson (2018). Linear Algebra: Theory and Practice.
+- Anderson (2018). Discrete Mathematics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

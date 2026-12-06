@@ -1,0 +1,38 @@
+Course Title: Applied Visual Computing
+Course Code: CSE102
+
+Prerequisites:
+- Scientific Computing
+- Project Management
+
+Objectives:
+- To provide exposure to language processors with emphasis on code generation.
+- To build a working understanding of distributed systems, including replication and virtualization.
+- To provide exposure to visual computing with emphasis on transformations.
+
+Learning Outcomes:
+- Evaluate the role of neural networks within machine learning.
+- Design small solutions that combine symbol tables, optimization passes and parsing.
+- Design small solutions that combine concurrency control, query optimization and normalization.
+
+Syllabus:
+Unit 1: Distributed Systems
+Covers containers, serverless and virtualization; further study of replication and microservices. Case studies and practical exercises reinforce the theory.
+Unit 2: Visual Computing
+Covers transformations, animation and textures; further study of rendering pipeline and ray tracing. Students maintain a reflective learning journal.
+Unit 3: Database Systems
+Covers ER diagrams, indexing and query optimization; further study of SQL and transactions. Tutorial sessions focus on problem solving.
+Unit 4: Language Processors
+Covers grammars, syntax trees and lexical analysis; further study of intermediate code and parsing. Tutorial sessions focus on problem solving.
+Unit 5: Statistical Learning
+Covers gradient descent, decision trees and overfitting; further study of regression and feature engineering. Case studies and practical exercises reinforce the theory.
+Unit 6: Analog Circuits
+Covers oscillators, amplifiers and transistors; further study of diodes and biasing. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Dasgupta (2018). Analog Circuits: Theory and Practice.
+- Chen (2018). Machine Learning: Theory and Practice.
+- Iyer (2018). Cloud Computing: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Fundamentals of Integrated Circuits
+Course Code: ECE315
+
+Prerequisites:
+- Visual Computing
+- Organizational Behavior
+
+Objectives:
+- To enable learners to analyse problems involving multirate processing, adaptive filters and FIR filters.
+- To enable learners to analyse problems involving timing analysis, synthesis and standard cells.
+- To build a working understanding of cyber security, including access control and intrusion detection.
+
+Learning Outcomes:
+- Design small solutions that combine telemetry, low power protocols and smart devices.
+- Apply multirate processing and FFT to solve representative problems in digital signal processing.
+- Apply access control and public key to solve representative problems in information security.
+
+Syllabus:
+Unit 1: DSP Algorithms
+Covers spectral analysis, adaptive filters and FIR filters; further study of FFT and quantization. Tutorial sessions focus on problem solving.
+Unit 2: Software Development Methods
+Covers UML, requirements and testing; further study of maintenance and agile. Tutorial sessions focus on problem solving.
+Unit 3: Sensor Networks
+Covers edge computing, LoRa and sensors; further study of telemetry and MQTT. Tutorial sessions focus on problem solving.
+Unit 4: Information Security
+Covers cryptography, intrusion detection and malware; further study of public key and access control. Guest lectures from industry practitioners are arranged.
+Unit 5: Integrated Circuits
+Covers timing analysis, synthesis and fabrication; further study of Verilog and CMOS. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Anderson (2018). VLSI Design: Theory and Practice.
+- Fischer (2018). Internet of Things: Theory and Practice.
+- Chen (2018). Digital Signal Processing: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

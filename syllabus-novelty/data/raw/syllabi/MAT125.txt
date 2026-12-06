@@ -1,0 +1,36 @@
+Course Title: Advanced Operations Research
+Course Code: MAT125
+
+Prerequisites:
+- Intelligent Systems
+- Visual Computing
+
+Objectives:
+- To build a working understanding of cryptographic mathematics, including quadratic residues and factorization.
+- To provide exposure to combinatorics with emphasis on recurrences.
+- To provide exposure to optimization with emphasis on sensitivity analysis.
+
+Learning Outcomes:
+- Evaluate the role of Euler function within cryptographic mathematics.
+- Apply Taylor expansion and series to solve representative problems in calculus.
+- Design small solutions that combine Lagrange multipliers, linear programming and duality.
+
+Syllabus:
+Unit 1: Optimization
+Covers network flows, integer programming and Lagrange multipliers; further study of simplex and duality. Guest lectures from industry practitioners are arranged.
+Unit 2: Discrete Mathematics
+Covers sets, induction and permutations; further study of recurrences and logic. Guest lectures from industry practitioners are arranged.
+Unit 3: Differential and Integral Calculus
+Covers Taylor expansion, integration and series; further study of derivatives and multivariable functions. Case studies and practical exercises reinforce the theory.
+Unit 4: Algebraic Structures
+Covers modules, subgroups and polynomials; further study of groups and homomorphisms. Case studies and practical exercises reinforce the theory.
+Unit 5: Cryptographic Mathematics
+Covers factorization, quadratic residues and Diophantine equations; further study of congruences and Euler function. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Banerjee (2018). Abstract Algebra: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+- Hoffman (2018). Calculus: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

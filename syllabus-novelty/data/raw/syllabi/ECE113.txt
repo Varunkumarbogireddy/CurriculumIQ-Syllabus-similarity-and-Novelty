@@ -1,0 +1,38 @@
+Course Title: Advanced Analog and Digital Communication
+Course Code: ECE113
+
+Prerequisites:
+- Project Management
+- Accounting Principles
+
+Objectives:
+- To provide exposure to sensor networks with emphasis on low power protocols.
+- To provide exposure to dsp algorithms with emphasis on quantization.
+- To provide exposure to mobile communication with emphasis on propagation models.
+
+Learning Outcomes:
+- Apply serial communication and interrupts to solve representative problems in microcontroller programming.
+- Apply PCM and noise to solve representative problems in analog and digital communication.
+- Design small solutions that combine edge computing, low power protocols and gateways.
+
+Syllabus:
+Unit 1: Digital Signal Processing
+Covers multirate processing, FIR filters and quantization; further study of spectral analysis and adaptive filters. Case studies and practical exercises reinforce the theory.
+Unit 2: Sensor Networks
+Covers sensors, MQTT and edge computing; further study of gateways and low power protocols. Students maintain a reflective learning journal.
+Unit 3: Analog and Digital Communication
+Covers noise, AM FM and multiplexing; further study of modulation and error coding. Guest lectures from industry practitioners are arranged.
+Unit 4: Embedded Systems
+Covers RTOS, GPIO and serial communication; further study of interrupts and timers. Case studies and practical exercises reinforce the theory.
+Unit 5: Wireless Networks
+Covers 5G, handoff and fading; further study of propagation models and MIMO. Case studies and practical exercises reinforce the theory.
+Unit 6: Feedback Control
+Covers state space, steady state error and compensators; further study of root locus and PID controllers. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Hoffman (2018). Wireless Networks: Theory and Practice.
+- Iyer (2018). Embedded Systems: Theory and Practice.
+- Jensen (2018). Communication Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

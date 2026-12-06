@@ -1,0 +1,38 @@
+Course Title: Applied Business Strategy
+Course Code: MGT124
+
+Prerequisites:
+- Statistical Inference
+- Financial Accounting
+
+Objectives:
+- To provide exposure to operations management with emphasis on inventory control.
+- To build a working understanding of marketing management, including segmentation and advertising.
+- To provide exposure to corporate governance with emphasis on shareholder rights.
+
+Learning Outcomes:
+- Apply corporate strategy and competitive advantage to solve representative problems in business strategy.
+- Evaluate the role of distribution channels within consumer marketing.
+- Apply reverse logistics and distribution networks to solve representative problems in logistics.
+
+Syllabus:
+Unit 1: Business Law
+Covers company law, regulation and arbitration; further study of ethics and contracts. Students maintain a reflective learning journal.
+Unit 2: Supply Chain Management
+Covers transportation, reverse logistics and procurement; further study of vendor selection and distribution networks. Tutorial sessions focus on problem solving.
+Unit 3: Strategic Management
+Covers innovation strategy, strategic planning and mergers; further study of industry analysis and competitive advantage. Tutorial sessions focus on problem solving.
+Unit 4: Marketing Management
+Covers market research, advertising and pricing strategy; further study of consumer behavior and branding. Guest lectures from industry practitioners are arranged.
+Unit 5: Production Systems
+Covers process design, inventory control and lean manufacturing; further study of forecasting and six sigma. Students maintain a reflective learning journal.
+Unit 6: Human Resource Management
+Covers training, team dynamics and performance appraisal; further study of motivation and organizational culture. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Banerjee (2018). Supply Chain Management: Theory and Practice.
+- Hoffman (2018). Business Law: Theory and Practice.
+- Dasgupta (2018). Human Resource Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

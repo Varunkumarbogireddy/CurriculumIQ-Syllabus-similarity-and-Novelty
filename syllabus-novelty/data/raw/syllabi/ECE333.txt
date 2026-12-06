@@ -1,0 +1,36 @@
+Course Title: Applied Mathematical Analysis
+Course Code: ECE333
+
+Prerequisites:
+- Financial Accounting
+- Distributed Systems
+
+Objectives:
+- To build a working understanding of real analysis, including completeness and metric spaces.
+- To provide exposure to control systems with emphasis on root locus.
+- To provide exposure to digital logic design with emphasis on state machines.
+
+Learning Outcomes:
+- Design small solutions that combine combinational circuits, flip flops and Boolean algebra.
+- Evaluate the role of stability criteria within feedback control.
+- Design small solutions that combine bandwidth, AM FM and error coding.
+
+Syllabus:
+Unit 1: Financial Accounting
+Covers ledgers, balance sheet and income statement; further study of journal entries and depreciation. Tutorial sessions focus on problem solving.
+Unit 2: Digital Logic Design
+Covers registers, combinational circuits and multiplexers; further study of Karnaugh maps and counters. Guest lectures from industry practitioners are arranged.
+Unit 3: Communication Systems
+Covers error coding, multiplexing and PCM; further study of modulation and noise. Guest lectures from industry practitioners are arranged.
+Unit 4: Feedback Control
+Covers steady state error, state space and transfer functions; further study of compensators and Bode plots. Tutorial sessions focus on problem solving.
+Unit 5: Real Analysis
+Covers completeness, sequences and uniform convergence; further study of compactness and continuity proofs. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Anderson (2018). Control Systems: Theory and Practice.
+- Banerjee (2018). Financial Accounting: Theory and Practice.
+- Iyer (2018). Digital Logic Design: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

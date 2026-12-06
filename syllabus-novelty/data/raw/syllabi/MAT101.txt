@@ -1,0 +1,36 @@
+Course Title: Advanced Network Science
+Course Code: MAT101
+
+Prerequisites:
+- Distributed Systems
+- Business Law
+
+Objectives:
+- To enable learners to analyse problems involving consensus, replication and scalability.
+- To provide exposure to cryptographic mathematics with emphasis on modular arithmetic.
+- To enable learners to analyse problems involving connectivity, coloring and spanning trees.
+
+Learning Outcomes:
+- Apply microservices and serverless to solve representative problems in cloud computing.
+- Design small solutions that combine p values, estimation and confidence intervals.
+- Evaluate the role of primes within number theory.
+
+Syllabus:
+Unit 1: Statistics
+Covers ANOVA, p values and hypothesis testing; further study of estimation and sampling. Case studies and practical exercises reinforce the theory.
+Unit 2: Cryptographic Mathematics
+Covers primes, Diophantine equations and factorization; further study of RSA and congruences. Tutorial sessions focus on problem solving.
+Unit 3: Algebraic Structures
+Covers Galois theory, fields and subgroups; further study of homomorphisms and groups. Guest lectures from industry practitioners are arranged.
+Unit 4: Graph Theory
+Covers matching, planar graphs and connectivity; further study of shortest paths and random graphs. Students maintain a reflective learning journal.
+Unit 5: Distributed Systems
+Covers consensus, virtualization and scalability; further study of microservices and containers. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Anderson (2018). Statistics: Theory and Practice.
+- Iyer (2018). Cloud Computing: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Principles of Cloud Computing
+Course Code: CSE127
+
+Prerequisites:
+- Differential Equations
+- Entrepreneurship
+
+Objectives:
+- To enable learners to analyse problems involving relational model, SQL and transactions.
+- To provide exposure to statistical learning with emphasis on overfitting.
+- To enable learners to analyse problems involving UML, maintenance and requirements.
+
+Learning Outcomes:
+- Design small solutions that combine UML, testing and maintenance.
+- Apply relational model and transactions to solve representative problems in data management.
+- Design small solutions that combine overfitting, neural networks and regression.
+
+Syllabus:
+Unit 1: Database Systems
+Covers transactions, query optimization and indexing; further study of relational model and ER diagrams. Guest lectures from industry practitioners are arranged.
+Unit 2: Machine Learning
+Covers regression, gradient descent and overfitting; further study of decision trees and classification. Case studies and practical exercises reinforce the theory.
+Unit 3: Software Development Methods
+Covers maintenance, UML and agile; further study of project estimation and testing. Students maintain a reflective learning journal.
+Unit 4: Cloud Computing
+Covers containers, consensus and microservices; further study of virtualization and scalability. Guest lectures from industry practitioners are arranged.
+Unit 5: Network Protocols
+Covers TCP, congestion control and switching; further study of OSI model and routing. Students maintain a reflective learning journal.
+
+Textbooks:
+- Dasgupta (2018). Database Systems: Theory and Practice.
+- Iyer (2018). Cloud Computing: Theory and Practice.
+- Fischer (2018). Computer Networks: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Principles of Mathematical Analysis
+Course Code: MAT339
+
+Prerequisites:
+- Power Electronics
+- Integrated Circuits
+
+Objectives:
+- To build a working understanding of calculus, including integration and derivatives.
+- To build a working understanding of real analysis, including sequences and measure.
+- To enable learners to analyse problems involving Markov chains, random variables and expectation.
+
+Learning Outcomes:
+- Apply compactness and uniform convergence to solve representative problems in real analysis.
+- Evaluate the role of derivatives within calculus.
+- Design small solutions that combine linear maps, vectors and vector spaces.
+
+Syllabus:
+Unit 1: Probability Theory
+Covers Bayes rule, random variables and conditional probability; further study of Markov chains and central limit theorem. Guest lectures from industry practitioners are arranged.
+Unit 2: Real Analysis
+Covers completeness, measure and sequences; further study of Riemann integral and metric spaces. Guest lectures from industry practitioners are arranged.
+Unit 3: Data Driven Decisions
+Covers data visualization, dashboards and predictive modeling; further study of A/B testing and forecasting. Tutorial sessions focus on problem solving.
+Unit 4: Matrix Theory
+Covers vector spaces, eigenvalues and vectors; further study of orthogonality and determinants. Students maintain a reflective learning journal.
+Unit 5: Differential and Integral Calculus
+Covers derivatives, series and limits; further study of partial derivatives and Taylor expansion. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Anderson (2018). Business Analytics: Theory and Practice.
+- Iyer (2018). Real Analysis: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

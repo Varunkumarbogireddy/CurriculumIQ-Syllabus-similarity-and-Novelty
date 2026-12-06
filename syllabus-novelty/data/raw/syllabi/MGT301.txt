@@ -1,0 +1,38 @@
+Course Title: Fundamentals of Entrepreneurship
+Course Code: MGT301
+
+Prerequisites:
+- Logistics
+- Microcontroller Programming
+
+Objectives:
+- To enable learners to analyse problems involving paging, process scheduling and virtual memory.
+- To enable learners to analyse problems involving mergers, industry analysis and strategic planning.
+- To build a working understanding of entrepreneurship, including pitching and venture capital.
+
+Learning Outcomes:
+- Evaluate the role of scaling within venture creation.
+- Design small solutions that combine shareholder rights, regulation and ethics.
+- Design small solutions that combine customer analytics, forecasting and KPIs.
+
+Syllabus:
+Unit 1: Entrepreneurship
+Covers business models, market validation and scaling; further study of startup funding and founder skills. Students maintain a reflective learning journal.
+Unit 2: Business Strategy
+Covers strategic planning, competitive advantage and SWOT; further study of value chain and innovation strategy. Students maintain a reflective learning journal.
+Unit 3: Business Analytics
+Covers descriptive analytics, customer analytics and KPIs; further study of data visualization and forecasting. Tutorial sessions focus on problem solving.
+Unit 4: Business Law
+Covers intellectual property, compliance and regulation; further study of ethics and contracts. Guest lectures from industry practitioners are arranged.
+Unit 5: Distributed Systems
+Covers load balancing, serverless and replication; further study of consensus and containers. Guest lectures from industry practitioners are arranged.
+Unit 6: System Software
+Covers threads, memory management and synchronization; further study of file systems and process scheduling. Students maintain a reflective learning journal.
+
+Textbooks:
+- Jensen (2018). Entrepreneurship: Theory and Practice.
+- Anderson (2018). Business Analytics: Theory and Practice.
+- Iyer (2018). Cloud Computing: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

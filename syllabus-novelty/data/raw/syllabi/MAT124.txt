@@ -1,0 +1,36 @@
+Course Title: Principles of Statistical Inference
+Course Code: MAT124
+
+Prerequisites:
+- Number Theory
+- Corporate Governance
+
+Objectives:
+- To build a working understanding of linear algebra, including eigenvalues and linear maps.
+- To build a working understanding of operations research, including simplex and linear programming.
+- To provide exposure to statistics with emphasis on ANOVA.
+
+Learning Outcomes:
+- Design small solutions that combine linear maps, matrix decomposition and vectors.
+- Evaluate the role of permutations within discrete mathematics.
+- Design small solutions that combine estimation, regression analysis and confidence intervals.
+
+Syllabus:
+Unit 1: Operations Research
+Covers network flows, sensitivity analysis and simplex; further study of integer programming and convexity. Students maintain a reflective learning journal.
+Unit 2: Combinatorics
+Covers induction, permutations and counting; further study of recurrences and logic. Guest lectures from industry practitioners are arranged.
+Unit 3: Statistical Inference
+Covers ANOVA, nonparametric tests and sampling; further study of estimation and p values. Tutorial sessions focus on problem solving.
+Unit 4: Real Analysis
+Covers completeness, sequences and Riemann integral; further study of continuity proofs and compactness. Guest lectures from industry practitioners are arranged.
+Unit 5: Matrix Theory
+Covers orthogonality, vectors and determinants; further study of eigenvalues and rank. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Anderson (2018). Statistics: Theory and Practice.
+- Anderson (2018). Discrete Mathematics: Theory and Practice.
+- Evans (2018). Optimization: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

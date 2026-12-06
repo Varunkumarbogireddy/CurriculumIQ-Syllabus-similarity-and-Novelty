@@ -1,0 +1,36 @@
+Course Title: Fundamentals of Calculus
+Course Code: MAT126
+
+Prerequisites:
+- Statistical Inference
+- Algorithm Design
+
+Objectives:
+- To enable learners to analyse problems involving Lagrange multipliers, convexity and duality.
+- To provide exposure to abstract algebra with emphasis on polynomials.
+- To provide exposure to matrix theory with emphasis on orthogonality.
+
+Learning Outcomes:
+- Apply limits and Taylor expansion to solve representative problems in differential and integral calculus.
+- Apply matching and centrality to solve representative problems in graph theory.
+- Apply vectors and eigenvalues to solve representative problems in matrix theory.
+
+Syllabus:
+Unit 1: Algebraic Structures
+Covers groups, fields and polynomials; further study of modules and Galois theory. Tutorial sessions focus on problem solving.
+Unit 2: Graph Theory
+Covers connectivity, matching and coloring; further study of spanning trees and shortest paths. Students maintain a reflective learning journal.
+Unit 3: Operations Research
+Covers sensitivity analysis, integer programming and network flows; further study of simplex and linear programming. Case studies and practical exercises reinforce the theory.
+Unit 4: Matrix Theory
+Covers orthogonality, eigenvalues and vectors; further study of determinants and linear maps. Case studies and practical exercises reinforce the theory.
+Unit 5: Differential and Integral Calculus
+Covers continuity, partial derivatives and limits; further study of Taylor expansion and series. Students maintain a reflective learning journal.
+
+Textbooks:
+- Banerjee (2018). Abstract Algebra: Theory and Practice.
+- Hoffman (2018). Calculus: Theory and Practice.
+- Chen (2018). Graph Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

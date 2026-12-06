@@ -1,0 +1,11 @@
+model,macro_f1_mean,balanced_acc_mean,roc_auc_ovr_mean,macro_f1_std,balanced_acc_std,roc_auc_ovr_std
+"Gradient Boosting (tuned, random)",0.9047,0.8932,0.9456,0.0657,0.0706,0.0405
+Random Forest,0.8987,0.8923,0.9428,0.0647,0.0721,0.0371
+"Random Forest (tuned, grid)",0.8987,0.8923,0.9428,0.0647,0.0721,0.0371
+Gradient Boosting,0.8961,0.8931,0.9449,0.0582,0.0667,0.0413
+Stacking (LR+RF+GB),0.8908,0.8862,0.9433,0.0557,0.0656,0.0378
+Logistic Regression,0.8508,0.8363,0.9397,0.0683,0.0769,0.034
+SVM (RBF),0.8256,0.8167,0.9284,0.0806,0.0803,0.0375
+MLP,0.8227,0.8096,0.9349,0.0589,0.0636,0.02
+Baseline: Embedding cosine,0.6573,0.7281,0.791,0.1191,0.0988,0.0739
+Baseline: TF-IDF cosine,0.6405,0.7189,0.7892,0.1129,0.0951,0.0671

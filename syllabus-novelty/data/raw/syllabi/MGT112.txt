@@ -1,0 +1,38 @@
+Course Title: Advanced Business Analytics
+Course Code: MGT112
+
+Prerequisites:
+- Business Law
+- Energy Conversion
+
+Objectives:
+- To build a working understanding of accounting principles, including auditing basics and ledgers.
+- To enable learners to analyse problems involving forecasting, KPIs and customer analytics.
+- To provide exposure to logistics with emphasis on warehousing.
+
+Learning Outcomes:
+- Design small solutions that combine competitive advantage, SWOT and innovation strategy.
+- Evaluate the role of KPIs within business analytics.
+- Evaluate the role of resource allocation within program delivery.
+
+Syllabus:
+Unit 1: Financial Accounting
+Covers depreciation, balance sheet and auditing basics; further study of cash flow and ledgers. Guest lectures from industry practitioners are arranged.
+Unit 2: Program Delivery
+Covers resource allocation, budgeting and work breakdown structure; further study of risk management and agile delivery. Case studies and practical exercises reinforce the theory.
+Unit 3: Logistics
+Covers bullwhip effect, distribution networks and transportation; further study of procurement and warehousing. Students maintain a reflective learning journal.
+Unit 4: Strategic Management
+Covers value chain, SWOT and mergers; further study of competitive advantage and industry analysis. Tutorial sessions focus on problem solving.
+Unit 5: Data Driven Decisions
+Covers KPIs, descriptive analytics and data visualization; further study of dashboards and A/B testing. Case studies and practical exercises reinforce the theory.
+Unit 6: Human Resource Management
+Covers leadership, recruitment and compensation; further study of performance appraisal and training. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Banerjee (2018). Project Management: Theory and Practice.
+- Anderson (2018). Business Analytics: Theory and Practice.
+- Dasgupta (2018). Human Resource Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

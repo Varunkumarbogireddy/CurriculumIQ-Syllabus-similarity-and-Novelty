@@ -1,0 +1,36 @@
+Course Title: Applied Control Systems
+Course Code: ECE310
+
+Prerequisites:
+- Global Trade
+- Linear Algebra
+
+Objectives:
+- To provide exposure to digital electronics with emphasis on registers.
+- To enable learners to analyse problems involving OSI model, congestion control and TCP.
+- To enable learners to analyse problems involving Bode plots, stability criteria and steady state error.
+
+Learning Outcomes:
+- Evaluate the role of fabrication within vlsi design.
+- Evaluate the role of TCP within network protocols.
+- Apply flip flops and counters to solve representative problems in digital logic design.
+
+Syllabus:
+Unit 1: Feedback Control
+Covers steady state error, state space and root locus; further study of Bode plots and compensators. Students maintain a reflective learning journal.
+Unit 2: Computer Networks
+Covers OSI model, congestion control and switching; further study of DNS and HTTP. Case studies and practical exercises reinforce the theory.
+Unit 3: Digital Logic Design
+Covers state machines, Boolean algebra and combinational circuits; further study of Karnaugh maps and flip flops. Students maintain a reflective learning journal.
+Unit 4: Strategic Management
+Covers corporate strategy, mergers and industry analysis; further study of strategic planning and innovation strategy. Tutorial sessions focus on problem solving.
+Unit 5: Integrated Circuits
+Covers layout, timing analysis and standard cells; further study of CMOS and Verilog. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Anderson (2018). Control Systems: Theory and Practice.
+- Anderson (2018). VLSI Design: Theory and Practice.
+- Fischer (2018). Computer Networks: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

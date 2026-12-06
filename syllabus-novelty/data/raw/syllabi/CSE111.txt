@@ -1,0 +1,36 @@
+Course Title: Advanced Computer Graphics
+Course Code: CSE111
+
+Prerequisites:
+- Information Security
+- Mobile Communication
+
+Objectives:
+- To enable learners to analyse problems involving ray tracing, shading and textures.
+- To provide exposure to statistical learning with emphasis on cross validation.
+- To provide exposure to software engineering with emphasis on agile.
+
+Learning Outcomes:
+- Design small solutions that combine overfitting, classification and feature engineering.
+- Apply rasterization and rendering pipeline to solve representative problems in computer graphics.
+- Design small solutions that combine HTTP, DNS and IP addressing.
+
+Syllabus:
+Unit 1: Text Analytics
+Covers tokenization, parsing and named entities; further study of sentiment and language models. Tutorial sessions focus on problem solving.
+Unit 2: Visual Computing
+Covers ray tracing, rendering pipeline and clipping; further study of animation and shading. Case studies and practical exercises reinforce the theory.
+Unit 3: Network Protocols
+Covers TCP, IP addressing and congestion control; further study of DNS and HTTP. Guest lectures from industry practitioners are arranged.
+Unit 4: Software Development Methods
+Covers design patterns, version control and UML; further study of agile and maintenance. Tutorial sessions focus on problem solving.
+Unit 5: Statistical Learning
+Covers overfitting, decision trees and neural networks; further study of cross validation and regression. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Hoffman (2018). Software Engineering: Theory and Practice.
+- Fischer (2018). Natural Language Processing: Theory and Practice.
+- Hoffman (2018). Computer Graphics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

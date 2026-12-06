@@ -1,0 +1,36 @@
+Course Title: Applied Sensor Networks
+Course Code: ECE124
+
+Prerequisites:
+- Mobile Communication
+- Graph Theory
+
+Objectives:
+- To build a working understanding of internet of things, including smart devices and sensors.
+- To enable learners to analyse problems involving thyristors, inverters and rectifiers.
+- To enable learners to analyse problems involving root locus, state space and PID controllers.
+
+Learning Outcomes:
+- Evaluate the role of PWM within energy conversion.
+- Apply steady state error and transfer functions to solve representative problems in control systems.
+- Evaluate the role of AM FM within communication systems.
+
+Syllabus:
+Unit 1: Control Systems
+Covers root locus, state space and Bode plots; further study of steady state error and stability criteria. Guest lectures from industry practitioners are arranged.
+Unit 2: Analog and Digital Communication
+Covers channel capacity, modulation and AM FM; further study of bandwidth and error coding. Case studies and practical exercises reinforce the theory.
+Unit 3: Sensor Networks
+Covers edge computing, telemetry and LoRa; further study of sensors and low power protocols. Case studies and practical exercises reinforce the theory.
+Unit 4: Energy Conversion
+Covers motor drives, inverters and rectifiers; further study of harmonics and thyristors. Tutorial sessions focus on problem solving.
+Unit 5: Signals and Systems
+Covers LTI systems, Laplace analysis and frequency response; further study of convolution and sampling. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Fischer (2018). Internet of Things: Theory and Practice.
+- Jensen (2018). Communication Systems: Theory and Practice.
+- Anderson (2018). Control Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

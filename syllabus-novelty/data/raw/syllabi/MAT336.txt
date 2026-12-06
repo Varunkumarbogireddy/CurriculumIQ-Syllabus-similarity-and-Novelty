@@ -1,0 +1,36 @@
+Course Title: Introduction to Network Science
+Course Code: MAT336
+
+Prerequisites:
+- Accounting Principles
+- Linear Algebra
+
+Objectives:
+- To build a working understanding of algebraic structures, including subgroups and homomorphisms.
+- To provide exposure to network science with emphasis on random graphs.
+- To build a working understanding of distributed systems, including consensus and scalability.
+
+Learning Outcomes:
+- Evaluate the role of rings within abstract algebra.
+- Evaluate the role of load balancing within cloud computing.
+- Design small solutions that combine matching, connectivity and planar graphs.
+
+Syllabus:
+Unit 1: Probability Theory
+Covers distributions, Bayes rule and conditional probability; further study of expectation and moments. Case studies and practical exercises reinforce the theory.
+Unit 2: Cryptographic Mathematics
+Covers Diophantine equations, congruences and modular arithmetic; further study of quadratic residues and RSA. Tutorial sessions focus on problem solving.
+Unit 3: Abstract Algebra
+Covers rings, polynomials and fields; further study of subgroups and modules. Students maintain a reflective learning journal.
+Unit 4: Graph Theory
+Covers matching, coloring and planar graphs; further study of centrality and spanning trees. Students maintain a reflective learning journal.
+Unit 5: Cloud Computing
+Covers serverless, replication and consensus; further study of load balancing and microservices. Students maintain a reflective learning journal.
+
+Textbooks:
+- Chen (2018). Graph Theory: Theory and Practice.
+- Banerjee (2018). Abstract Algebra: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

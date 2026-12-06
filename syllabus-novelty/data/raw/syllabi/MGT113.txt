@@ -1,0 +1,38 @@
+Course Title: Principles of Financial Accounting
+Course Code: MGT113
+
+Prerequisites:
+- Microcontroller Programming
+- Global Trade
+
+Objectives:
+- To build a working understanding of accounting principles, including auditing basics and balance sheet.
+- To provide exposure to business law with emphasis on ethics.
+- To build a working understanding of organizational behavior, including training and team dynamics.
+
+Learning Outcomes:
+- Design small solutions that combine predictive modeling, data visualization and customer analytics.
+- Apply intellectual property and arbitration to solve representative problems in corporate governance.
+- Evaluate the role of journal entries within financial accounting.
+
+Syllabus:
+Unit 1: Production Systems
+Covers quality management, six sigma and scheduling; further study of capacity planning and forecasting. Students maintain a reflective learning journal.
+Unit 2: Accounting Principles
+Covers auditing basics, depreciation and ratio analysis; further study of cash flow and journal entries. Guest lectures from industry practitioners are arranged.
+Unit 3: Corporate Finance
+Covers financial markets, cost of capital and risk and return; further study of working capital and capital budgeting. Students maintain a reflective learning journal.
+Unit 4: Data Driven Decisions
+Covers predictive modeling, data visualization and customer analytics; further study of KPIs and forecasting. Tutorial sessions focus on problem solving.
+Unit 5: Human Resource Management
+Covers training, compensation and organizational culture; further study of recruitment and leadership. Case studies and practical exercises reinforce the theory.
+Unit 6: Corporate Governance
+Covers arbitration, ethics and company law; further study of compliance and regulation. Students maintain a reflective learning journal.
+
+Textbooks:
+- Dasgupta (2018). Human Resource Management: Theory and Practice.
+- Anderson (2018). Business Analytics: Theory and Practice.
+- Chen (2018). Corporate Finance: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

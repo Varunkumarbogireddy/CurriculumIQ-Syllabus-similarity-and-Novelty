@@ -1,0 +1,36 @@
+Course Title: Principles of Feedback Control
+Course Code: ECE110
+
+Prerequisites:
+- Power Electronics
+- Fields and Waves
+
+Objectives:
+- To provide exposure to microcontroller programming with emphasis on GPIO.
+- To provide exposure to analog circuits with emphasis on frequency response of amplifiers.
+- To enable learners to analyse problems involving transfer functions, state space and root locus.
+
+Learning Outcomes:
+- Design small solutions that combine boundary conditions, Maxwell equations and Poynting vector.
+- Evaluate the role of diodes within analog circuits.
+- Evaluate the role of RTOS within microcontroller programming.
+
+Syllabus:
+Unit 1: Control Systems
+Covers compensators, stability criteria and state space; further study of root locus and steady state error. Students maintain a reflective learning journal.
+Unit 2: Microcontroller Programming
+Covers GPIO, microcontrollers and interrupts; further study of sensor interfacing and RTOS. Guest lectures from industry practitioners are arranged.
+Unit 3: Electronic Devices
+Covers transistors, biasing and feedback; further study of oscillators and diodes. Guest lectures from industry practitioners are arranged.
+Unit 4: Fields and Waves
+Covers antennas, waveguides and boundary conditions; further study of wave propagation and polarization. Guest lectures from industry practitioners are arranged.
+Unit 5: Statistics
+Covers nonparametric tests, p values and confidence intervals; further study of estimation and sampling. Students maintain a reflective learning journal.
+
+Textbooks:
+- Iyer (2018). Embedded Systems: Theory and Practice.
+- Anderson (2018). Control Systems: Theory and Practice.
+- Dasgupta (2018). Analog Circuits: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

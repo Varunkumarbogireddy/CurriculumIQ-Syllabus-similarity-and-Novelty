@@ -1,0 +1,36 @@
+Course Title: Fundamentals of Database Systems
+Course Code: CSE112
+
+Prerequisites:
+- Language Processors
+- Network Protocols
+
+Objectives:
+- To provide exposure to network protocols with emphasis on routing.
+- To enable learners to analyse problems involving transactions, ER diagrams and SQL.
+- To build a working understanding of software engineering, including project estimation and agile.
+
+Learning Outcomes:
+- Apply transactions and indexing to solve representative problems in database systems.
+- Design small solutions that combine HTTP, congestion control and switching.
+- Apply version control and project estimation to solve representative problems in software development methods.
+
+Syllabus:
+Unit 1: Software Development Methods
+Covers agile, project estimation and design patterns; further study of maintenance and testing. Case studies and practical exercises reinforce the theory.
+Unit 2: Language Processors
+Covers grammars, lexical analysis and optimization passes; further study of symbol tables and parsing. Students maintain a reflective learning journal.
+Unit 3: Data Structures and Algorithms
+Covers trees, dynamic programming and hashing; further study of greedy methods and graphs. Guest lectures from industry practitioners are arranged.
+Unit 4: Database Systems
+Covers SQL, transactions and normalization; further study of query optimization and indexing. Guest lectures from industry practitioners are arranged.
+Unit 5: Computer Networks
+Covers OSI model, HTTP and TCP; further study of DNS and switching. Students maintain a reflective learning journal.
+
+Textbooks:
+- Dasgupta (2018). Database Systems: Theory and Practice.
+- Fischer (2018). Computer Networks: Theory and Practice.
+- Hoffman (2018). Software Engineering: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

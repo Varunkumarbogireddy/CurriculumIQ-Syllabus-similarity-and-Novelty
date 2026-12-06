@@ -1,0 +1,38 @@
+Course Title: Introduction to Operations Management
+Course Code: MGT125
+
+Prerequisites:
+- Operations Research
+- Computer Graphics
+
+Objectives:
+- To enable learners to analyse problems involving distributions, random variables and Markov chains.
+- To provide exposure to financial management with emphasis on working capital.
+- To enable learners to analyse problems involving intellectual property, regulation and ethics.
+
+Learning Outcomes:
+- Apply demand planning and distribution networks to solve representative problems in logistics.
+- Design small solutions that combine random variables, central limit theorem and Markov chains.
+- Design small solutions that combine forecasting, capacity planning and quality management.
+
+Syllabus:
+Unit 1: Logistics
+Covers reverse logistics, warehousing and transportation; further study of distribution networks and bullwhip effect. Guest lectures from industry practitioners are arranged.
+Unit 2: Corporate Finance
+Covers financial markets, cost of capital and working capital; further study of dividend policy and valuation. Tutorial sessions focus on problem solving.
+Unit 3: Operations Management
+Covers inventory control, scheduling and six sigma; further study of forecasting and capacity planning. Guest lectures from industry practitioners are arranged.
+Unit 4: Business Strategy
+Covers innovation strategy, strategic planning and SWOT; further study of corporate strategy and competitive advantage. Guest lectures from industry practitioners are arranged.
+Unit 5: Business Law
+Covers intellectual property, arbitration and regulation; further study of ethics and company law. Guest lectures from industry practitioners are arranged.
+Unit 6: Probability Theory
+Covers distributions, conditional probability and moments; further study of Bayes rule and central limit theorem. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Banerjee (2018). Supply Chain Management: Theory and Practice.
+- Hoffman (2018). Business Law: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

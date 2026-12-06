@@ -1,0 +1,38 @@
+Course Title: Applied Database Systems
+Course Code: CSE101
+
+Prerequisites:
+- Scientific Computing
+- Algebraic Structures
+
+Objectives:
+- To build a working understanding of statistical learning, including overfitting and classification.
+- To build a working understanding of cloud computing, including load balancing and serverless.
+- To enable learners to analyse problems involving switching, DNS and routing.
+
+Learning Outcomes:
+- Apply consensus and replication to solve representative problems in cloud computing.
+- Evaluate the role of indexing within data management.
+- Apply HTTP and congestion control to solve representative problems in network protocols.
+
+Syllabus:
+Unit 1: Data Management
+Covers concurrency control, relational model and SQL; further study of transactions and normalization. Students maintain a reflective learning journal.
+Unit 2: Machine Learning
+Covers regression, decision trees and feature engineering; further study of gradient descent and overfitting. Case studies and practical exercises reinforce the theory.
+Unit 3: Data Structures and Algorithms
+Covers heaps, greedy methods and graphs; further study of trees and complexity analysis. Guest lectures from industry practitioners are arranged.
+Unit 4: Computer Networks
+Covers HTTP, DNS and OSI model; further study of IP addressing and TCP. Students maintain a reflective learning journal.
+Unit 5: Computer Graphics
+Covers animation, rasterization and textures; further study of shading and transformations. Students maintain a reflective learning journal.
+Unit 6: Cloud Computing
+Covers replication, serverless and load balancing; further study of containers and consensus. Students maintain a reflective learning journal.
+
+Textbooks:
+- Hoffman (2018). Computer Graphics: Theory and Practice.
+- Iyer (2018). Cloud Computing: Theory and Practice.
+- Gupta (2018). Data Structures and Algorithms: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

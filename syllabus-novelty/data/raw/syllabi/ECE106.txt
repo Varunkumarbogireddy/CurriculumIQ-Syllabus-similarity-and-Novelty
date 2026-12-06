@@ -1,0 +1,36 @@
+Course Title: Advanced Energy Conversion
+Course Code: ECE106
+
+Prerequisites:
+- Cloud Computing
+- Combinatorics
+
+Objectives:
+- To build a working understanding of energy conversion, including inverters and harmonics.
+- To build a working understanding of fields and waves, including Poynting vector and boundary conditions.
+- To provide exposure to signal analysis with emphasis on sampling.
+
+Learning Outcomes:
+- Evaluate the role of antennas within fields and waves.
+- Design small solutions that combine OFDM, handoff and spectrum allocation.
+- Evaluate the role of Laplace analysis within signal analysis.
+
+Syllabus:
+Unit 1: Fields and Waves
+Covers waveguides, wave propagation and boundary conditions; further study of antennas and Maxwell equations. Tutorial sessions focus on problem solving.
+Unit 2: Power Electronics
+Covers power quality, motor drives and converters; further study of PWM and rectifiers. Students maintain a reflective learning journal.
+Unit 3: Mobile Communication
+Covers 5G, OFDM and spectrum allocation; further study of MIMO and propagation models. Students maintain a reflective learning journal.
+Unit 4: Integrated Circuits
+Covers fabrication, layout and standard cells; further study of power dissipation and timing analysis. Guest lectures from industry practitioners are arranged.
+Unit 5: Signals and Systems
+Covers Z transform, LTI systems and sampling; further study of Fourier transform and frequency response. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Iyer (2018). Electromagnetic Theory: Theory and Practice.
+- Anderson (2018). Signals and Systems: Theory and Practice.
+- Evans (2018). Power Electronics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,38 @@
+Course Title: Applied Marketing Management
+Course Code: MGT101
+
+Prerequisites:
+- Distributed Systems
+- Project Management
+
+Objectives:
+- To enable learners to analyse problems involving cost of capital, risk and return and capital budgeting.
+- To enable learners to analyse problems involving market validation, founder skills and pitching.
+- To provide exposure to marketing management with emphasis on distribution channels.
+
+Learning Outcomes:
+- Apply shareholder rights and compliance to solve representative problems in corporate governance.
+- Design small solutions that combine startup funding, scaling and market validation.
+- Evaluate the role of cash flow within financial accounting.
+
+Syllabus:
+Unit 1: Corporate Finance
+Covers financial markets, working capital and valuation; further study of capital budgeting and cost of capital. Students maintain a reflective learning journal.
+Unit 2: Business Law
+Covers company law, compliance and ethics; further study of contracts and shareholder rights. Guest lectures from industry practitioners are arranged.
+Unit 3: Marketing Management
+Covers distribution channels, advertising and segmentation; further study of consumer behavior and positioning. Students maintain a reflective learning journal.
+Unit 4: Financial Accounting
+Covers cash flow, balance sheet and ledgers; further study of depreciation and ratio analysis. Students maintain a reflective learning journal.
+Unit 5: Venture Creation
+Covers scaling, market validation and business models; further study of pitching and venture capital. Tutorial sessions focus on problem solving.
+Unit 6: Data Driven Decisions
+Covers forecasting, data visualization and dashboards; further study of A/B testing and predictive modeling. Students maintain a reflective learning journal.
+
+Textbooks:
+- Chen (2018). Corporate Finance: Theory and Practice.
+- Anderson (2018). Business Analytics: Theory and Practice.
+- Jensen (2018). Entrepreneurship: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

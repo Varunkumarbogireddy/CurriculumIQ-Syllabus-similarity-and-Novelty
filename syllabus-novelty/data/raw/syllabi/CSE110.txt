@@ -1,0 +1,38 @@
+Course Title: Introduction to Database Systems
+Course Code: CSE110
+
+Prerequisites:
+- Accounting Principles
+- Cryptographic Mathematics
+
+Objectives:
+- To enable learners to analyse problems involving switching, routing and OSI model.
+- To enable learners to analyse problems involving language models, sentiment and corpora.
+- To build a working understanding of database systems, including indexing and SQL.
+
+Learning Outcomes:
+- Design small solutions that combine memory management, paging and synchronization.
+- Design small solutions that combine congestion control, HTTP and routing.
+- Apply load balancing and virtualization to solve representative problems in distributed systems.
+
+Syllabus:
+Unit 1: Text Analytics
+Covers language models, named entities and parsing; further study of tokenization and corpora. Case studies and practical exercises reinforce the theory.
+Unit 2: Database Systems
+Covers indexing, normalization and SQL; further study of query optimization and ER diagrams. Case studies and practical exercises reinforce the theory.
+Unit 3: Artificial Intelligence
+Covers planning, constraint satisfaction and knowledge representation; further study of agents and reasoning. Students maintain a reflective learning journal.
+Unit 4: Operating Systems
+Covers threads, deadlock and file systems; further study of memory management and process scheduling. Students maintain a reflective learning journal.
+Unit 5: Network Protocols
+Covers OSI model, DNS and switching; further study of congestion control and HTTP. Case studies and practical exercises reinforce the theory.
+Unit 6: Distributed Systems
+Covers microservices, serverless and replication; further study of virtualization and load balancing. Students maintain a reflective learning journal.
+
+Textbooks:
+- Dasgupta (2018). Database Systems: Theory and Practice.
+- Fischer (2018). Computer Networks: Theory and Practice.
+- Iyer (2018). Cloud Computing: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

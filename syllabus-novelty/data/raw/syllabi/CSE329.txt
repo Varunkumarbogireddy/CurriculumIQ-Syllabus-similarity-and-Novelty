@@ -1,0 +1,34 @@
+Course Title: Advanced Artificial Intelligence
+Course Code: CSE329
+
+Prerequisites:
+- International Business
+- Statistical Inference
+
+Objectives:
+- To provide exposure to language processors with emphasis on symbol tables.
+- To enable learners to analyse problems involving planning, reasoning and agents.
+- To enable learners to analyse problems involving dynamic programming, greedy methods and sorting.
+
+Learning Outcomes:
+- Design small solutions that combine public key, firewalls and risk assessment.
+- Evaluate the role of lexical analysis within language processors.
+- Apply search strategies and knowledge representation to solve representative problems in artificial intelligence.
+
+Syllabus:
+Unit 1: Language Processors
+Covers symbol tables, syntax trees and grammars; further study of optimization passes and lexical analysis. Case studies and practical exercises reinforce the theory.
+Unit 2: Artificial Intelligence
+Covers planning, knowledge representation and reasoning; further study of constraint satisfaction and search strategies. Students maintain a reflective learning journal.
+Unit 3: Cyber Security
+Covers intrusion detection, cryptography and firewalls; further study of malware and authentication. Guest lectures from industry practitioners are arranged.
+Unit 4: Algorithm Design
+Covers hashing, graphs and dynamic programming; further study of complexity analysis and sorting. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Jensen (2018). Artificial Intelligence: Theory and Practice.
+- Gupta (2018). Compiler Design: Theory and Practice.
+- Gupta (2018). Data Structures and Algorithms: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

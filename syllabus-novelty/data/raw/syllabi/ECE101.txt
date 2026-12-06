@@ -1,0 +1,36 @@
+Course Title: Principles of Communication Systems
+Course Code: ECE101
+
+Prerequisites:
+- Distributed Systems
+- Matrix Theory
+
+Objectives:
+- To provide exposure to analog and digital communication with emphasis on noise.
+- To provide exposure to electromagnetic theory with emphasis on polarization.
+- To provide exposure to mobile communication with emphasis on OFDM.
+
+Learning Outcomes:
+- Apply polarization and Poynting vector to solve representative problems in electromagnetic theory.
+- Evaluate the role of cellular systems within mobile communication.
+- Evaluate the role of channel capacity within communication systems.
+
+Syllabus:
+Unit 1: Mobile Communication
+Covers fading, 5G and MIMO; further study of spectrum allocation and cellular systems. Tutorial sessions focus on problem solving.
+Unit 2: Integrated Circuits
+Covers fabrication, timing analysis and synthesis; further study of layout and Verilog. Guest lectures from industry practitioners are arranged.
+Unit 3: Signals and Systems
+Covers LTI systems, Fourier transform and convolution; further study of sampling and frequency response. Case studies and practical exercises reinforce the theory.
+Unit 4: Communication Systems
+Covers error coding, multiplexing and modulation; further study of bandwidth and AM FM. Students maintain a reflective learning journal.
+Unit 5: Electromagnetic Theory
+Covers boundary conditions, polarization and waveguides; further study of transmission lines and Poynting vector. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Iyer (2018). Electromagnetic Theory: Theory and Practice.
+- Anderson (2018). VLSI Design: Theory and Practice.
+- Hoffman (2018). Wireless Networks: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

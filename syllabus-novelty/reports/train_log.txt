@@ -1,0 +1,87 @@
+[data] 160 courses, 3265 labelled pairs; classes: {'Low': 1499, 'Medium': 1458, 'High': 308}
+[split] {'train_courses': 121, 'test_courses': 39, 'train_pairs': 1841, 'test_pairs': 188, 'dropped_cross_split_pairs': 1236}
+[cv] 5 course-grouped folds ready (12s)
+   Baseline: TF-IDF cosine      macroF1 0.641 ± 0.113
+   Baseline: Embedding cosine   macroF1 0.657 ± 0.119
+   Logistic Regression          macroF1 0.851 ± 0.068
+   SVM (RBF)                    macroF1 0.826 ± 0.081
+   Random Forest                macroF1 0.899 ± 0.065
+   Gradient Boosting            macroF1 0.896 ± 0.058
+   MLP                          macroF1 0.823 ± 0.059
+   Stacking (LR+RF+GB)          macroF1 0.891 ± 0.056
+   tuned Random Forest via grid: 0.899
+   tuned Gradient Boosting via random: 0.905
+[best classifier] Gradient Boosting (tuned, random) {'best': 'Gradient Boosting (tuned, random)', 'vs_second': {'model': 'Random Forest', 'p': 0.2402669131784509}, 'vs_best_baseline': {'model': 'Baseline: Embedding cosine', 'p': 0.004138761100233938}}
+[novelty] {'w': 0.4, 'tau': 0.4, 'val_spearman': 0.9152450322523916, 'test_spearman': 0.8253958387297651, 'n_test_queries': 39}
+{
+  "split": {
+    "train_courses": 121,
+    "test_courses": 39,
+    "train_pairs": 1841,
+    "test_pairs": 188,
+    "dropped_cross_split_pairs": 1236
+  },
+  "best_classifier": "Gradient Boosting (tuned, random)",
+  "significance": {
+    "best": "Gradient Boosting (tuned, random)",
+    "vs_second": {
+      "model": "Random Forest",
+      "p": 0.2402669131784509
+    },
+    "vs_best_baseline": {
+      "model": "Baseline: Embedding cosine",
+      "p": 0.004138761100233938
+    }
+  },
+  "test_classifier": {
+    "macro_f1": 0.8989417989417988,
+    "balanced_acc": 0.8708513708513709,
+    "roc_auc_ovr": 0.9494984424490238
+  },
+  "test_baselines": {
+    "Baseline: TF-IDF cosine": {
+      "macro_f1": 0.6650092433224963,
+      "balanced_acc": 0.7531565656565657,
+      "roc_auc_ovr": 0.8178633156249435
+    },
+    "Baseline: Embedding cosine": {
+      "macro_f1": 0.6695443907147866,
+      "balanced_acc": 0.7571248196248197,
+      "roc_auc_ovr": 0.8214500067116347
+    }
+  },
+  "test_regression": {
+    "model": "Random Forest",
+    "spearman": 0.9667743223598155,
+    "mae": 0.012031400709219929,
+    "rmse": 0.023904238354074705
+  },
+  "ranking": {
+    "precision_at_5": 0.34285714285714286,
+    "ndcg_at_5": 1.0,
+    "n_queries": 14
+  },
+  "error_summary": {
+    "Low -> Medium": 10,
+    "High -> Medium": 4,
+    "Medium -> Low": 2
+  },
+  "novelty": {
+    "w": 0.4,
+    "tau": 0.4,
+    "val_spearman": 0.9152450322523916,
+    "test_spearman": 0.8253958387297651,
+    "n_test_queries": 39
+  },
+  "embedding_backend": "lsa",
+  "importance_method": "Permutation importance (macro-F1 drop)",
+  "top_features": {
+    "sec_frac_matched": 0.1252,
+    "bm25_sym": 0.0355,
+    "sec_maxmean": 0.0028,
+    "sec_topk_mean": 0.0005,
+    "unit_count_diff": 0.0,
+    "emb_cos_doc": 0.0
+  },
+  "seconds": 180.0
+}

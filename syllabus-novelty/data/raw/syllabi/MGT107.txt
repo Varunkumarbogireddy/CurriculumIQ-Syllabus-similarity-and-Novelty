@@ -1,0 +1,36 @@
+Course Title: Principles of Logistics
+Course Code: MGT107
+
+Prerequisites:
+- Data Driven Decisions
+- Cryptographic Mathematics
+
+Objectives:
+- To enable learners to analyse problems involving demand planning, bullwhip effect and vendor selection.
+- To provide exposure to organizational behavior with emphasis on compensation.
+- To provide exposure to production systems with emphasis on quality management.
+
+Learning Outcomes:
+- Evaluate the role of vendor selection within logistics.
+- Apply organizational culture and training to solve representative problems in organizational behavior.
+- Evaluate the role of innovation strategy within business strategy.
+
+Syllabus:
+Unit 1: Human Resource Management
+Covers organizational culture, motivation and training; further study of leadership and recruitment. Guest lectures from industry practitioners are arranged.
+Unit 2: Logistics
+Covers demand planning, reverse logistics and warehousing; further study of bullwhip effect and distribution networks. Tutorial sessions focus on problem solving.
+Unit 3: Operations Management
+Covers forecasting, lean manufacturing and inventory control; further study of quality management and six sigma. Guest lectures from industry practitioners are arranged.
+Unit 4: Financial Accounting
+Covers balance sheet, income statement and cash flow; further study of depreciation and auditing basics. Case studies and practical exercises reinforce the theory.
+Unit 5: Business Strategy
+Covers innovation strategy, mergers and industry analysis; further study of corporate strategy and value chain. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Banerjee (2018). Financial Accounting: Theory and Practice.
+- Chen (2018). Strategic Management: Theory and Practice.
+- Banerjee (2018). Supply Chain Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Advanced Human Resource Management
+Course Code: MGT335
+
+Prerequisites:
+- Control Systems
+- Digital Logic Design
+
+Objectives:
+- To enable learners to analyse problems involving value chain, SWOT and industry analysis.
+- To enable learners to analyse problems involving demand planning, transportation and reverse logistics.
+- To enable learners to analyse problems involving pricing strategy, consumer behavior and positioning.
+
+Learning Outcomes:
+- Design small solutions that combine positioning, branding and advertising.
+- Design small solutions that combine process design, scheduling and lean manufacturing.
+- Apply demand planning and transportation to solve representative problems in supply chain management.
+
+Syllabus:
+Unit 1: Operations Management
+Covers scheduling, capacity planning and forecasting; further study of six sigma and inventory control. Students maintain a reflective learning journal.
+Unit 2: Supply Chain Management
+Covers vendor selection, procurement and distribution networks; further study of warehousing and bullwhip effect. Students maintain a reflective learning journal.
+Unit 3: Business Strategy
+Covers competitive advantage, SWOT and industry analysis; further study of strategic planning and value chain. Case studies and practical exercises reinforce the theory.
+Unit 4: Consumer Marketing
+Covers segmentation, branding and consumer behavior; further study of distribution channels and positioning. Case studies and practical exercises reinforce the theory.
+Unit 5: Human Resource Management
+Covers organizational culture, recruitment and leadership; further study of performance appraisal and team dynamics. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Chen (2018). Strategic Management: Theory and Practice.
+- Gupta (2018). Operations Management: Theory and Practice.
+- Dasgupta (2018). Human Resource Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Principles of Combinatorics
+Course Code: MAT117
+
+Prerequisites:
+- Business Law
+- Human Resource Management
+
+Objectives:
+- To provide exposure to random processes with emphasis on conditional probability.
+- To provide exposure to discrete mathematics with emphasis on recurrences.
+- To enable learners to analyse problems involving determinants, matrix decomposition and vectors.
+
+Learning Outcomes:
+- Evaluate the role of vector spaces within matrix theory.
+- Design small solutions that combine factorization, quadratic residues and congruences.
+- Evaluate the role of logic within combinatorics.
+
+Syllabus:
+Unit 1: Matrix Theory
+Covers matrix decomposition, linear maps and determinants; further study of eigenvalues and orthogonality. Tutorial sessions focus on problem solving.
+Unit 2: Number Theory
+Covers primes, modular arithmetic and congruences; further study of Diophantine equations and Euler function. Students maintain a reflective learning journal.
+Unit 3: Operations Research
+Covers network flows, linear programming and integer programming; further study of duality and sensitivity analysis. Tutorial sessions focus on problem solving.
+Unit 4: Random Processes
+Covers moments, Bayes rule and distributions; further study of expectation and conditional probability. Case studies and practical exercises reinforce the theory.
+Unit 5: Discrete Mathematics
+Covers generating functions, sets and counting; further study of permutations and recurrences. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Evans (2018). Optimization: Theory and Practice.
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

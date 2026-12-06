@@ -1,0 +1,36 @@
+Course Title: Introduction to Supply Chain Management
+Course Code: MGT121
+
+Prerequisites:
+- International Business
+- Statistics
+
+Objectives:
+- To build a working understanding of corporate governance, including ethics and shareholder rights.
+- To provide exposure to supply chain management with emphasis on transportation.
+- To build a working understanding of entrepreneurship, including scaling and business models.
+
+Learning Outcomes:
+- Apply business models and market validation to solve representative problems in entrepreneurship.
+- Apply corporate strategy and competitive advantage to solve representative problems in business strategy.
+- Evaluate the role of bullwhip effect within supply chain management.
+
+Syllabus:
+Unit 1: Logistics
+Covers distribution networks, procurement and transportation; further study of warehousing and bullwhip effect. Students maintain a reflective learning journal.
+Unit 2: Program Delivery
+Covers resource allocation, work breakdown structure and agile delivery; further study of risk management and scheduling. Guest lectures from industry practitioners are arranged.
+Unit 3: Business Strategy
+Covers mergers, strategic planning and innovation strategy; further study of competitive advantage and value chain. Case studies and practical exercises reinforce the theory.
+Unit 4: Venture Creation
+Covers venture capital, business models and market validation; further study of pitching and lean canvas. Students maintain a reflective learning journal.
+Unit 5: Corporate Governance
+Covers company law, contracts and intellectual property; further study of shareholder rights and regulation. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Banerjee (2018). Supply Chain Management: Theory and Practice.
+- Jensen (2018). Entrepreneurship: Theory and Practice.
+- Banerjee (2018). Project Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

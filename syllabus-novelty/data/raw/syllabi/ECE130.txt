@@ -1,0 +1,36 @@
+Course Title: Principles of Communication Systems
+Course Code: ECE130
+
+Prerequisites:
+- Algebraic Structures
+- Differential Equations
+
+Objectives:
+- To build a working understanding of sensor networks, including telemetry and edge computing.
+- To provide exposure to mobile communication with emphasis on propagation models.
+- To build a working understanding of signal analysis, including filters and convolution.
+
+Learning Outcomes:
+- Design small solutions that combine propagation models, cellular systems and MIMO.
+- Design small solutions that combine LoRa, smart devices and MQTT.
+- Evaluate the role of frequency response within signal analysis.
+
+Syllabus:
+Unit 1: Signal Analysis
+Covers sampling, Fourier transform and LTI systems; further study of filters and Z transform. Guest lectures from industry practitioners are arranged.
+Unit 2: Wireless Networks
+Covers fading, spectrum allocation and propagation models; further study of handoff and OFDM. Guest lectures from industry practitioners are arranged.
+Unit 3: Embedded Systems
+Covers RTOS, microcontrollers and serial communication; further study of GPIO and firmware. Students maintain a reflective learning journal.
+Unit 4: Sensor Networks
+Covers edge computing, sensors and smart devices; further study of gateways and LoRa. Students maintain a reflective learning journal.
+Unit 5: Communication Systems
+Covers PCM, noise and channel capacity; further study of bandwidth and modulation. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Jensen (2018). Communication Systems: Theory and Practice.
+- Fischer (2018). Internet of Things: Theory and Practice.
+- Anderson (2018). Signals and Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

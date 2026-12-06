@@ -1,0 +1,36 @@
+Course Title: Fundamentals of Supply Chain Management
+Course Code: MGT119
+
+Prerequisites:
+- Statistical Learning
+- Sensor Networks
+
+Objectives:
+- To build a working understanding of logistics, including demand planning and distribution networks.
+- To provide exposure to dynamical systems with emphasis on ordinary differential equations.
+- To enable learners to analyse problems involving consumer behavior, advertising and positioning.
+
+Learning Outcomes:
+- Evaluate the role of financial markets within corporate finance.
+- Design small solutions that combine shareholder rights, compliance and intellectual property.
+- Design small solutions that combine demand planning, distribution networks and procurement.
+
+Syllabus:
+Unit 1: Supply Chain Management
+Covers demand planning, procurement and warehousing; further study of distribution networks and transportation. Guest lectures from industry practitioners are arranged.
+Unit 2: Financial Management
+Covers dividend policy, leverage and valuation; further study of working capital and cost of capital. Case studies and practical exercises reinforce the theory.
+Unit 3: Corporate Governance
+Covers ethics, intellectual property and regulation; further study of company law and compliance. Case studies and practical exercises reinforce the theory.
+Unit 4: Marketing Management
+Covers advertising, consumer behavior and pricing strategy; further study of positioning and distribution channels. Students maintain a reflective learning journal.
+Unit 5: Dynamical Systems
+Covers phase portraits, Fourier series and stability; further study of boundary value problems and Laplace transform. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Hoffman (2018). Business Law: Theory and Practice.
+- Dasgupta (2018). Marketing Management: Theory and Practice.
+- Chen (2018). Corporate Finance: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

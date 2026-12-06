@@ -1,0 +1,38 @@
+Course Title: Principles of Financial Accounting
+Course Code: MGT111
+
+Prerequisites:
+- Cloud Computing
+- Scientific Computing
+
+Objectives:
+- To enable learners to analyse problems involving vendor selection, warehousing and demand planning.
+- To provide exposure to financial accounting with emphasis on cash flow.
+- To provide exposure to project management with emphasis on resource allocation.
+
+Learning Outcomes:
+- Apply contracts and ethics to solve representative problems in corporate governance.
+- Apply data visualization and descriptive analytics to solve representative problems in business analytics.
+- Apply inventory control and process design to solve representative problems in operations management.
+
+Syllabus:
+Unit 1: Financial Accounting
+Covers ledgers, auditing basics and balance sheet; further study of journal entries and ratio analysis. Guest lectures from industry practitioners are arranged.
+Unit 2: Logistics
+Covers transportation, procurement and demand planning; further study of vendor selection and bullwhip effect. Students maintain a reflective learning journal.
+Unit 3: Data Driven Decisions
+Covers data visualization, A/B testing and descriptive analytics; further study of customer analytics and predictive modeling. Case studies and practical exercises reinforce the theory.
+Unit 4: Business Law
+Covers regulation, company law and contracts; further study of intellectual property and ethics. Case studies and practical exercises reinforce the theory.
+Unit 5: Project Management
+Covers agile delivery, budgeting and work breakdown structure; further study of scheduling and critical path. Tutorial sessions focus on problem solving.
+Unit 6: Operations Management
+Covers scheduling, process design and capacity planning; further study of quality management and lean manufacturing. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Banerjee (2018). Supply Chain Management: Theory and Practice.
+- Hoffman (2018). Business Law: Theory and Practice.
+- Anderson (2018). Business Analytics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

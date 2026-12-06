@@ -1,0 +1,38 @@
+Course Title: Fundamentals of Random Processes
+Course Code: MAT324
+
+Prerequisites:
+- Cyber Security
+- System Software
+
+Objectives:
+- To enable learners to analyse problems involving expectation, Markov chains and central limit theorem.
+- To enable learners to analyse problems involving sensors, MQTT and smart devices.
+- To provide exposure to mathematical analysis with emphasis on measure.
+
+Learning Outcomes:
+- Apply edge computing and smart devices to solve representative problems in sensor networks.
+- Apply central limit theorem and conditional probability to solve representative problems in random processes.
+- Design small solutions that combine duality, simplex and integer programming.
+
+Syllabus:
+Unit 1: Network Science
+Covers connectivity, matching and planar graphs; further study of coloring and spanning trees. Case studies and practical exercises reinforce the theory.
+Unit 2: Probability Theory
+Covers random variables, expectation and Markov chains; further study of distributions and central limit theorem. Tutorial sessions focus on problem solving.
+Unit 3: Discrete Mathematics
+Covers induction, sets and permutations; further study of logic and recurrences. Case studies and practical exercises reinforce the theory.
+Unit 4: Real Analysis
+Covers Riemann integral, continuity proofs and measure; further study of metric spaces and compactness. Guest lectures from industry practitioners are arranged.
+Unit 5: Sensor Networks
+Covers edge computing, MQTT and low power protocols; further study of smart devices and LoRa. Tutorial sessions focus on problem solving.
+Unit 6: Optimization
+Covers integer programming, sensitivity analysis and Lagrange multipliers; further study of simplex and linear programming. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Evans (2018). Optimization: Theory and Practice.
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Anderson (2018). Discrete Mathematics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

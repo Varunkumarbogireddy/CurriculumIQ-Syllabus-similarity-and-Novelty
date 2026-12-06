@@ -1,0 +1,36 @@
+Course Title: Principles of Numerical Methods
+Course Code: MAT103
+
+Prerequisites:
+- Control Systems
+- Dynamical Systems
+
+Objectives:
+- To build a working understanding of calculus, including continuity and derivatives.
+- To build a working understanding of statistical inference, including estimation and hypothesis testing.
+- To build a working understanding of dynamical systems, including phase portraits and partial differential equations.
+
+Learning Outcomes:
+- Design small solutions that combine Bayes rule, central limit theorem and conditional probability.
+- Apply multivariable functions and continuity to solve representative problems in differential and integral calculus.
+- Apply interpolation and error analysis to solve representative problems in numerical methods.
+
+Syllabus:
+Unit 1: Differential and Integral Calculus
+Covers derivatives, multivariable functions and limits; further study of integration and Taylor expansion. Students maintain a reflective learning journal.
+Unit 2: Statistics
+Covers regression analysis, p values and ANOVA; further study of sampling and nonparametric tests. Guest lectures from industry practitioners are arranged.
+Unit 3: Probability Theory
+Covers central limit theorem, conditional probability and distributions; further study of moments and Bayes rule. Tutorial sessions focus on problem solving.
+Unit 4: Scientific Computing
+Covers finite differences, least squares and interpolation; further study of root finding and error analysis. Students maintain a reflective learning journal.
+Unit 5: Dynamical Systems
+Covers ordinary differential equations, stability and partial differential equations; further study of Fourier series and boundary value problems. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Anderson (2018). Statistics: Theory and Practice.
+- Chen (2018). Differential Equations: Theory and Practice.
+- Iyer (2018). Numerical Methods: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

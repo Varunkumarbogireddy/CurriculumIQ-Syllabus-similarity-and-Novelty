@@ -1,0 +1,36 @@
+Course Title: Applied System Software
+Course Code: CSE123
+
+Prerequisites:
+- Linear Algebra
+- Integrated Circuits
+
+Objectives:
+- To provide exposure to information security with emphasis on intrusion detection.
+- To provide exposure to natural language processing with emphasis on named entities.
+- To build a working understanding of artificial intelligence, including heuristics and reasoning.
+
+Learning Outcomes:
+- Evaluate the role of embeddings within natural language processing.
+- Apply rendering pipeline and ray tracing to solve representative problems in visual computing.
+- Design small solutions that combine intrusion detection, authentication and malware.
+
+Syllabus:
+Unit 1: Visual Computing
+Covers shading, ray tracing and animation; further study of transformations and textures. Tutorial sessions focus on problem solving.
+Unit 2: Operating Systems
+Covers process scheduling, synchronization and paging; further study of virtual memory and deadlock. Guest lectures from industry practitioners are arranged.
+Unit 3: Text Analytics
+Covers machine translation, sentiment and corpora; further study of parsing and named entities. Tutorial sessions focus on problem solving.
+Unit 4: Information Security
+Covers risk assessment, malware and authentication; further study of cryptography and access control. Students maintain a reflective learning journal.
+Unit 5: Artificial Intelligence
+Covers search strategies, logic and knowledge representation; further study of heuristics and constraint satisfaction. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Jensen (2018). Artificial Intelligence: Theory and Practice.
+- Fischer (2018). Information Security: Theory and Practice.
+- Fischer (2018). Natural Language Processing: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

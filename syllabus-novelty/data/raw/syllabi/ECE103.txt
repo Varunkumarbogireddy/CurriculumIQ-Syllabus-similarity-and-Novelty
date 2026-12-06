@@ -1,0 +1,36 @@
+Course Title: Applied Analog and Digital Communication
+Course Code: ECE103
+
+Prerequisites:
+- Control Systems
+- Probability Theory
+
+Objectives:
+- To provide exposure to feedback control with emphasis on compensators.
+- To build a working understanding of wireless networks, including spectrum allocation and handoff.
+- To enable learners to analyse problems involving frequency response of amplifiers, diodes and amplifiers.
+
+Learning Outcomes:
+- Evaluate the role of diodes within analog circuits.
+- Apply spectrum allocation and OFDM to solve representative problems in mobile communication.
+- Evaluate the role of Bode plots within control systems.
+
+Syllabus:
+Unit 1: Power Electronics
+Covers thyristors, PWM and inverters; further study of harmonics and power quality. Students maintain a reflective learning journal.
+Unit 2: Electronic Devices
+Covers biasing, oscillators and operational amplifiers; further study of feedback and frequency response of amplifiers. Students maintain a reflective learning journal.
+Unit 3: Wireless Networks
+Covers handoff, fading and spectrum allocation; further study of cellular systems and propagation models. Tutorial sessions focus on problem solving.
+Unit 4: Analog and Digital Communication
+Covers PCM, multiplexing and modulation; further study of bandwidth and AM FM. Tutorial sessions focus on problem solving.
+Unit 5: Feedback Control
+Covers stability criteria, Bode plots and transfer functions; further study of compensators and PID controllers. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Evans (2018). Power Electronics: Theory and Practice.
+- Anderson (2018). Control Systems: Theory and Practice.
+- Jensen (2018). Communication Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

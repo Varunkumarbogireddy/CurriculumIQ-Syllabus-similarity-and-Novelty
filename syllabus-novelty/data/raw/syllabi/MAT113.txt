@@ -1,0 +1,36 @@
+Course Title: Principles of Linear Algebra
+Course Code: MAT113
+
+Prerequisites:
+- Information Security
+- System Software
+
+Objectives:
+- To provide exposure to matrix theory with emphasis on vector spaces.
+- To provide exposure to graph theory with emphasis on planar graphs.
+- To provide exposure to combinatorics with emphasis on counting.
+
+Learning Outcomes:
+- Evaluate the role of logic within discrete mathematics.
+- Evaluate the role of connectivity within graph theory.
+- Evaluate the role of quadratic residues within cryptographic mathematics.
+
+Syllabus:
+Unit 1: Network Science
+Covers shortest paths, coloring and random graphs; further study of centrality and connectivity. Case studies and practical exercises reinforce the theory.
+Unit 2: Combinatorics
+Covers recurrences, counting and generating functions; further study of induction and permutations. Guest lectures from industry practitioners are arranged.
+Unit 3: Real Analysis
+Covers Riemann integral, completeness and compactness; further study of uniform convergence and metric spaces. Students maintain a reflective learning journal.
+Unit 4: Cryptographic Mathematics
+Covers Diophantine equations, factorization and congruences; further study of Euler function and modular arithmetic. Guest lectures from industry practitioners are arranged.
+Unit 5: Matrix Theory
+Covers matrix decomposition, vector spaces and linear maps; further study of rank and determinants. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Anderson (2018). Linear Algebra: Theory and Practice.
+- Chen (2018). Graph Theory: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

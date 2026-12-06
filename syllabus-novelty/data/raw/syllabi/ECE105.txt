@@ -1,0 +1,36 @@
+Course Title: Advanced DSP Algorithms
+Course Code: ECE105
+
+Prerequisites:
+- Random Processes
+- Cloud Computing
+
+Objectives:
+- To enable learners to analyse problems involving biasing, operational amplifiers and feedback.
+- To provide exposure to dsp algorithms with emphasis on spectral analysis.
+- To enable learners to analyse problems involving polarization, Maxwell equations and waveguides.
+
+Learning Outcomes:
+- Apply interrupts and serial communication to solve representative problems in embedded systems.
+- Design small solutions that combine boundary conditions, polarization and Poynting vector.
+- Evaluate the role of diodes within analog circuits.
+
+Syllabus:
+Unit 1: Energy Conversion
+Covers harmonics, thyristors and PWM; further study of power quality and converters. Students maintain a reflective learning journal.
+Unit 2: Microcontroller Programming
+Covers serial communication, timers and interrupts; further study of microcontrollers and firmware. Case studies and practical exercises reinforce the theory.
+Unit 3: Fields and Waves
+Covers boundary conditions, waveguides and wave propagation; further study of Poynting vector and Maxwell equations. Case studies and practical exercises reinforce the theory.
+Unit 4: DSP Algorithms
+Covers multirate processing, windowing and FFT; further study of FIR filters and spectral analysis. Students maintain a reflective learning journal.
+Unit 5: Analog Circuits
+Covers amplifiers, feedback and frequency response of amplifiers; further study of operational amplifiers and oscillators. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Dasgupta (2018). Analog Circuits: Theory and Practice.
+- Iyer (2018). Embedded Systems: Theory and Practice.
+- Iyer (2018). Electromagnetic Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

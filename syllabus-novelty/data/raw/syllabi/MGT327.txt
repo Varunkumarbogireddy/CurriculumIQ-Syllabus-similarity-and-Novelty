@@ -1,0 +1,34 @@
+Course Title: Fundamentals of Corporate Governance
+Course Code: MGT327
+
+Prerequisites:
+- Corporate Finance
+- Strategic Management
+
+Objectives:
+- To build a working understanding of corporate governance, including shareholder rights and contracts.
+- To build a working understanding of consumer marketing, including pricing strategy and consumer behavior.
+- To enable learners to analyse problems involving Boolean algebra, counters and multiplexers.
+
+Learning Outcomes:
+- Evaluate the role of founder skills within entrepreneurship.
+- Design small solutions that combine intellectual property, shareholder rights and arbitration.
+- Evaluate the role of counters within digital electronics.
+
+Syllabus:
+Unit 1: Business Law
+Covers compliance, arbitration and shareholder rights; further study of ethics and regulation. Case studies and practical exercises reinforce the theory.
+Unit 2: Digital Electronics
+Covers state machines, combinational circuits and Karnaugh maps; further study of multiplexers and registers. Students maintain a reflective learning journal.
+Unit 3: Entrepreneurship
+Covers market validation, startup funding and lean canvas; further study of founder skills and venture capital. Guest lectures from industry practitioners are arranged.
+Unit 4: Marketing Management
+Covers advertising, positioning and pricing strategy; further study of branding and segmentation. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Dasgupta (2018). Marketing Management: Theory and Practice.
+- Hoffman (2018). Business Law: Theory and Practice.
+- Iyer (2018). Digital Logic Design: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

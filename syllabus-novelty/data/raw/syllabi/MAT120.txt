@@ -1,0 +1,36 @@
+Course Title: Fundamentals of Real Analysis
+Course Code: MAT120
+
+Prerequisites:
+- Business Strategy
+- Mathematical Analysis
+
+Objectives:
+- To enable learners to analyse problems involving matrix decomposition, eigenvalues and determinants.
+- To enable learners to analyse problems involving multivariable functions, continuity and partial derivatives.
+- To provide exposure to mathematical analysis with emphasis on continuity proofs.
+
+Learning Outcomes:
+- Apply sequences and metric spaces to solve representative problems in mathematical analysis.
+- Evaluate the role of Lagrange multipliers within optimization.
+- Design small solutions that combine eigenvalues, vectors and vector spaces.
+
+Syllabus:
+Unit 1: Linear Algebra
+Covers vectors, linear maps and vector spaces; further study of orthogonality and rank. Students maintain a reflective learning journal.
+Unit 2: Optimization
+Covers duality, linear programming and network flows; further study of convexity and sensitivity analysis. Guest lectures from industry practitioners are arranged.
+Unit 3: Statistics
+Covers sampling, ANOVA and p values; further study of confidence intervals and nonparametric tests. Case studies and practical exercises reinforce the theory.
+Unit 4: Mathematical Analysis
+Covers sequences, Riemann integral and compactness; further study of completeness and uniform convergence. Students maintain a reflective learning journal.
+Unit 5: Differential and Integral Calculus
+Covers continuity, derivatives and partial derivatives; further study of multivariable functions and Taylor expansion. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Hoffman (2018). Calculus: Theory and Practice.
+- Anderson (2018). Statistics: Theory and Practice.
+- Evans (2018). Optimization: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

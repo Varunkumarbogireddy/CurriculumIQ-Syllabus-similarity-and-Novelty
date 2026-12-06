@@ -1,0 +1,38 @@
+Course Title: Introduction to Cryptographic Mathematics
+Course Code: MAT314
+
+Prerequisites:
+- Discrete Mathematics
+- Financial Accounting
+
+Objectives:
+- To build a working understanding of discrete mathematics, including recurrences and counting.
+- To build a working understanding of numerical methods, including finite differences and stability.
+- To provide exposure to number theory with emphasis on Euler function.
+
+Learning Outcomes:
+- Apply relations and logic to solve representative problems in combinatorics.
+- Evaluate the role of Lagrange multipliers within optimization.
+- Evaluate the role of stability within numerical methods.
+
+Syllabus:
+Unit 1: Optimization
+Covers linear programming, sensitivity analysis and Lagrange multipliers; further study of simplex and convexity. Tutorial sessions focus on problem solving.
+Unit 2: Statistical Inference
+Covers hypothesis testing, ANOVA and regression analysis; further study of confidence intervals and p values. Guest lectures from industry practitioners are arranged.
+Unit 3: Combinatorics
+Covers relations, recurrences and sets; further study of logic and counting. Guest lectures from industry practitioners are arranged.
+Unit 4: Numerical Methods
+Covers finite differences, error analysis and root finding; further study of interpolation and iterative solvers. Case studies and practical exercises reinforce the theory.
+Unit 5: Probability Theory
+Covers conditional probability, moments and Markov chains; further study of central limit theorem and random variables. Guest lectures from industry practitioners are arranged.
+Unit 6: Number Theory
+Covers primes, Euler function and factorization; further study of congruences and Diophantine equations. Students maintain a reflective learning journal.
+
+Textbooks:
+- Evans (2018). Optimization: Theory and Practice.
+- Anderson (2018). Discrete Mathematics: Theory and Practice.
+- Hoffman (2018). Probability Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Principles of Mobile Communication
+Course Code: ECE127
+
+Prerequisites:
+- Computer Networks
+- Real Analysis
+
+Objectives:
+- To enable learners to analyse problems involving serial communication, microcontrollers and GPIO.
+- To build a working understanding of digital signal processing, including adaptive filters and FIR filters.
+- To provide exposure to signals and systems with emphasis on filters.
+
+Learning Outcomes:
+- Design small solutions that combine fading, handoff and OFDM.
+- Apply sensor interfacing and RTOS to solve representative problems in embedded systems.
+- Evaluate the role of Fourier transform within signal analysis.
+
+Syllabus:
+Unit 1: Energy Conversion
+Covers harmonics, inverters and PWM; further study of power quality and converters. Guest lectures from industry practitioners are arranged.
+Unit 2: Signal Analysis
+Covers LTI systems, frequency response and filters; further study of Z transform and Laplace analysis. Tutorial sessions focus on problem solving.
+Unit 3: Mobile Communication
+Covers MIMO, OFDM and fading; further study of propagation models and cellular systems. Guest lectures from industry practitioners are arranged.
+Unit 4: Embedded Systems
+Covers timers, interrupts and firmware; further study of serial communication and GPIO. Tutorial sessions focus on problem solving.
+Unit 5: Digital Signal Processing
+Covers adaptive filters, IIR filters and FIR filters; further study of spectral analysis and FFT. Students maintain a reflective learning journal.
+
+Textbooks:
+- Hoffman (2018). Wireless Networks: Theory and Practice.
+- Chen (2018). Digital Signal Processing: Theory and Practice.
+- Iyer (2018). Embedded Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

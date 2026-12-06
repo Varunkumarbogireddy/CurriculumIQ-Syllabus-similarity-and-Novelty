@@ -1,0 +1,38 @@
+Course Title: Principles of Real Analysis
+Course Code: MAT306
+
+Prerequisites:
+- Real Analysis
+- Financial Accounting
+
+Objectives:
+- To enable learners to analyse problems involving iterative solvers, numerical integration and stability.
+- To enable learners to analyse problems involving confidence intervals, sampling and estimation.
+- To enable learners to analyse problems involving Galois theory, fields and polynomials.
+
+Learning Outcomes:
+- Apply rings and groups to solve representative problems in abstract algebra.
+- Design small solutions that combine estimation, hypothesis testing and nonparametric tests.
+- Apply vector spaces and eigenvalues to solve representative problems in matrix theory.
+
+Syllabus:
+Unit 1: Statistics
+Covers hypothesis testing, p values and nonparametric tests; further study of estimation and regression analysis. Case studies and practical exercises reinforce the theory.
+Unit 2: Combinatorics
+Covers logic, sets and counting; further study of induction and recurrences. Guest lectures from industry practitioners are arranged.
+Unit 3: Matrix Theory
+Covers determinants, orthogonality and vector spaces; further study of vectors and eigenvalues. Guest lectures from industry practitioners are arranged.
+Unit 4: Scientific Computing
+Covers stability, finite differences and error analysis; further study of root finding and interpolation. Tutorial sessions focus on problem solving.
+Unit 5: Real Analysis
+Covers measure, compactness and Riemann integral; further study of uniform convergence and metric spaces. Students maintain a reflective learning journal.
+Unit 6: Abstract Algebra
+Covers subgroups, polynomials and groups; further study of fields and rings. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Anderson (2018). Statistics: Theory and Practice.
+- Iyer (2018). Numerical Methods: Theory and Practice.
+- Banerjee (2018). Abstract Algebra: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

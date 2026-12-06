@@ -1,0 +1,38 @@
+Course Title: Applied Fields and Waves
+Course Code: ECE125
+
+Prerequisites:
+- Computer Networks
+- Program Delivery
+
+Objectives:
+- To build a working understanding of electromagnetic theory, including transmission lines and wave propagation.
+- To enable learners to analyse problems involving GPIO, interrupts and sensor interfacing.
+- To enable learners to analyse problems involving layout, CMOS and synthesis.
+
+Learning Outcomes:
+- Evaluate the role of transfer functions within control systems.
+- Evaluate the role of Verilog within integrated circuits.
+- Evaluate the role of counters within digital logic design.
+
+Syllabus:
+Unit 1: Fields and Waves
+Covers Poynting vector, polarization and antennas; further study of Maxwell equations and waveguides. Tutorial sessions focus on problem solving.
+Unit 2: Digital Logic Design
+Covers counters, multiplexers and state machines; further study of combinational circuits and registers. Students maintain a reflective learning journal.
+Unit 3: VLSI Design
+Covers synthesis, timing analysis and CMOS; further study of Verilog and layout. Guest lectures from industry practitioners are arranged.
+Unit 4: Microcontroller Programming
+Covers serial communication, firmware and interrupts; further study of sensor interfacing and GPIO. Case studies and practical exercises reinforce the theory.
+Unit 5: Signal Analysis
+Covers Fourier transform, convolution and LTI systems; further study of filters and Z transform. Case studies and practical exercises reinforce the theory.
+Unit 6: Feedback Control
+Covers steady state error, state space and compensators; further study of Bode plots and root locus. Students maintain a reflective learning journal.
+
+Textbooks:
+- Anderson (2018). Signals and Systems: Theory and Practice.
+- Iyer (2018). Electromagnetic Theory: Theory and Practice.
+- Anderson (2018). Control Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

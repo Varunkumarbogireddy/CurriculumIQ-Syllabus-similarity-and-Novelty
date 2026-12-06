@@ -1,0 +1,38 @@
+Course Title: Introduction to Numerical Methods
+Course Code: MAT110
+
+Prerequisites:
+- Sensor Networks
+- Embedded Systems
+
+Objectives:
+- To provide exposure to cryptographic mathematics with emphasis on modular arithmetic.
+- To provide exposure to probability theory with emphasis on Bayes rule.
+- To enable learners to analyse problems involving sampling, ANOVA and estimation.
+
+Learning Outcomes:
+- Design small solutions that combine sampling, regression analysis and p values.
+- Design small solutions that combine Diophantine equations, congruences and factorization.
+- Design small solutions that combine finite differences, least squares and interpolation.
+
+Syllabus:
+Unit 1: Operations Research
+Covers network flows, sensitivity analysis and linear programming; further study of duality and convexity. Students maintain a reflective learning journal.
+Unit 2: Statistics
+Covers regression analysis, nonparametric tests and hypothesis testing; further study of sampling and p values. Tutorial sessions focus on problem solving.
+Unit 3: Combinatorics
+Covers counting, sets and induction; further study of permutations and relations. Guest lectures from industry practitioners are arranged.
+Unit 4: Scientific Computing
+Covers iterative solvers, finite differences and numerical integration; further study of interpolation and root finding. Guest lectures from industry practitioners are arranged.
+Unit 5: Random Processes
+Covers random variables, expectation and conditional probability; further study of moments and distributions. Guest lectures from industry practitioners are arranged.
+Unit 6: Cryptographic Mathematics
+Covers quadratic residues, RSA and factorization; further study of primes and Diophantine equations. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Anderson (2018). Number Theory: Theory and Practice.
+- Anderson (2018). Discrete Mathematics: Theory and Practice.
+- Evans (2018). Optimization: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

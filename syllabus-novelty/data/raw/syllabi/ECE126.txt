@@ -1,0 +1,36 @@
+Course Title: Advanced Digital Logic Design
+Course Code: ECE126
+
+Prerequisites:
+- Cloud Computing
+- Signals and Systems
+
+Objectives:
+- To enable learners to analyse problems involving smart devices, LoRa and telemetry.
+- To build a working understanding of power electronics, including motor drives and power quality.
+- To enable learners to analyse problems involving interrupts, RTOS and serial communication.
+
+Learning Outcomes:
+- Apply LoRa and sensors to solve representative problems in sensor networks.
+- Design small solutions that combine registers, multiplexers and counters.
+- Evaluate the role of oscillators within electronic devices.
+
+Syllabus:
+Unit 1: Digital Logic Design
+Covers Karnaugh maps, Boolean algebra and combinational circuits; further study of multiplexers and state machines. Case studies and practical exercises reinforce the theory.
+Unit 2: Microcontroller Programming
+Covers microcontrollers, RTOS and interrupts; further study of sensor interfacing and firmware. Guest lectures from industry practitioners are arranged.
+Unit 3: Power Electronics
+Covers thyristors, harmonics and motor drives; further study of PWM and inverters. Students maintain a reflective learning journal.
+Unit 4: Internet of Things
+Covers smart devices, gateways and low power protocols; further study of telemetry and sensors. Guest lectures from industry practitioners are arranged.
+Unit 5: Electronic Devices
+Covers amplifiers, operational amplifiers and oscillators; further study of biasing and feedback. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Fischer (2018). Internet of Things: Theory and Practice.
+- Iyer (2018). Embedded Systems: Theory and Practice.
+- Iyer (2018). Digital Logic Design: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

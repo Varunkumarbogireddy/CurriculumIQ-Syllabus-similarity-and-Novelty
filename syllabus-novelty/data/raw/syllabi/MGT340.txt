@@ -1,0 +1,38 @@
+Course Title: Introduction to Program Delivery
+Course Code: MGT340
+
+Prerequisites:
+- Financial Accounting
+- Differential Equations
+
+Objectives:
+- To provide exposure to data driven decisions with emphasis on dashboards.
+- To build a working understanding of corporate finance, including capital budgeting and cost of capital.
+- To build a working understanding of consumer marketing, including branding and advertising.
+
+Learning Outcomes:
+- Evaluate the role of organizational culture within human resource management.
+- Design small solutions that combine customer analytics, descriptive analytics and predictive modeling.
+- Apply corporate strategy and innovation strategy to solve representative problems in strategic management.
+
+Syllabus:
+Unit 1: Organizational Behavior
+Covers organizational culture, performance appraisal and motivation; further study of leadership and compensation. Students maintain a reflective learning journal.
+Unit 2: Business Strategy
+Covers competitive advantage, industry analysis and innovation strategy; further study of corporate strategy and strategic planning. Case studies and practical exercises reinforce the theory.
+Unit 3: Project Management
+Covers work breakdown structure, critical path and scheduling; further study of stakeholders and agile delivery. Guest lectures from industry practitioners are arranged.
+Unit 4: Financial Management
+Covers cost of capital, capital budgeting and valuation; further study of financial markets and risk and return. Case studies and practical exercises reinforce the theory.
+Unit 5: Marketing Management
+Covers positioning, pricing strategy and market research; further study of consumer behavior and advertising. Case studies and practical exercises reinforce the theory.
+Unit 6: Data Driven Decisions
+Covers A/B testing, data visualization and customer analytics; further study of forecasting and descriptive analytics. Students maintain a reflective learning journal.
+
+Textbooks:
+- Dasgupta (2018). Marketing Management: Theory and Practice.
+- Dasgupta (2018). Human Resource Management: Theory and Practice.
+- Chen (2018). Corporate Finance: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

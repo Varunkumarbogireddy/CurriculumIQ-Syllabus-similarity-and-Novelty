@@ -1,0 +1,36 @@
+Course Title: Fundamentals of System Software
+Course Code: CSE128
+
+Prerequisites:
+- Marketing Management
+- Dynamical Systems
+
+Objectives:
+- To enable learners to analyse problems involving deadlock, memory management and process scheduling.
+- To provide exposure to information security with emphasis on malware.
+- To enable learners to analyse problems involving DNS, TCP and switching.
+
+Learning Outcomes:
+- Apply congestion control and switching to solve representative problems in computer networks.
+- Apply textures and rasterization to solve representative problems in visual computing.
+- Apply threads and deadlock to solve representative problems in operating systems.
+
+Syllabus:
+Unit 1: Network Protocols
+Covers routing, DNS and congestion control; further study of TCP and HTTP. Guest lectures from industry practitioners are arranged.
+Unit 2: Visual Computing
+Covers ray tracing, shading and rendering pipeline; further study of clipping and animation. Students maintain a reflective learning journal.
+Unit 3: Operating Systems
+Covers virtual memory, paging and memory management; further study of process scheduling and threads. Case studies and practical exercises reinforce the theory.
+Unit 4: Cyber Security
+Covers firewalls, cryptography and authentication; further study of malware and access control. Tutorial sessions focus on problem solving.
+Unit 5: Distributed Systems
+Covers containers, consensus and microservices; further study of serverless and load balancing. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Anderson (2018). Operating Systems: Theory and Practice.
+- Fischer (2018). Computer Networks: Theory and Practice.
+- Fischer (2018). Information Security: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,38 @@
+Course Title: Advanced Matrix Theory
+Course Code: MAT322
+
+Prerequisites:
+- Probability Theory
+- Marketing Management
+
+Objectives:
+- To build a working understanding of numerical methods, including numerical integration and iterative solvers.
+- To enable learners to analyse problems involving centrality, connectivity and shortest paths.
+- To provide exposure to linear algebra with emphasis on eigenvalues.
+
+Learning Outcomes:
+- Evaluate the role of orthogonality within linear algebra.
+- Evaluate the role of cost of capital within financial management.
+- Design small solutions that combine Bayes rule, distributions and central limit theorem.
+
+Syllabus:
+Unit 1: Network Science
+Covers connectivity, random graphs and centrality; further study of spanning trees and shortest paths. Tutorial sessions focus on problem solving.
+Unit 2: Probability Theory
+Covers random variables, distributions and expectation; further study of Markov chains and moments. Guest lectures from industry practitioners are arranged.
+Unit 3: Matrix Theory
+Covers vectors, determinants and matrix decomposition; further study of rank and vector spaces. Guest lectures from industry practitioners are arranged.
+Unit 4: Cryptographic Mathematics
+Covers quadratic residues, factorization and primes; further study of RSA and Euler function. Case studies and practical exercises reinforce the theory.
+Unit 5: Corporate Finance
+Covers capital budgeting, working capital and leverage; further study of risk and return and cost of capital. Tutorial sessions focus on problem solving.
+Unit 6: Scientific Computing
+Covers error analysis, stability and iterative solvers; further study of numerical integration and finite differences. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Anderson (2018). Linear Algebra: Theory and Practice.
+- Iyer (2018). Numerical Methods: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

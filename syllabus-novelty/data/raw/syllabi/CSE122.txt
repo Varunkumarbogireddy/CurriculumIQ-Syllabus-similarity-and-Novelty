@@ -1,0 +1,36 @@
+Course Title: Applied Machine Learning
+Course Code: CSE122
+
+Prerequisites:
+- Financial Accounting
+- Production Systems
+
+Objectives:
+- To build a working understanding of cloud computing, including virtualization and serverless.
+- To enable learners to analyse problems involving concurrency control, normalization and transactions.
+- To build a working understanding of network protocols, including DNS and TCP.
+
+Learning Outcomes:
+- Evaluate the role of ER diagrams within data management.
+- Evaluate the role of switching within network protocols.
+- Design small solutions that combine transformations, ray tracing and clipping.
+
+Syllabus:
+Unit 1: Computer Networks
+Covers DNS, TCP and routing; further study of OSI model and HTTP. Students maintain a reflective learning journal.
+Unit 2: Machine Learning
+Covers classification, feature engineering and neural networks; further study of decision trees and cross validation. Students maintain a reflective learning journal.
+Unit 3: Cloud Computing
+Covers scalability, load balancing and containers; further study of serverless and replication. Tutorial sessions focus on problem solving.
+Unit 4: Data Management
+Covers ER diagrams, relational model and query optimization; further study of indexing and SQL. Tutorial sessions focus on problem solving.
+Unit 5: Visual Computing
+Covers rendering pipeline, rasterization and clipping; further study of transformations and textures. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Hoffman (2018). Computer Graphics: Theory and Practice.
+- Fischer (2018). Computer Networks: Theory and Practice.
+- Iyer (2018). Cloud Computing: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Principles of Operations Management
+Course Code: MGT120
+
+Prerequisites:
+- Data Structures and Algorithms
+- Optimization
+
+Objectives:
+- To enable learners to analyse problems involving budgeting, resource allocation and scheduling.
+- To enable learners to analyse problems involving market validation, startup funding and scaling.
+- To enable learners to analyse problems involving inventory control, scheduling and six sigma.
+
+Learning Outcomes:
+- Apply lean manufacturing and six sigma to solve representative problems in production systems.
+- Design small solutions that combine leverage, financial markets and valuation.
+- Evaluate the role of forecasting within business analytics.
+
+Syllabus:
+Unit 1: Production Systems
+Covers capacity planning, forecasting and six sigma; further study of lean manufacturing and scheduling. Guest lectures from industry practitioners are arranged.
+Unit 2: Corporate Finance
+Covers leverage, capital budgeting and working capital; further study of financial markets and cost of capital. Guest lectures from industry practitioners are arranged.
+Unit 3: Data Driven Decisions
+Covers customer analytics, A/B testing and KPIs; further study of forecasting and dashboards. Guest lectures from industry practitioners are arranged.
+Unit 4: Venture Creation
+Covers scaling, venture capital and pitching; further study of startup funding and founder skills. Tutorial sessions focus on problem solving.
+Unit 5: Program Delivery
+Covers stakeholders, work breakdown structure and critical path; further study of resource allocation and risk management. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Anderson (2018). Business Analytics: Theory and Practice.
+- Jensen (2018). Entrepreneurship: Theory and Practice.
+- Chen (2018). Corporate Finance: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

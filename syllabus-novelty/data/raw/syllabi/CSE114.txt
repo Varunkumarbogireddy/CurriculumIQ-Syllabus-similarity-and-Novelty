@@ -1,0 +1,36 @@
+Course Title: Principles of System Software
+Course Code: CSE114
+
+Prerequisites:
+- Signals and Systems
+- Algebraic Structures
+
+Objectives:
+- To provide exposure to system software with emphasis on memory management.
+- To provide exposure to visual computing with emphasis on animation.
+- To provide exposure to artificial intelligence with emphasis on heuristics.
+
+Learning Outcomes:
+- Apply congestion control and DNS to solve representative problems in computer networks.
+- Evaluate the role of threads within operating systems.
+- Apply shading and rasterization to solve representative problems in visual computing.
+
+Syllabus:
+Unit 1: System Software
+Covers virtual memory, deadlock and threads; further study of memory management and paging. Students maintain a reflective learning journal.
+Unit 2: Computer Networks
+Covers TCP, OSI model and switching; further study of HTTP and IP addressing. Guest lectures from industry practitioners are arranged.
+Unit 3: Visual Computing
+Covers rendering pipeline, animation and transformations; further study of rasterization and ray tracing. Guest lectures from industry practitioners are arranged.
+Unit 4: Intelligent Systems
+Covers heuristics, search strategies and constraint satisfaction; further study of logic and agents. Students maintain a reflective learning journal.
+Unit 5: Data Structures and Algorithms
+Covers heaps, complexity analysis and hashing; further study of greedy methods and dynamic programming. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Hoffman (2018). Computer Graphics: Theory and Practice.
+- Fischer (2018). Computer Networks: Theory and Practice.
+- Anderson (2018). Operating Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

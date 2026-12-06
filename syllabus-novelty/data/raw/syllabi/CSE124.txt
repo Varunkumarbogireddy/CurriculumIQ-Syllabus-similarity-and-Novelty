@@ -1,0 +1,38 @@
+Course Title: Introduction to Data Structures and Algorithms
+Course Code: CSE124
+
+Prerequisites:
+- Operations Research
+- Power Electronics
+
+Objectives:
+- To provide exposure to artificial intelligence with emphasis on constraint satisfaction.
+- To enable learners to analyse problems involving sentiment, machine translation and tokenization.
+- To enable learners to analyse problems involving DNS, OSI model and TCP.
+
+Learning Outcomes:
+- Apply OSI model and IP addressing to solve representative problems in computer networks.
+- Design small solutions that combine planning, constraint satisfaction and search strategies.
+- Apply textures and animation to solve representative problems in visual computing.
+
+Syllabus:
+Unit 1: Compiler Design
+Covers optimization passes, syntax trees and intermediate code; further study of grammars and lexical analysis. Tutorial sessions focus on problem solving.
+Unit 2: Computer Networks
+Covers TCP, routing and DNS; further study of IP addressing and HTTP. Guest lectures from industry practitioners are arranged.
+Unit 3: Computer Graphics
+Covers clipping, rendering pipeline and transformations; further study of ray tracing and textures. Students maintain a reflective learning journal.
+Unit 4: Text Analytics
+Covers machine translation, parsing and corpora; further study of tokenization and sentiment. Students maintain a reflective learning journal.
+Unit 5: Data Structures and Algorithms
+Covers complexity analysis, dynamic programming and greedy methods; further study of graphs and sorting. Tutorial sessions focus on problem solving.
+Unit 6: Artificial Intelligence
+Covers agents, constraint satisfaction and search strategies; further study of heuristics and planning. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Fischer (2018). Computer Networks: Theory and Practice.
+- Fischer (2018). Natural Language Processing: Theory and Practice.
+- Hoffman (2018). Computer Graphics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

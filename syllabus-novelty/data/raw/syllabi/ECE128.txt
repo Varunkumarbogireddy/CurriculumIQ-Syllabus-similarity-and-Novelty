@@ -1,0 +1,36 @@
+Course Title: Fundamentals of Wireless Networks
+Course Code: ECE128
+
+Prerequisites:
+- Algorithm Design
+- Real Analysis
+
+Objectives:
+- To enable learners to analyse problems involving low power protocols, smart devices and MQTT.
+- To enable learners to analyse problems involving cellular systems, 5G and OFDM.
+- To enable learners to analyse problems involving transistors, operational amplifiers and diodes.
+
+Learning Outcomes:
+- Apply transistors and oscillators to solve representative problems in analog circuits.
+- Apply MQTT and telemetry to solve representative problems in sensor networks.
+- Design small solutions that combine converters, motor drives and harmonics.
+
+Syllabus:
+Unit 1: Electronic Devices
+Covers frequency response of amplifiers, operational amplifiers and diodes; further study of transistors and amplifiers. Guest lectures from industry practitioners are arranged.
+Unit 2: Wireless Networks
+Covers fading, 5G and propagation models; further study of handoff and OFDM. Guest lectures from industry practitioners are arranged.
+Unit 3: Power Electronics
+Covers harmonics, converters and power quality; further study of PWM and inverters. Students maintain a reflective learning journal.
+Unit 4: Signals and Systems
+Covers frequency response, Laplace analysis and Z transform; further study of sampling and Fourier transform. Tutorial sessions focus on problem solving.
+Unit 5: Sensor Networks
+Covers low power protocols, gateways and smart devices; further study of telemetry and edge computing. Students maintain a reflective learning journal.
+
+Textbooks:
+- Dasgupta (2018). Analog Circuits: Theory and Practice.
+- Anderson (2018). Signals and Systems: Theory and Practice.
+- Fischer (2018). Internet of Things: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

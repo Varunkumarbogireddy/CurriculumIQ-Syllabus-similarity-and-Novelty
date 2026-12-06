@@ -1,0 +1,38 @@
+Course Title: Advanced Signal Analysis
+Course Code: ECE122
+
+Prerequisites:
+- Business Law
+- Embedded Systems
+
+Objectives:
+- To provide exposure to fields and waves with emphasis on polarization.
+- To build a working understanding of digital logic design, including registers and multiplexers.
+- To build a working understanding of wireless networks, including propagation models and 5G.
+
+Learning Outcomes:
+- Apply frequency response and LTI systems to solve representative problems in signals and systems.
+- Design small solutions that combine thyristors, PWM and motor drives.
+- Evaluate the role of flip flops within digital electronics.
+
+Syllabus:
+Unit 1: Mobile Communication
+Covers MIMO, propagation models and fading; further study of OFDM and 5G. Guest lectures from industry practitioners are arranged.
+Unit 2: Energy Conversion
+Covers inverters, thyristors and converters; further study of harmonics and power quality. Guest lectures from industry practitioners are arranged.
+Unit 3: Digital Logic Design
+Covers Boolean algebra, registers and Karnaugh maps; further study of multiplexers and combinational circuits. Tutorial sessions focus on problem solving.
+Unit 4: Signal Analysis
+Covers Z transform, sampling and frequency response; further study of Fourier transform and convolution. Tutorial sessions focus on problem solving.
+Unit 5: Control Systems
+Covers Bode plots, stability criteria and transfer functions; further study of root locus and compensators. Case studies and practical exercises reinforce the theory.
+Unit 6: Electromagnetic Theory
+Covers Poynting vector, boundary conditions and antennas; further study of polarization and Maxwell equations. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Evans (2018). Power Electronics: Theory and Practice.
+- Iyer (2018). Digital Logic Design: Theory and Practice.
+- Anderson (2018). Control Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

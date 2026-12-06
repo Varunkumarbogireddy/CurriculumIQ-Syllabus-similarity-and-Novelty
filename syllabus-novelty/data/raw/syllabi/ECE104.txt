@@ -1,0 +1,36 @@
+Course Title: Principles of Internet of Things
+Course Code: ECE104
+
+Prerequisites:
+- Artificial Intelligence
+- Venture Creation
+
+Objectives:
+- To provide exposure to integrated circuits with emphasis on synthesis.
+- To enable learners to analyse problems involving serial communication, sensor interfacing and RTOS.
+- To build a working understanding of sensor networks, including telemetry and sensors.
+
+Learning Outcomes:
+- Apply telemetry and edge computing to solve representative problems in sensor networks.
+- Apply interrupts and firmware to solve representative problems in embedded systems.
+- Evaluate the role of multiplexing within analog and digital communication.
+
+Syllabus:
+Unit 1: Communication Systems
+Covers channel capacity, bandwidth and error coding; further study of PCM and AM FM. Tutorial sessions focus on problem solving.
+Unit 2: Sensor Networks
+Covers MQTT, gateways and edge computing; further study of low power protocols and smart devices. Guest lectures from industry practitioners are arranged.
+Unit 3: Embedded Systems
+Covers serial communication, firmware and RTOS; further study of interrupts and sensor interfacing. Case studies and practical exercises reinforce the theory.
+Unit 4: Control Systems
+Covers transfer functions, stability criteria and state space; further study of PID controllers and Bode plots. Case studies and practical exercises reinforce the theory.
+Unit 5: VLSI Design
+Covers layout, standard cells and timing analysis; further study of Verilog and power dissipation. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Anderson (2018). VLSI Design: Theory and Practice.
+- Anderson (2018). Control Systems: Theory and Practice.
+- Iyer (2018). Embedded Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

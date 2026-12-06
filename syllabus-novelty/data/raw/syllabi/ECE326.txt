@@ -1,0 +1,36 @@
+Course Title: Applied Signals and Systems
+Course Code: ECE326
+
+Prerequisites:
+- Accounting Principles
+- Operations Research
+
+Objectives:
+- To provide exposure to energy conversion with emphasis on rectifiers.
+- To enable learners to analyse problems involving virtual memory, deadlock and memory management.
+- To provide exposure to embedded systems with emphasis on microcontrollers.
+
+Learning Outcomes:
+- Apply firmware and sensor interfacing to solve representative problems in microcontroller programming.
+- Design small solutions that combine convolution, sampling and Laplace analysis.
+- Design small solutions that combine thyristors, motor drives and PWM.
+
+Syllabus:
+Unit 1: Energy Conversion
+Covers motor drives, power quality and harmonics; further study of converters and inverters. Case studies and practical exercises reinforce the theory.
+Unit 2: Embedded Systems
+Covers firmware, GPIO and RTOS; further study of microcontrollers and serial communication. Guest lectures from industry practitioners are arranged.
+Unit 3: System Software
+Covers file systems, process scheduling and memory management; further study of deadlock and synchronization. Guest lectures from industry practitioners are arranged.
+Unit 4: Random Processes
+Covers Bayes rule, distributions and Markov chains; further study of random variables and expectation. Students maintain a reflective learning journal.
+Unit 5: Signal Analysis
+Covers Fourier transform, sampling and Z transform; further study of LTI systems and convolution. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Evans (2018). Power Electronics: Theory and Practice.
+- Anderson (2018). Signals and Systems: Theory and Practice.
+- Hoffman (2018). Probability Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

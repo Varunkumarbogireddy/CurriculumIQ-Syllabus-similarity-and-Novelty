@@ -1,0 +1,11 @@
+# Limitations (extend with your own findings from real data)
+- **Synthetic demo data**: bundled metrics are not evidence of real-world performance.
+- **Label subjectivity**: "overlap" is a judgement; report κ and treat disputed pairs carefully.
+- **Depth vs topic**: the features capture topic overlap well but depth/level (UG vs PG) only weakly → a typical error is Medium↔High.
+- **Parsing**: heading-based segmentation assumes "Objectives / Outcomes / Syllabus / Unit n:" style; scanned PDFs need OCR (not included).
+- **Pair-level split drops pairs** whose courses lie on different sides, shrinking the usable labelled set (~38 % dropped on the demo run).
+- **Out-of-vocabulary / domain shift**: a syllabus from an unseen field gets unreliable scores. The app warns when < 60 % of its vocabulary was seen in training.
+- **LSA fallback** is weaker than sentence embeddings; final results should use SBERT.
+- **Novelty** is relative to the corpus: a course can look "novel" only because similar courses are missing from the corpus.
+- **Statistics**: paired t-tests over 5 folds are indicative, not conclusive; folds share courses' neighbours.
+- Output is **decision support**; a committee must read the matched sections before acting.

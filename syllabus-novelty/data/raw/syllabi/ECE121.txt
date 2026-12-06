@@ -1,0 +1,36 @@
+Course Title: Applied Power Electronics
+Course Code: ECE121
+
+Prerequisites:
+- Signals and Systems
+- International Business
+
+Objectives:
+- To build a working understanding of internet of things, including edge computing and low power protocols.
+- To provide exposure to digital electronics with emphasis on multiplexers.
+- To build a working understanding of digital signal processing, including windowing and adaptive filters.
+
+Learning Outcomes:
+- Design small solutions that combine frequency response of amplifiers, biasing and amplifiers.
+- Design small solutions that combine registers, Karnaugh maps and flip flops.
+- Evaluate the role of thyristors within power electronics.
+
+Syllabus:
+Unit 1: Sensor Networks
+Covers edge computing, LoRa and gateways; further study of MQTT and low power protocols. Students maintain a reflective learning journal.
+Unit 2: Analog Circuits
+Covers diodes, operational amplifiers and feedback; further study of frequency response of amplifiers and oscillators. Students maintain a reflective learning journal.
+Unit 3: Digital Signal Processing
+Covers quantization, IIR filters and spectral analysis; further study of adaptive filters and FFT. Tutorial sessions focus on problem solving.
+Unit 4: Power Electronics
+Covers power quality, rectifiers and thyristors; further study of converters and PWM. Guest lectures from industry practitioners are arranged.
+Unit 5: Digital Electronics
+Covers Karnaugh maps, combinational circuits and state machines; further study of counters and flip flops. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Chen (2018). Digital Signal Processing: Theory and Practice.
+- Fischer (2018). Internet of Things: Theory and Practice.
+- Dasgupta (2018). Analog Circuits: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

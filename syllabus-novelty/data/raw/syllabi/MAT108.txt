@@ -1,0 +1,38 @@
+Course Title: Introduction to Algebraic Structures
+Course Code: MAT108
+
+Prerequisites:
+- Cryptographic Mathematics
+- Logistics
+
+Objectives:
+- To provide exposure to discrete mathematics with emphasis on sets.
+- To provide exposure to differential and integral calculus with emphasis on partial derivatives.
+- To build a working understanding of number theory, including congruences and modular arithmetic.
+
+Learning Outcomes:
+- Design small solutions that combine iterative solvers, stability and error analysis.
+- Apply permutations and induction to solve representative problems in discrete mathematics.
+- Apply primes and factorization to solve representative problems in cryptographic mathematics.
+
+Syllabus:
+Unit 1: Differential and Integral Calculus
+Covers continuity, Taylor expansion and multivariable functions; further study of series and derivatives. Students maintain a reflective learning journal.
+Unit 2: Algebraic Structures
+Covers groups, Galois theory and polynomials; further study of rings and homomorphisms. Case studies and practical exercises reinforce the theory.
+Unit 3: Statistical Inference
+Covers regression analysis, ANOVA and hypothesis testing; further study of p values and estimation. Case studies and practical exercises reinforce the theory.
+Unit 4: Scientific Computing
+Covers error analysis, finite differences and numerical integration; further study of iterative solvers and root finding. Guest lectures from industry practitioners are arranged.
+Unit 5: Number Theory
+Covers Euler function, modular arithmetic and RSA; further study of Diophantine equations and congruences. Case studies and practical exercises reinforce the theory.
+Unit 6: Discrete Mathematics
+Covers counting, logic and recurrences; further study of induction and relations. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Anderson (2018). Statistics: Theory and Practice.
+- Banerjee (2018). Abstract Algebra: Theory and Practice.
+- Anderson (2018). Discrete Mathematics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

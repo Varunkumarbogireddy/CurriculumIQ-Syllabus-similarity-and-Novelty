@@ -1,0 +1,36 @@
+Course Title: Applied Data Driven Decisions
+Course Code: MGT109
+
+Prerequisites:
+- Digital Electronics
+- Calculus
+
+Objectives:
+- To provide exposure to global trade with emphasis on foreign investment.
+- To build a working understanding of project management, including stakeholders and scheduling.
+- To provide exposure to logistics with emphasis on procurement.
+
+Learning Outcomes:
+- Apply warehousing and demand planning to solve representative problems in supply chain management.
+- Apply A/B testing and KPIs to solve representative problems in data driven decisions.
+- Apply exchange rates and tariffs to solve representative problems in international business.
+
+Syllabus:
+Unit 1: Supply Chain Management
+Covers distribution networks, bullwhip effect and demand planning; further study of reverse logistics and warehousing. Guest lectures from industry practitioners are arranged.
+Unit 2: Business Analytics
+Covers customer analytics, data visualization and KPIs; further study of dashboards and predictive modeling. Guest lectures from industry practitioners are arranged.
+Unit 3: Production Systems
+Covers scheduling, quality management and six sigma; further study of capacity planning and inventory control. Guest lectures from industry practitioners are arranged.
+Unit 4: Program Delivery
+Covers resource allocation, work breakdown structure and risk management; further study of scheduling and budgeting. Case studies and practical exercises reinforce the theory.
+Unit 5: Global Trade
+Covers cultural differences, export import and trade policy; further study of foreign investment and tariffs. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Banerjee (2018). Project Management: Theory and Practice.
+- Banerjee (2018). Supply Chain Management: Theory and Practice.
+- Gupta (2018). Operations Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

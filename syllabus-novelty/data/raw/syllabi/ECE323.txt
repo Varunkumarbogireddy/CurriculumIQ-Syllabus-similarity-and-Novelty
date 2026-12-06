@@ -1,0 +1,38 @@
+Course Title: Introduction to Digital Electronics
+Course Code: ECE323
+
+Prerequisites:
+- Accounting Principles
+- Consumer Marketing
+
+Objectives:
+- To enable learners to analyse problems involving timing analysis, synthesis and power dissipation.
+- To provide exposure to power electronics with emphasis on PWM.
+- To provide exposure to fields and waves with emphasis on Poynting vector.
+
+Learning Outcomes:
+- Apply synthesis and fabrication to solve representative problems in integrated circuits.
+- Evaluate the role of sampling within signals and systems.
+- Design small solutions that combine waveguides, transmission lines and wave propagation.
+
+Syllabus:
+Unit 1: Electromagnetic Theory
+Covers wave propagation, waveguides and boundary conditions; further study of polarization and antennas. Case studies and practical exercises reinforce the theory.
+Unit 2: Digital Logic Design
+Covers flip flops, counters and Karnaugh maps; further study of state machines and combinational circuits. Tutorial sessions focus on problem solving.
+Unit 3: VLSI Design
+Covers power dissipation, timing analysis and layout; further study of standard cells and fabrication. Students maintain a reflective learning journal.
+Unit 4: Energy Conversion
+Covers power quality, harmonics and rectifiers; further study of converters and inverters. Tutorial sessions focus on problem solving.
+Unit 5: Signal Analysis
+Covers frequency response, Laplace analysis and Fourier transform; further study of sampling and Z transform. Case studies and practical exercises reinforce the theory.
+Unit 6: Control Systems
+Covers stability criteria, PID controllers and state space; further study of transfer functions and compensators. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Iyer (2018). Digital Logic Design: Theory and Practice.
+- Anderson (2018). Signals and Systems: Theory and Practice.
+- Iyer (2018). Electromagnetic Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

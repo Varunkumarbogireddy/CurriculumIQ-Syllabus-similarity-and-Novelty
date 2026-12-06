@@ -1,0 +1,36 @@
+Course Title: Principles of Control Systems
+Course Code: ECE112
+
+Prerequisites:
+- Scientific Computing
+- Embedded Systems
+
+Objectives:
+- To enable learners to analyse problems involving cellular systems, OFDM and spectrum allocation.
+- To enable learners to analyse problems involving stability criteria, PID controllers and root locus.
+- To provide exposure to power electronics with emphasis on motor drives.
+
+Learning Outcomes:
+- Apply spectral analysis and FIR filters to solve representative problems in dsp algorithms.
+- Apply antennas and Poynting vector to solve representative problems in fields and waves.
+- Design small solutions that combine spectrum allocation, MIMO and OFDM.
+
+Syllabus:
+Unit 1: Mobile Communication
+Covers OFDM, cellular systems and 5G; further study of MIMO and propagation models. Tutorial sessions focus on problem solving.
+Unit 2: Fields and Waves
+Covers wave propagation, antennas and polarization; further study of waveguides and transmission lines. Students maintain a reflective learning journal.
+Unit 3: Feedback Control
+Covers stability criteria, steady state error and PID controllers; further study of transfer functions and Bode plots. Guest lectures from industry practitioners are arranged.
+Unit 4: Power Electronics
+Covers PWM, rectifiers and power quality; further study of inverters and converters. Guest lectures from industry practitioners are arranged.
+Unit 5: DSP Algorithms
+Covers adaptive filters, FIR filters and quantization; further study of multirate processing and FFT. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Chen (2018). Digital Signal Processing: Theory and Practice.
+- Iyer (2018). Electromagnetic Theory: Theory and Practice.
+- Evans (2018). Power Electronics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

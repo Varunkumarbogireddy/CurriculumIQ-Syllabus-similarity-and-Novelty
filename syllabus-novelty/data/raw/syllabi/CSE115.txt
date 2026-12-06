@@ -1,0 +1,36 @@
+Course Title: Fundamentals of Software Development Methods
+Course Code: CSE115
+
+Prerequisites:
+- Financial Accounting
+- Discrete Mathematics
+
+Objectives:
+- To provide exposure to software development methods with emphasis on testing.
+- To build a working understanding of system software, including synchronization and file systems.
+- To enable learners to analyse problems involving IP addressing, switching and OSI model.
+
+Learning Outcomes:
+- Evaluate the role of code generation within language processors.
+- Design small solutions that combine heuristics, reasoning and agents.
+- Design small solutions that combine file systems, threads and paging.
+
+Syllabus:
+Unit 1: Artificial Intelligence
+Covers search strategies, agents and reasoning; further study of planning and logic. Tutorial sessions focus on problem solving.
+Unit 2: Compiler Design
+Covers optimization passes, symbol tables and lexical analysis; further study of syntax trees and intermediate code. Guest lectures from industry practitioners are arranged.
+Unit 3: Software Development Methods
+Covers agile, testing and UML; further study of maintenance and project estimation. Tutorial sessions focus on problem solving.
+Unit 4: Network Protocols
+Covers congestion control, OSI model and IP addressing; further study of HTTP and TCP. Students maintain a reflective learning journal.
+Unit 5: Operating Systems
+Covers memory management, file systems and process scheduling; further study of threads and virtual memory. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Hoffman (2018). Software Engineering: Theory and Practice.
+- Fischer (2018). Computer Networks: Theory and Practice.
+- Jensen (2018). Artificial Intelligence: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

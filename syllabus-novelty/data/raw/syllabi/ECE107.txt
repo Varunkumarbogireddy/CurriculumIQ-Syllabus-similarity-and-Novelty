@@ -1,0 +1,36 @@
+Course Title: Principles of Power Electronics
+Course Code: ECE107
+
+Prerequisites:
+- Logistics
+- Communication Systems
+
+Objectives:
+- To build a working understanding of embedded systems, including microcontrollers and sensor interfacing.
+- To build a working understanding of statistics, including ANOVA and sampling.
+- To build a working understanding of energy conversion, including inverters and power quality.
+
+Learning Outcomes:
+- Evaluate the role of regression analysis within statistics.
+- Design small solutions that combine error coding, noise and bandwidth.
+- Evaluate the role of rectifiers within power electronics.
+
+Syllabus:
+Unit 1: Energy Conversion
+Covers power quality, thyristors and converters; further study of rectifiers and motor drives. Guest lectures from industry practitioners are arranged.
+Unit 2: Communication Systems
+Covers error coding, modulation and bandwidth; further study of AM FM and PCM. Tutorial sessions focus on problem solving.
+Unit 3: Embedded Systems
+Covers interrupts, sensor interfacing and serial communication; further study of GPIO and firmware. Tutorial sessions focus on problem solving.
+Unit 4: Mobile Communication
+Covers OFDM, cellular systems and 5G; further study of spectrum allocation and propagation models. Tutorial sessions focus on problem solving.
+Unit 5: Statistical Inference
+Covers hypothesis testing, ANOVA and confidence intervals; further study of nonparametric tests and sampling. Students maintain a reflective learning journal.
+
+Textbooks:
+- Jensen (2018). Communication Systems: Theory and Practice.
+- Iyer (2018). Embedded Systems: Theory and Practice.
+- Anderson (2018). Statistics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

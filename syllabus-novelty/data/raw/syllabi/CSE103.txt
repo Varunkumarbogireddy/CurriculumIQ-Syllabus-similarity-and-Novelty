@@ -1,0 +1,38 @@
+Course Title: Applied Artificial Intelligence
+Course Code: CSE103
+
+Prerequisites:
+- Computer Graphics
+- Marketing Management
+
+Objectives:
+- To provide exposure to compiler design with emphasis on code generation.
+- To build a working understanding of statistical learning, including cross validation and decision trees.
+- To build a working understanding of database systems, including normalization and relational model.
+
+Learning Outcomes:
+- Evaluate the role of knowledge representation within artificial intelligence.
+- Design small solutions that combine shading, clipping and ray tracing.
+- Evaluate the role of decision trees within machine learning.
+
+Syllabus:
+Unit 1: Intelligent Systems
+Covers reasoning, heuristics and knowledge representation; further study of constraint satisfaction and search strategies. Tutorial sessions focus on problem solving.
+Unit 2: Machine Learning
+Covers regression, neural networks and gradient descent; further study of feature engineering and cross validation. Tutorial sessions focus on problem solving.
+Unit 3: Computer Graphics
+Covers animation, rasterization and rendering pipeline; further study of shading and transformations. Guest lectures from industry practitioners are arranged.
+Unit 4: Network Protocols
+Covers HTTP, switching and DNS; further study of OSI model and routing. Students maintain a reflective learning journal.
+Unit 5: Compiler Design
+Covers intermediate code, optimization passes and grammars; further study of code generation and lexical analysis. Guest lectures from industry practitioners are arranged.
+Unit 6: Data Management
+Covers ER diagrams, transactions and SQL; further study of concurrency control and normalization. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Fischer (2018). Computer Networks: Theory and Practice.
+- Jensen (2018). Artificial Intelligence: Theory and Practice.
+- Hoffman (2018). Computer Graphics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

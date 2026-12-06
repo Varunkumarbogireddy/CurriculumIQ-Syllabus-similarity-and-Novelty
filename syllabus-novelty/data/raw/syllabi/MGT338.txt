@@ -1,0 +1,38 @@
+Course Title: Principles of Production Systems
+Course Code: MGT338
+
+Prerequisites:
+- Sensor Networks
+- Wireless Networks
+
+Objectives:
+- To provide exposure to strategic management with emphasis on strategic planning.
+- To build a working understanding of program delivery, including work breakdown structure and resource allocation.
+- To provide exposure to data driven decisions with emphasis on KPIs.
+
+Learning Outcomes:
+- Evaluate the role of KPIs within data driven decisions.
+- Apply forecasting and six sigma to solve representative problems in operations management.
+- Evaluate the role of stakeholders within project management.
+
+Syllabus:
+Unit 1: Program Delivery
+Covers budgeting, agile delivery and stakeholders; further study of critical path and work breakdown structure. Case studies and practical exercises reinforce the theory.
+Unit 2: Strategic Management
+Covers SWOT, mergers and competitive advantage; further study of industry analysis and strategic planning. Case studies and practical exercises reinforce the theory.
+Unit 3: Data Driven Decisions
+Covers predictive modeling, A/B testing and KPIs; further study of descriptive analytics and dashboards. Students maintain a reflective learning journal.
+Unit 4: Marketing Management
+Covers distribution channels, pricing strategy and consumer behavior; further study of positioning and branding. Guest lectures from industry practitioners are arranged.
+Unit 5: Production Systems
+Covers capacity planning, scheduling and lean manufacturing; further study of forecasting and process design. Students maintain a reflective learning journal.
+Unit 6: Business Law
+Covers contracts, ethics and regulation; further study of shareholder rights and arbitration. Students maintain a reflective learning journal.
+
+Textbooks:
+- Dasgupta (2018). Marketing Management: Theory and Practice.
+- Chen (2018). Strategic Management: Theory and Practice.
+- Anderson (2018). Business Analytics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

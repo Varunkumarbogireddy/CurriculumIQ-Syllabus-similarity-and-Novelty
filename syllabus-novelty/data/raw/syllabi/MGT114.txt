@@ -1,0 +1,36 @@
+Course Title: Advanced Business Strategy
+Course Code: MGT114
+
+Prerequisites:
+- Project Management
+- Statistical Inference
+
+Objectives:
+- To provide exposure to strategic management with emphasis on competitive advantage.
+- To provide exposure to business analytics with emphasis on A/B testing.
+- To provide exposure to project management with emphasis on stakeholders.
+
+Learning Outcomes:
+- Design small solutions that combine industry analysis, value chain and strategic planning.
+- Evaluate the role of cost of capital within financial management.
+- Design small solutions that combine stakeholders, resource allocation and agile delivery.
+
+Syllabus:
+Unit 1: Business Strategy
+Covers mergers, strategic planning and value chain; further study of competitive advantage and innovation strategy. Guest lectures from industry practitioners are arranged.
+Unit 2: Business Law
+Covers ethics, compliance and company law; further study of regulation and intellectual property. Guest lectures from industry practitioners are arranged.
+Unit 3: Data Driven Decisions
+Covers predictive modeling, dashboards and customer analytics; further study of KPIs and data visualization. Students maintain a reflective learning journal.
+Unit 4: Project Management
+Covers agile delivery, risk management and resource allocation; further study of work breakdown structure and budgeting. Guest lectures from industry practitioners are arranged.
+Unit 5: Corporate Finance
+Covers financial markets, cost of capital and leverage; further study of capital budgeting and dividend policy. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Hoffman (2018). Business Law: Theory and Practice.
+- Chen (2018). Strategic Management: Theory and Practice.
+- Anderson (2018). Business Analytics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

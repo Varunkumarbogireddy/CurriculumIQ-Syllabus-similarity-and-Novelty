@@ -1,0 +1,38 @@
+Course Title: Principles of Linear Algebra
+Course Code: MAT114
+
+Prerequisites:
+- Optimization
+- Visual Computing
+
+Objectives:
+- To provide exposure to linear algebra with emphasis on vectors.
+- To build a working understanding of discrete mathematics, including permutations and generating functions.
+- To enable learners to analyse problems involving quadratic residues, Euler function and factorization.
+
+Learning Outcomes:
+- Design small solutions that combine multivariable functions, derivatives and series.
+- Apply Bayes rule and expectation to solve representative problems in probability theory.
+- Apply fields and Galois theory to solve representative problems in algebraic structures.
+
+Syllabus:
+Unit 1: Combinatorics
+Covers counting, relations and logic; further study of induction and permutations. Students maintain a reflective learning journal.
+Unit 2: Algebraic Structures
+Covers groups, rings and homomorphisms; further study of Galois theory and modules. Students maintain a reflective learning journal.
+Unit 3: Differential and Integral Calculus
+Covers series, limits and partial derivatives; further study of derivatives and integration. Tutorial sessions focus on problem solving.
+Unit 4: Random Processes
+Covers moments, random variables and Bayes rule; further study of expectation and Markov chains. Students maintain a reflective learning journal.
+Unit 5: Number Theory
+Covers modular arithmetic, Diophantine equations and RSA; further study of factorization and Euler function. Students maintain a reflective learning journal.
+Unit 6: Matrix Theory
+Covers linear maps, eigenvalues and orthogonality; further study of vector spaces and determinants. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+- Anderson (2018). Discrete Mathematics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

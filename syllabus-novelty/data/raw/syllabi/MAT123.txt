@@ -1,0 +1,38 @@
+Course Title: Applied Cryptographic Mathematics
+Course Code: MAT123
+
+Prerequisites:
+- International Business
+- Matrix Theory
+
+Objectives:
+- To enable learners to analyse problems involving vectors, vector spaces and matrix decomposition.
+- To build a working understanding of scientific computing, including least squares and interpolation.
+- To enable learners to analyse problems involving RSA, Euler function and Diophantine equations.
+
+Learning Outcomes:
+- Design small solutions that combine continuity, integration and Taylor expansion.
+- Design small solutions that combine nonparametric tests, hypothesis testing and p values.
+- Evaluate the role of iterative solvers within numerical methods.
+
+Syllabus:
+Unit 1: Calculus
+Covers partial derivatives, continuity and limits; further study of multivariable functions and series. Tutorial sessions focus on problem solving.
+Unit 2: Scientific Computing
+Covers numerical integration, iterative solvers and least squares; further study of finite differences and error analysis. Case studies and practical exercises reinforce the theory.
+Unit 3: Linear Algebra
+Covers eigenvalues, orthogonality and matrix decomposition; further study of vectors and linear maps. Guest lectures from industry practitioners are arranged.
+Unit 4: Differential Equations
+Covers ordinary differential equations, Laplace transform and existence theorems; further study of phase portraits and partial differential equations. Case studies and practical exercises reinforce the theory.
+Unit 5: Statistics
+Covers regression analysis, p values and ANOVA; further study of sampling and estimation. Students maintain a reflective learning journal.
+Unit 6: Number Theory
+Covers Diophantine equations, quadratic residues and RSA; further study of primes and factorization. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Hoffman (2018). Calculus: Theory and Practice.
+- Chen (2018). Differential Equations: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

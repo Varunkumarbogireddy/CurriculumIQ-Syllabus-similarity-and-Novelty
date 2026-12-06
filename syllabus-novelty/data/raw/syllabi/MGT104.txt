@@ -1,0 +1,38 @@
+Course Title: Principles of Global Trade
+Course Code: MGT104
+
+Prerequisites:
+- Natural Language Processing
+- Internet of Things
+
+Objectives:
+- To provide exposure to strategic management with emphasis on SWOT.
+- To build a working understanding of global trade, including export import and trade policy.
+- To provide exposure to business law with emphasis on shareholder rights.
+
+Learning Outcomes:
+- Design small solutions that combine A/B testing, dashboards and KPIs.
+- Apply reverse logistics and transportation to solve representative problems in supply chain management.
+- Design small solutions that combine exchange rates, tariffs and cross border strategy.
+
+Syllabus:
+Unit 1: Strategic Management
+Covers strategic planning, competitive advantage and value chain; further study of SWOT and corporate strategy. Case studies and practical exercises reinforce the theory.
+Unit 2: Business Law
+Covers regulation, compliance and shareholder rights; further study of contracts and company law. Guest lectures from industry practitioners are arranged.
+Unit 3: Data Driven Decisions
+Covers KPIs, forecasting and dashboards; further study of predictive modeling and A/B testing. Tutorial sessions focus on problem solving.
+Unit 4: Supply Chain Management
+Covers procurement, vendor selection and distribution networks; further study of transportation and bullwhip effect. Case studies and practical exercises reinforce the theory.
+Unit 5: International Business
+Covers foreign investment, trade policy and tariffs; further study of exchange rates and globalization. Case studies and practical exercises reinforce the theory.
+Unit 6: Operations Management
+Covers six sigma, forecasting and process design; further study of scheduling and capacity planning. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Chen (2018). Strategic Management: Theory and Practice.
+- Banerjee (2018). Supply Chain Management: Theory and Practice.
+- Anderson (2018). Business Analytics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

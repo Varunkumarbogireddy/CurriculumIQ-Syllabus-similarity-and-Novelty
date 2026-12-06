@@ -1,0 +1,36 @@
+Course Title: Introduction to Corporate Finance
+Course Code: MGT122
+
+Prerequisites:
+- Electronic Devices
+- Information Security
+
+Objectives:
+- To enable learners to analyse problems involving financial markets, dividend policy and valuation.
+- To enable learners to analyse problems involving forecasting, inventory control and lean manufacturing.
+- To build a working understanding of business law, including shareholder rights and compliance.
+
+Learning Outcomes:
+- Apply capacity planning and forecasting to solve representative problems in operations management.
+- Apply critical path and work breakdown structure to solve representative problems in program delivery.
+- Apply arbitration and compliance to solve representative problems in business law.
+
+Syllabus:
+Unit 1: Corporate Governance
+Covers regulation, shareholder rights and compliance; further study of intellectual property and contracts. Tutorial sessions focus on problem solving.
+Unit 2: Financial Management
+Covers financial markets, risk and return and working capital; further study of cost of capital and valuation. Tutorial sessions focus on problem solving.
+Unit 3: Operations Management
+Covers quality management, process design and forecasting; further study of capacity planning and inventory control. Students maintain a reflective learning journal.
+Unit 4: Program Delivery
+Covers scheduling, agile delivery and budgeting; further study of risk management and resource allocation. Tutorial sessions focus on problem solving.
+Unit 5: Business Strategy
+Covers competitive advantage, value chain and industry analysis; further study of corporate strategy and mergers. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Banerjee (2018). Project Management: Theory and Practice.
+- Chen (2018). Corporate Finance: Theory and Practice.
+- Gupta (2018). Operations Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

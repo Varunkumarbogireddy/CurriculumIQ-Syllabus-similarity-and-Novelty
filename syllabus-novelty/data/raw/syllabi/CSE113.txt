@@ -1,0 +1,38 @@
+Course Title: Principles of Compiler Design
+Course Code: CSE113
+
+Prerequisites:
+- Network Science
+- Operations Management
+
+Objectives:
+- To provide exposure to cyber security with emphasis on public key.
+- To enable learners to analyse problems involving optimization passes, code generation and lexical analysis.
+- To enable learners to analyse problems involving IP addressing, congestion control and HTTP.
+
+Learning Outcomes:
+- Design small solutions that combine code generation, symbol tables and lexical analysis.
+- Design small solutions that combine firewalls, access control and public key.
+- Apply routing and OSI model to solve representative problems in computer networks.
+
+Syllabus:
+Unit 1: Distributed Systems
+Covers containers, serverless and virtualization; further study of load balancing and microservices. Guest lectures from industry practitioners are arranged.
+Unit 2: Software Engineering
+Covers maintenance, design patterns and UML; further study of testing and version control. Guest lectures from industry practitioners are arranged.
+Unit 3: Network Protocols
+Covers congestion control, HTTP and routing; further study of switching and OSI model. Guest lectures from industry practitioners are arranged.
+Unit 4: Cyber Security
+Covers risk assessment, access control and firewalls; further study of intrusion detection and public key. Tutorial sessions focus on problem solving.
+Unit 5: Compiler Design
+Covers code generation, parsing and syntax trees; further study of optimization passes and symbol tables. Students maintain a reflective learning journal.
+Unit 6: Text Analytics
+Covers sentiment, named entities and embeddings; further study of parsing and language models. Students maintain a reflective learning journal.
+
+Textbooks:
+- Gupta (2018). Compiler Design: Theory and Practice.
+- Fischer (2018). Computer Networks: Theory and Practice.
+- Fischer (2018). Natural Language Processing: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Introduction to Business Analytics
+Course Code: MGT308
+
+Prerequisites:
+- Information Security
+- Network Protocols
+
+Objectives:
+- To provide exposure to data driven decisions with emphasis on descriptive analytics.
+- To build a working understanding of fields and waves, including Poynting vector and antennas.
+- To build a working understanding of production systems, including six sigma and inventory control.
+
+Learning Outcomes:
+- Design small solutions that combine process design, six sigma and inventory control.
+- Apply market validation and scaling to solve representative problems in entrepreneurship.
+- Apply budgeting and resource allocation to solve representative problems in project management.
+
+Syllabus:
+Unit 1: Fields and Waves
+Covers polarization, antennas and wave propagation; further study of Maxwell equations and Poynting vector. Students maintain a reflective learning journal.
+Unit 2: Business Analytics
+Covers dashboards, descriptive analytics and forecasting; further study of predictive modeling and customer analytics. Students maintain a reflective learning journal.
+Unit 3: Production Systems
+Covers six sigma, lean manufacturing and process design; further study of scheduling and inventory control. Case studies and practical exercises reinforce the theory.
+Unit 4: Project Management
+Covers scheduling, agile delivery and resource allocation; further study of stakeholders and work breakdown structure. Guest lectures from industry practitioners are arranged.
+Unit 5: Venture Creation
+Covers lean canvas, scaling and business models; further study of venture capital and founder skills. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Banerjee (2018). Project Management: Theory and Practice.
+- Gupta (2018). Operations Management: Theory and Practice.
+- Jensen (2018). Entrepreneurship: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

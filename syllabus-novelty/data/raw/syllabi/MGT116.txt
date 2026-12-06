@@ -1,0 +1,36 @@
+Course Title: Introduction to Program Delivery
+Course Code: MGT116
+
+Prerequisites:
+- Embedded Systems
+- Feedback Control
+
+Objectives:
+- To provide exposure to international business with emphasis on tariffs.
+- To enable learners to analyse problems involving branding, pricing strategy and segmentation.
+- To enable learners to analyse problems involving work breakdown structure, critical path and scheduling.
+
+Learning Outcomes:
+- Design small solutions that combine positioning, segmentation and pricing strategy.
+- Evaluate the role of critical path within project management.
+- Design small solutions that combine mergers, strategic planning and value chain.
+
+Syllabus:
+Unit 1: Business Strategy
+Covers corporate strategy, mergers and strategic planning; further study of value chain and competitive advantage. Guest lectures from industry practitioners are arranged.
+Unit 2: Consumer Marketing
+Covers positioning, consumer behavior and branding; further study of pricing strategy and advertising. Guest lectures from industry practitioners are arranged.
+Unit 3: International Business
+Covers cross border strategy, tariffs and exchange rates; further study of cultural differences and globalization. Case studies and practical exercises reinforce the theory.
+Unit 4: Data Driven Decisions
+Covers KPIs, predictive modeling and A/B testing; further study of descriptive analytics and dashboards. Guest lectures from industry practitioners are arranged.
+Unit 5: Project Management
+Covers budgeting, critical path and stakeholders; further study of scheduling and work breakdown structure. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Anderson (2018). Business Analytics: Theory and Practice.
+- Banerjee (2018). Project Management: Theory and Practice.
+- Dasgupta (2018). Marketing Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

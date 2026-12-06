@@ -1,0 +1,36 @@
+Course Title: Introduction to Calculus
+Course Code: MAT307
+
+Prerequisites:
+- VLSI Design
+- Digital Electronics
+
+Objectives:
+- To provide exposure to network science with emphasis on shortest paths.
+- To build a working understanding of linear algebra, including determinants and linear maps.
+- To enable learners to analyse problems involving Z transform, sampling and Laplace analysis.
+
+Learning Outcomes:
+- Design small solutions that combine boundary value problems, phase portraits and Laplace transform.
+- Apply derivatives and continuity to solve representative problems in calculus.
+- Apply planar graphs and connectivity to solve representative problems in network science.
+
+Syllabus:
+Unit 1: Network Science
+Covers connectivity, planar graphs and shortest paths; further study of spanning trees and centrality. Students maintain a reflective learning journal.
+Unit 2: Calculus
+Covers derivatives, multivariable functions and limits; further study of integration and series. Guest lectures from industry practitioners are arranged.
+Unit 3: Linear Algebra
+Covers linear maps, orthogonality and vector spaces; further study of rank and determinants. Tutorial sessions focus on problem solving.
+Unit 4: Dynamical Systems
+Covers boundary value problems, stability and ordinary differential equations; further study of Fourier series and phase portraits. Guest lectures from industry practitioners are arranged.
+Unit 5: Signal Analysis
+Covers LTI systems, Fourier transform and Z transform; further study of filters and sampling. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Chen (2018). Graph Theory: Theory and Practice.
+- Anderson (2018). Signals and Systems: Theory and Practice.
+- Anderson (2018). Linear Algebra: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

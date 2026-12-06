@@ -1,0 +1,36 @@
+Course Title: Principles of Statistical Learning
+Course Code: CSE126
+
+Prerequisites:
+- Algebraic Structures
+- Embedded Systems
+
+Objectives:
+- To provide exposure to intelligent systems with emphasis on knowledge representation.
+- To enable learners to analyse problems involving rasterization, rendering pipeline and clipping.
+- To enable learners to analyse problems involving congestion control, DNS and switching.
+
+Learning Outcomes:
+- Design small solutions that combine knowledge representation, reasoning and planning.
+- Apply TCP and routing to solve representative problems in network protocols.
+- Design small solutions that combine regression analysis, estimation and sampling.
+
+Syllabus:
+Unit 1: Machine Learning
+Covers neural networks, decision trees and regression; further study of feature engineering and cross validation. Students maintain a reflective learning journal.
+Unit 2: Intelligent Systems
+Covers planning, search strategies and constraint satisfaction; further study of reasoning and logic. Tutorial sessions focus on problem solving.
+Unit 3: Visual Computing
+Covers rendering pipeline, rasterization and clipping; further study of textures and transformations. Case studies and practical exercises reinforce the theory.
+Unit 4: Network Protocols
+Covers HTTP, TCP and switching; further study of IP addressing and DNS. Tutorial sessions focus on problem solving.
+Unit 5: Statistics
+Covers confidence intervals, estimation and p values; further study of ANOVA and nonparametric tests. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Chen (2018). Machine Learning: Theory and Practice.
+- Fischer (2018). Computer Networks: Theory and Practice.
+- Anderson (2018). Statistics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

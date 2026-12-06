@@ -1,0 +1,36 @@
+Course Title: Principles of Network Protocols
+Course Code: CSE120
+
+Prerequisites:
+- Digital Logic Design
+- Project Management
+
+Objectives:
+- To build a working understanding of system software, including memory management and deadlock.
+- To build a working understanding of visual computing, including rendering pipeline and animation.
+- To enable learners to analyse problems involving corpora, parsing and embeddings.
+
+Learning Outcomes:
+- Evaluate the role of HTTP within computer networks.
+- Apply trees and sorting to solve representative problems in algorithm design.
+- Evaluate the role of ray tracing within visual computing.
+
+Syllabus:
+Unit 1: Text Analytics
+Covers embeddings, tokenization and machine translation; further study of language models and parsing. Students maintain a reflective learning journal.
+Unit 2: Algorithm Design
+Covers trees, heaps and sorting; further study of greedy methods and dynamic programming. Tutorial sessions focus on problem solving.
+Unit 3: Visual Computing
+Covers transformations, rasterization and rendering pipeline; further study of shading and clipping. Tutorial sessions focus on problem solving.
+Unit 4: Computer Networks
+Covers TCP, routing and congestion control; further study of DNS and switching. Guest lectures from industry practitioners are arranged.
+Unit 5: System Software
+Covers synchronization, memory management and virtual memory; further study of paging and file systems. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Gupta (2018). Data Structures and Algorithms: Theory and Practice.
+- Fischer (2018). Natural Language Processing: Theory and Practice.
+- Fischer (2018). Computer Networks: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

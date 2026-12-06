@@ -1,0 +1,38 @@
+Course Title: Applied Business Analytics
+Course Code: MAT325
+
+Prerequisites:
+- Visual Computing
+- Mobile Communication
+
+Objectives:
+- To build a working understanding of probability theory, including moments and distributions.
+- To build a working understanding of digital signal processing, including windowing and FFT.
+- To enable learners to analyse problems involving compactness, uniform convergence and sequences.
+
+Learning Outcomes:
+- Evaluate the role of vector spaces within matrix theory.
+- Evaluate the role of A/B testing within data driven decisions.
+- Evaluate the role of planar graphs within network science.
+
+Syllabus:
+Unit 1: Linear Algebra
+Covers matrix decomposition, orthogonality and vectors; further study of linear maps and eigenvalues. Students maintain a reflective learning journal.
+Unit 2: Data Driven Decisions
+Covers forecasting, customer analytics and data visualization; further study of A/B testing and KPIs. Students maintain a reflective learning journal.
+Unit 3: Real Analysis
+Covers metric spaces, measure and uniform convergence; further study of compactness and continuity proofs. Students maintain a reflective learning journal.
+Unit 4: Graph Theory
+Covers random graphs, centrality and shortest paths; further study of matching and planar graphs. Guest lectures from industry practitioners are arranged.
+Unit 5: Random Processes
+Covers Bayes rule, expectation and distributions; further study of random variables and Markov chains. Students maintain a reflective learning journal.
+Unit 6: Digital Signal Processing
+Covers windowing, FFT and multirate processing; further study of IIR filters and spectral analysis. Students maintain a reflective learning journal.
+
+Textbooks:
+- Iyer (2018). Real Analysis: Theory and Practice.
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Anderson (2018). Linear Algebra: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

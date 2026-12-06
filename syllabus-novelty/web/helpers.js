@@ -1,0 +1,14 @@
+const cu=el=>{const s=el.textContent,n=parseFloat(s),sf=s.replace(/[\d.]/g,"");if(isNaN(n))return;const t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/800);el.textContent=Math.round(n*(1-Math.pow(1-k,3)))+sf;if(k<1)requestAnimationFrame(f)})(t0)};
+const toast=m=>{const d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),1800)};
+const LS={g:k=>{try{return localStorage.getItem(k)}catch(e){return null}},s:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+const th=m=>{document.documentElement.dataset.theme=m;$("#tg").textContent=m==="dark"?"☀️":"🌙";LS.s("ciq_theme",m)};
+th(LS.g("ciq_theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));$("#tg").onclick=()=>th(document.documentElement.dataset.theme==="dark"?"light":"dark");
+const H=()=>{try{return JSON.parse(LS.g("ciq_h")||"[]")}catch(e){return[]}};
+function saveH(e){LS.s("ciq_h",JSON.stringify([e,...H()].slice(0,8)));drawH()}
+function drawH(){const h=H();$("#hl").innerHTML=h.map((e,i)=>`<div class="hi" data-i="${i}"><b>${esc((e.title||"Untitled").slice(0,40))}</b><br><small>Novelty ${pc(e.nov)}% · closest ${e.top} (${pc(e.sim)}%)<br>${new Date(e.time).toLocaleString()}</small></div>`).join("")||"<p class='mut'>Nothing yet. Analyse a syllabus and it will appear here.</p>";
+ document.querySelectorAll(".hi").forEach(el=>el.onclick=()=>{const e=h[+el.dataset.i];$("#hist").classList.remove("open");if(e.ex){document.querySelector("[data-m=sample]").click();$("#sel").value=e.ex}else{document.querySelector("[data-m=paste]").click();$("#txt").value=e.text||""}$("#go").click()})}
+$("#hb").onclick=()=>$("#hist").classList.toggle("open");$("#hx").onclick=()=>$("#hist").classList.remove("open");$("#hc").onclick=()=>{LS.s("ciq_h","[]");drawH()};drawH();
+const dz=$("#dz"),rd=f=>f&&f.text().then(t=>{$("#txt").value=t;document.querySelector("[data-m=paste]").click();toast("Loaded "+f.name)});
+dz.onclick=()=>$("#file").click();["dragover","dragenter"].forEach(e=>dz.addEventListener(e,x=>{x.preventDefault();dz.classList.add("over")}));["dragleave","drop"].forEach(e=>dz.addEventListener(e,()=>dz.classList.remove("over")));dz.addEventListener("drop",x=>{x.preventDefault();rd(x.dataTransfer.files[0])});
+function copySum(){const t=R.rows[0],s=`CurriculumIQ summary: "${CUR.title}"\nNovelty ${pc(R.nov)}% (${band(R.nov)}). Closest: ${t.o.id} ${t.o.title} (${pc(t.sim)}%, ${t.cls} overlap). ${pc(R.cov)}% of units already covered elsewhere.`;(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(()=>toast("Summary copied"),()=>{const a=document.createElement("textarea");a.value=s;document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(e){}a.remove();toast("Summary copied")})}
+addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key==="Enter")$("#go").click();if(e.key==="Escape")$("#hist").classList.remove("open")});

@@ -1,0 +1,38 @@
+Course Title: Principles of Operations Research
+Course Code: MAT112
+
+Prerequisites:
+- Data Management
+- Mobile Communication
+
+Objectives:
+- To build a working understanding of calculus, including series and integration.
+- To provide exposure to discrete mathematics with emphasis on counting.
+- To provide exposure to optimization with emphasis on simplex.
+
+Learning Outcomes:
+- Design small solutions that combine homomorphisms, subgroups and polynomials.
+- Apply derivatives and partial derivatives to solve representative problems in calculus.
+- Apply generating functions and induction to solve representative problems in discrete mathematics.
+
+Syllabus:
+Unit 1: Discrete Mathematics
+Covers relations, sets and generating functions; further study of counting and permutations. Students maintain a reflective learning journal.
+Unit 2: Random Processes
+Covers Bayes rule, conditional probability and moments; further study of Markov chains and central limit theorem. Case studies and practical exercises reinforce the theory.
+Unit 3: Optimization
+Covers Lagrange multipliers, network flows and linear programming; further study of integer programming and sensitivity analysis. Case studies and practical exercises reinforce the theory.
+Unit 4: Differential and Integral Calculus
+Covers derivatives, integration and multivariable functions; further study of limits and Taylor expansion. Case studies and practical exercises reinforce the theory.
+Unit 5: Statistics
+Covers sampling, regression analysis and ANOVA; further study of p values and nonparametric tests. Tutorial sessions focus on problem solving.
+Unit 6: Algebraic Structures
+Covers fields, subgroups and rings; further study of polynomials and homomorphisms. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Evans (2018). Optimization: Theory and Practice.
+- Banerjee (2018). Abstract Algebra: Theory and Practice.
+- Anderson (2018). Discrete Mathematics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Applied Data Management
+Course Code: CSE118
+
+Prerequisites:
+- Machine Learning
+- Calculus
+
+Objectives:
+- To provide exposure to algorithm design with emphasis on dynamic programming.
+- To provide exposure to data management with emphasis on indexing.
+- To provide exposure to visual computing with emphasis on textures.
+
+Learning Outcomes:
+- Apply heaps and greedy methods to solve representative problems in algorithm design.
+- Design small solutions that combine named entities, parsing and tokenization.
+- Design small solutions that combine shading, rasterization and animation.
+
+Syllabus:
+Unit 1: Text Analytics
+Covers sentiment, embeddings and machine translation; further study of language models and named entities. Guest lectures from industry practitioners are arranged.
+Unit 2: Data Management
+Covers concurrency control, indexing and query optimization; further study of normalization and ER diagrams. Tutorial sessions focus on problem solving.
+Unit 3: Computer Graphics
+Covers animation, transformations and clipping; further study of shading and rendering pipeline. Tutorial sessions focus on problem solving.
+Unit 4: Data Structures and Algorithms
+Covers graphs, hashing and complexity analysis; further study of sorting and greedy methods. Case studies and practical exercises reinforce the theory.
+Unit 5: Operations Management
+Covers process design, scheduling and inventory control; further study of capacity planning and six sigma. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Dasgupta (2018). Database Systems: Theory and Practice.
+- Gupta (2018). Data Structures and Algorithms: Theory and Practice.
+- Gupta (2018). Operations Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

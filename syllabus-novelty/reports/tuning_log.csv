@@ -1,0 +1,4 @@
+method,model,best_params,cv_macro_f1,n_evals,seconds,note
+grid,Random Forest,"{""n_estimators"": 300, ""max_depth"": null, ""min_samples_leaf"": 1}",0.8987,8.0,23.7,
+random,Gradient Boosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""max_leaf_nodes"": 15, ""l2_regularization"": 2.0}",0.9047,14.0,21.8,
+bayesian-optuna,Gradient Boosting,,,,,skipped (package not installed)

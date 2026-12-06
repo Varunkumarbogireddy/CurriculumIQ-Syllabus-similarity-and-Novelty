@@ -1,0 +1,36 @@
+Course Title: Introduction to Microcontroller Programming
+Course Code: ECE108
+
+Prerequisites:
+- Feedback Control
+- Embedded Systems
+
+Objectives:
+- To build a working understanding of microcontroller programming, including firmware and RTOS.
+- To enable learners to analyse problems involving frequency response, Laplace analysis and sampling.
+- To enable learners to analyse problems involving fading, MIMO and OFDM.
+
+Learning Outcomes:
+- Apply PID controllers and stability criteria to solve representative problems in feedback control.
+- Evaluate the role of spectral analysis within digital signal processing.
+- Design small solutions that combine RTOS, GPIO and microcontrollers.
+
+Syllabus:
+Unit 1: Wireless Networks
+Covers handoff, fading and cellular systems; further study of 5G and spectrum allocation. Tutorial sessions focus on problem solving.
+Unit 2: Signal Analysis
+Covers filters, convolution and LTI systems; further study of sampling and Z transform. Case studies and practical exercises reinforce the theory.
+Unit 3: DSP Algorithms
+Covers FFT, IIR filters and adaptive filters; further study of quantization and spectral analysis. Case studies and practical exercises reinforce the theory.
+Unit 4: Control Systems
+Covers PID controllers, compensators and state space; further study of Bode plots and steady state error. Guest lectures from industry practitioners are arranged.
+Unit 5: Embedded Systems
+Covers interrupts, microcontrollers and RTOS; further study of sensor interfacing and GPIO. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Iyer (2018). Embedded Systems: Theory and Practice.
+- Hoffman (2018). Wireless Networks: Theory and Practice.
+- Anderson (2018). Control Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

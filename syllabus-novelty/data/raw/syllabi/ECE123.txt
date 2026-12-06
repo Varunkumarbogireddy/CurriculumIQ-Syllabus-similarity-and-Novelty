@@ -1,0 +1,36 @@
+Course Title: Advanced VLSI Design
+Course Code: ECE123
+
+Prerequisites:
+- Embedded Systems
+- Differential and Integral Calculus
+
+Objectives:
+- To build a working understanding of analog and digital communication, including channel capacity and error coding.
+- To enable learners to analyse problems involving power dissipation, fabrication and synthesis.
+- To provide exposure to digital electronics with emphasis on multiplexers.
+
+Learning Outcomes:
+- Design small solutions that combine flip flops, state machines and registers.
+- Design small solutions that combine GPIO, RTOS and sensor interfacing.
+- Design small solutions that combine multiplexing, modulation and channel capacity.
+
+Syllabus:
+Unit 1: Digital Logic Design
+Covers Boolean algebra, flip flops and combinational circuits; further study of counters and state machines. Case studies and practical exercises reinforce the theory.
+Unit 2: Analog and Digital Communication
+Covers multiplexing, error coding and channel capacity; further study of bandwidth and noise. Students maintain a reflective learning journal.
+Unit 3: Feedback Control
+Covers root locus, Bode plots and transfer functions; further study of compensators and stability criteria. Guest lectures from industry practitioners are arranged.
+Unit 4: Integrated Circuits
+Covers synthesis, layout and timing analysis; further study of fabrication and CMOS. Tutorial sessions focus on problem solving.
+Unit 5: Embedded Systems
+Covers timers, sensor interfacing and microcontrollers; further study of firmware and RTOS. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Anderson (2018). Control Systems: Theory and Practice.
+- Iyer (2018). Embedded Systems: Theory and Practice.
+- Jensen (2018). Communication Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

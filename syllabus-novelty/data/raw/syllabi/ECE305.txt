@@ -1,0 +1,36 @@
+Course Title: Advanced Internet of Things
+Course Code: ECE305
+
+Prerequisites:
+- System Software
+- Fields and Waves
+
+Objectives:
+- To enable learners to analyse problems involving modulation, error coding and AM FM.
+- To build a working understanding of electromagnetic theory, including transmission lines and boundary conditions.
+- To enable learners to analyse problems involving multiplexers, flip flops and combinational circuits.
+
+Learning Outcomes:
+- Apply sensors and telemetry to solve representative problems in sensor networks.
+- Apply PCM and AM FM to solve representative problems in analog and digital communication.
+- Design small solutions that combine iterative solvers, least squares and interpolation.
+
+Syllabus:
+Unit 1: Sensor Networks
+Covers gateways, edge computing and MQTT; further study of LoRa and sensors. Tutorial sessions focus on problem solving.
+Unit 2: Digital Logic Design
+Covers multiplexers, state machines and flip flops; further study of combinational circuits and Karnaugh maps. Tutorial sessions focus on problem solving.
+Unit 3: Communication Systems
+Covers error coding, modulation and noise; further study of bandwidth and channel capacity. Tutorial sessions focus on problem solving.
+Unit 4: Numerical Methods
+Covers numerical integration, iterative solvers and least squares; further study of stability and error analysis. Case studies and practical exercises reinforce the theory.
+Unit 5: Fields and Waves
+Covers waveguides, Maxwell equations and polarization; further study of boundary conditions and Poynting vector. Students maintain a reflective learning journal.
+
+Textbooks:
+- Iyer (2018). Digital Logic Design: Theory and Practice.
+- Iyer (2018). Numerical Methods: Theory and Practice.
+- Fischer (2018). Internet of Things: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Applied Consumer Marketing
+Course Code: MGT106
+
+Prerequisites:
+- Production Systems
+- Dynamical Systems
+
+Objectives:
+- To build a working understanding of project management, including scheduling and critical path.
+- To build a working understanding of business law, including regulation and shareholder rights.
+- To provide exposure to consumer marketing with emphasis on distribution channels.
+
+Learning Outcomes:
+- Apply scheduling and work breakdown structure to solve representative problems in program delivery.
+- Apply journal entries and depreciation to solve representative problems in accounting principles.
+- Design small solutions that combine shareholder rights, company law and compliance.
+
+Syllabus:
+Unit 1: Business Law
+Covers contracts, shareholder rights and company law; further study of compliance and intellectual property. Guest lectures from industry practitioners are arranged.
+Unit 2: Project Management
+Covers stakeholders, budgeting and risk management; further study of work breakdown structure and agile delivery. Guest lectures from industry practitioners are arranged.
+Unit 3: Entrepreneurship
+Covers business models, startup funding and lean canvas; further study of founder skills and market validation. Tutorial sessions focus on problem solving.
+Unit 4: Financial Accounting
+Covers balance sheet, income statement and ratio analysis; further study of auditing basics and cash flow. Students maintain a reflective learning journal.
+Unit 5: Marketing Management
+Covers consumer behavior, distribution channels and positioning; further study of advertising and pricing strategy. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Banerjee (2018). Project Management: Theory and Practice.
+- Dasgupta (2018). Marketing Management: Theory and Practice.
+- Hoffman (2018). Business Law: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

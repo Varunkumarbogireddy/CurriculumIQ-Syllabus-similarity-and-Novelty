@@ -1,0 +1,38 @@
+Course Title: Advanced Mobile Communication
+Course Code: MAT309
+
+Prerequisites:
+- Number Theory
+- Integrated Circuits
+
+Objectives:
+- To provide exposure to wireless networks with emphasis on fading.
+- To provide exposure to linear algebra with emphasis on determinants.
+- To build a working understanding of operations research, including network flows and convexity.
+
+Learning Outcomes:
+- Apply handoff and propagation models to solve representative problems in mobile communication.
+- Evaluate the role of IP addressing within network protocols.
+- Evaluate the role of subgroups within algebraic structures.
+
+Syllabus:
+Unit 1: Abstract Algebra
+Covers subgroups, rings and groups; further study of modules and fields. Tutorial sessions focus on problem solving.
+Unit 2: Computer Networks
+Covers switching, HTTP and routing; further study of DNS and TCP. Tutorial sessions focus on problem solving.
+Unit 3: Wireless Networks
+Covers MIMO, handoff and spectrum allocation; further study of fading and propagation models. Students maintain a reflective learning journal.
+Unit 4: Operations Research
+Covers sensitivity analysis, duality and linear programming; further study of Lagrange multipliers and network flows. Case studies and practical exercises reinforce the theory.
+Unit 5: Scientific Computing
+Covers error analysis, numerical integration and iterative solvers; further study of root finding and finite differences. Students maintain a reflective learning journal.
+Unit 6: Matrix Theory
+Covers vectors, vector spaces and determinants; further study of rank and orthogonality. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Hoffman (2018). Wireless Networks: Theory and Practice.
+- Anderson (2018). Linear Algebra: Theory and Practice.
+- Fischer (2018). Computer Networks: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

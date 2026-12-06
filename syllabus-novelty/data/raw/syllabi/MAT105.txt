@@ -1,0 +1,36 @@
+Course Title: Advanced Network Science
+Course Code: MAT105
+
+Prerequisites:
+- Algebraic Structures
+- VLSI Design
+
+Objectives:
+- To build a working understanding of dynamical systems, including partial differential equations and boundary value problems.
+- To build a working understanding of network science, including spanning trees and matching.
+- To provide exposure to random processes with emphasis on distributions.
+
+Learning Outcomes:
+- Design small solutions that combine spanning trees, coloring and centrality.
+- Evaluate the role of central limit theorem within random processes.
+- Design small solutions that combine stability, Fourier series and ordinary differential equations.
+
+Syllabus:
+Unit 1: Discrete Mathematics
+Covers logic, counting and recurrences; further study of induction and generating functions. Guest lectures from industry practitioners are arranged.
+Unit 2: Scientific Computing
+Covers finite differences, least squares and stability; further study of interpolation and error analysis. Students maintain a reflective learning journal.
+Unit 3: Network Science
+Covers matching, centrality and shortest paths; further study of spanning trees and coloring. Case studies and practical exercises reinforce the theory.
+Unit 4: Dynamical Systems
+Covers existence theorems, Laplace transform and Fourier series; further study of stability and partial differential equations. Case studies and practical exercises reinforce the theory.
+Unit 5: Random Processes
+Covers conditional probability, expectation and distributions; further study of Bayes rule and moments. Students maintain a reflective learning journal.
+
+Textbooks:
+- Chen (2018). Graph Theory: Theory and Practice.
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Iyer (2018). Numerical Methods: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

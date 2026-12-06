@@ -1,0 +1,36 @@
+Course Title: Advanced Database Systems
+Course Code: MGT129
+
+Prerequisites:
+- Computer Networks
+- Network Science
+
+Objectives:
+- To enable learners to analyse problems involving agile delivery, stakeholders and risk management.
+- To provide exposure to business law with emphasis on compliance.
+- To provide exposure to financial accounting with emphasis on ledgers.
+
+Learning Outcomes:
+- Apply ER diagrams and transactions to solve representative problems in data management.
+- Evaluate the role of ledgers within financial accounting.
+- Apply risk management and budgeting to solve representative problems in project management.
+
+Syllabus:
+Unit 1: Program Delivery
+Covers work breakdown structure, stakeholders and agile delivery; further study of budgeting and resource allocation. Guest lectures from industry practitioners are arranged.
+Unit 2: Financial Accounting
+Covers ledgers, income statement and auditing basics; further study of depreciation and cash flow. Tutorial sessions focus on problem solving.
+Unit 3: Business Law
+Covers regulation, company law and ethics; further study of compliance and contracts. Tutorial sessions focus on problem solving.
+Unit 4: Strategic Management
+Covers SWOT, industry analysis and competitive advantage; further study of innovation strategy and corporate strategy. Tutorial sessions focus on problem solving.
+Unit 5: Database Systems
+Covers SQL, transactions and normalization; further study of concurrency control and query optimization. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Hoffman (2018). Business Law: Theory and Practice.
+- Dasgupta (2018). Database Systems: Theory and Practice.
+- Banerjee (2018). Financial Accounting: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

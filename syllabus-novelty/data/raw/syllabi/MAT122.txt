@@ -1,0 +1,36 @@
+Course Title: Applied Linear Algebra
+Course Code: MAT122
+
+Prerequisites:
+- Intelligent Systems
+- Network Protocols
+
+Objectives:
+- To enable learners to analyse problems involving vector spaces, linear maps and determinants.
+- To build a working understanding of scientific computing, including interpolation and stability.
+- To build a working understanding of statistics, including nonparametric tests and confidence intervals.
+
+Learning Outcomes:
+- Design small solutions that combine error analysis, least squares and stability.
+- Design small solutions that combine matrix decomposition, eigenvalues and rank.
+- Design small solutions that combine simplex, duality and convexity.
+
+Syllabus:
+Unit 1: Linear Algebra
+Covers vector spaces, determinants and vectors; further study of eigenvalues and matrix decomposition. Tutorial sessions focus on problem solving.
+Unit 2: Random Processes
+Covers Markov chains, random variables and distributions; further study of expectation and Bayes rule. Guest lectures from industry practitioners are arranged.
+Unit 3: Operations Research
+Covers linear programming, sensitivity analysis and integer programming; further study of convexity and simplex. Case studies and practical exercises reinforce the theory.
+Unit 4: Numerical Methods
+Covers error analysis, interpolation and least squares; further study of root finding and numerical integration. Case studies and practical exercises reinforce the theory.
+Unit 5: Statistics
+Covers p values, nonparametric tests and confidence intervals; further study of sampling and hypothesis testing. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Evans (2018). Optimization: Theory and Practice.
+- Iyer (2018). Numerical Methods: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

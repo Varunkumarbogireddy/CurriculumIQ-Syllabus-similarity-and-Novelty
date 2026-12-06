@@ -1,0 +1,36 @@
+Course Title: Advanced Linear Algebra
+Course Code: MAT106
+
+Prerequisites:
+- Strategic Management
+- Financial Management
+
+Objectives:
+- To enable learners to analyse problems involving completeness, measure and compactness.
+- To enable learners to analyse problems involving determinants, eigenvalues and linear maps.
+- To provide exposure to graph theory with emphasis on random graphs.
+
+Learning Outcomes:
+- Apply determinants and rank to solve representative problems in linear algebra.
+- Apply Euler function and modular arithmetic to solve representative problems in number theory.
+- Apply continuity proofs and completeness to solve representative problems in mathematical analysis.
+
+Syllabus:
+Unit 1: Linear Algebra
+Covers linear maps, vector spaces and rank; further study of matrix decomposition and orthogonality. Case studies and practical exercises reinforce the theory.
+Unit 2: Real Analysis
+Covers uniform convergence, Riemann integral and compactness; further study of sequences and completeness. Case studies and practical exercises reinforce the theory.
+Unit 3: Network Science
+Covers connectivity, shortest paths and centrality; further study of coloring and spanning trees. Students maintain a reflective learning journal.
+Unit 4: Number Theory
+Covers modular arithmetic, primes and Diophantine equations; further study of quadratic residues and Euler function. Case studies and practical exercises reinforce the theory.
+Unit 5: Venture Creation
+Covers business models, lean canvas and scaling; further study of pitching and venture capital. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Chen (2018). Graph Theory: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+- Iyer (2018). Real Analysis: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

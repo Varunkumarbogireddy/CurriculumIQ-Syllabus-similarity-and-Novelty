@@ -1,0 +1,38 @@
+Course Title: Fundamentals of Statistical Inference
+Course Code: MAT115
+
+Prerequisites:
+- Natural Language Processing
+- Random Processes
+
+Objectives:
+- To provide exposure to probability theory with emphasis on expectation.
+- To provide exposure to optimization with emphasis on convexity.
+- To enable learners to analyse problems involving nonparametric tests, p values and ANOVA.
+
+Learning Outcomes:
+- Apply hypothesis testing and confidence intervals to solve representative problems in statistics.
+- Apply expectation and Markov chains to solve representative problems in probability theory.
+- Apply sequences and metric spaces to solve representative problems in mathematical analysis.
+
+Syllabus:
+Unit 1: Graph Theory
+Covers connectivity, shortest paths and centrality; further study of matching and random graphs. Tutorial sessions focus on problem solving.
+Unit 2: Random Processes
+Covers moments, Bayes rule and conditional probability; further study of distributions and central limit theorem. Guest lectures from industry practitioners are arranged.
+Unit 3: Discrete Mathematics
+Covers counting, logic and induction; further study of permutations and generating functions. Students maintain a reflective learning journal.
+Unit 4: Mathematical Analysis
+Covers continuity proofs, measure and completeness; further study of sequences and metric spaces. Tutorial sessions focus on problem solving.
+Unit 5: Statistics
+Covers estimation, hypothesis testing and regression analysis; further study of confidence intervals and ANOVA. Case studies and practical exercises reinforce the theory.
+Unit 6: Optimization
+Covers duality, convexity and integer programming; further study of network flows and linear programming. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Iyer (2018). Real Analysis: Theory and Practice.
+- Hoffman (2018). Probability Theory: Theory and Practice.
+- Chen (2018). Graph Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

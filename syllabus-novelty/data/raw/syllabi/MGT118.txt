@@ -1,0 +1,36 @@
+Course Title: Introduction to Organizational Behavior
+Course Code: MGT118
+
+Prerequisites:
+- International Business
+- Marketing Management
+
+Objectives:
+- To enable learners to analyse problems involving corporate strategy, competitive advantage and industry analysis.
+- To provide exposure to algorithm design with emphasis on graphs.
+- To provide exposure to consumer marketing with emphasis on market research.
+
+Learning Outcomes:
+- Evaluate the role of team dynamics within human resource management.
+- Design small solutions that combine auditing basics, ratio analysis and ledgers.
+- Evaluate the role of strategic planning within business strategy.
+
+Syllabus:
+Unit 1: Financial Accounting
+Covers ratio analysis, income statement and journal entries; further study of ledgers and depreciation. Case studies and practical exercises reinforce the theory.
+Unit 2: Human Resource Management
+Covers organizational culture, compensation and team dynamics; further study of training and performance appraisal. Tutorial sessions focus on problem solving.
+Unit 3: Consumer Marketing
+Covers advertising, consumer behavior and market research; further study of segmentation and positioning. Tutorial sessions focus on problem solving.
+Unit 4: Business Strategy
+Covers industry analysis, corporate strategy and mergers; further study of SWOT and competitive advantage. Case studies and practical exercises reinforce the theory.
+Unit 5: Algorithm Design
+Covers graphs, dynamic programming and complexity analysis; further study of sorting and greedy methods. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Gupta (2018). Data Structures and Algorithms: Theory and Practice.
+- Banerjee (2018). Financial Accounting: Theory and Practice.
+- Chen (2018). Strategic Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

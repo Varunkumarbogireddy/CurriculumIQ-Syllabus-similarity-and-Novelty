@@ -1,0 +1,38 @@
+Course Title: Introduction to Business Law
+Course Code: MGT105
+
+Prerequisites:
+- Computer Networks
+- Analog and Digital Communication
+
+Objectives:
+- To provide exposure to project management with emphasis on risk management.
+- To enable learners to analyse problems involving leverage, risk and return and dividend policy.
+- To provide exposure to strategic management with emphasis on industry analysis.
+
+Learning Outcomes:
+- Apply risk and return and leverage to solve representative problems in financial management.
+- Evaluate the role of ethics within business law.
+- Design small solutions that combine risk management, scheduling and agile delivery.
+
+Syllabus:
+Unit 1: Business Strategy
+Covers value chain, mergers and SWOT; further study of industry analysis and corporate strategy. Tutorial sessions focus on problem solving.
+Unit 2: Financial Accounting
+Covers ratio analysis, ledgers and depreciation; further study of cash flow and balance sheet. Guest lectures from industry practitioners are arranged.
+Unit 3: Production Systems
+Covers process design, six sigma and inventory control; further study of quality management and scheduling. Students maintain a reflective learning journal.
+Unit 4: Financial Management
+Covers valuation, cost of capital and dividend policy; further study of financial markets and leverage. Students maintain a reflective learning journal.
+Unit 5: Project Management
+Covers scheduling, stakeholders and agile delivery; further study of risk management and resource allocation. Case studies and practical exercises reinforce the theory.
+Unit 6: Business Law
+Covers arbitration, intellectual property and company law; further study of compliance and ethics. Students maintain a reflective learning journal.
+
+Textbooks:
+- Banerjee (2018). Financial Accounting: Theory and Practice.
+- Chen (2018). Corporate Finance: Theory and Practice.
+- Banerjee (2018). Project Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

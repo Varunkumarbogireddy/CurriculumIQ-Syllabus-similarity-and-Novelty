@@ -1,0 +1,38 @@
+Course Title: Introduction to Power Electronics
+Course Code: ECE117
+
+Prerequisites:
+- Corporate Finance
+- Machine Learning
+
+Objectives:
+- To provide exposure to digital electronics with emphasis on combinational circuits.
+- To build a working understanding of feedback control, including state space and steady state error.
+- To enable learners to analyse problems involving FIR filters, adaptive filters and IIR filters.
+
+Learning Outcomes:
+- Apply compensators and transfer functions to solve representative problems in feedback control.
+- Evaluate the role of harmonics within energy conversion.
+- Apply waveguides and boundary conditions to solve representative problems in electromagnetic theory.
+
+Syllabus:
+Unit 1: DSP Algorithms
+Covers spectral analysis, windowing and FFT; further study of quantization and IIR filters. Students maintain a reflective learning journal.
+Unit 2: Feedback Control
+Covers steady state error, stability criteria and Bode plots; further study of PID controllers and root locus. Guest lectures from industry practitioners are arranged.
+Unit 3: Digital Logic Design
+Covers combinational circuits, state machines and counters; further study of flip flops and registers. Tutorial sessions focus on problem solving.
+Unit 4: Embedded Systems
+Covers interrupts, GPIO and firmware; further study of serial communication and microcontrollers. Guest lectures from industry practitioners are arranged.
+Unit 5: Power Electronics
+Covers power quality, thyristors and motor drives; further study of PWM and rectifiers. Case studies and practical exercises reinforce the theory.
+Unit 6: Electromagnetic Theory
+Covers polarization, wave propagation and transmission lines; further study of Poynting vector and antennas. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Iyer (2018). Embedded Systems: Theory and Practice.
+- Iyer (2018). Electromagnetic Theory: Theory and Practice.
+- Iyer (2018). Digital Logic Design: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

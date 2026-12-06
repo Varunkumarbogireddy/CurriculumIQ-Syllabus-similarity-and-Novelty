@@ -1,0 +1,36 @@
+Course Title: Principles of Feedback Control
+Course Code: ECE120
+
+Prerequisites:
+- Microcontroller Programming
+- Calculus
+
+Objectives:
+- To enable learners to analyse problems involving multiplexers, combinational circuits and counters.
+- To build a working understanding of vlsi design, including synthesis and standard cells.
+- To build a working understanding of dsp algorithms, including IIR filters and multirate processing.
+
+Learning Outcomes:
+- Evaluate the role of combinational circuits within digital electronics.
+- Design small solutions that combine MQTT, gateways and LoRa.
+- Apply Verilog and timing analysis to solve representative problems in vlsi design.
+
+Syllabus:
+Unit 1: Control Systems
+Covers compensators, root locus and steady state error; further study of stability criteria and state space. Tutorial sessions focus on problem solving.
+Unit 2: Digital Signal Processing
+Covers windowing, FFT and FIR filters; further study of spectral analysis and quantization. Students maintain a reflective learning journal.
+Unit 3: Digital Logic Design
+Covers registers, counters and Karnaugh maps; further study of state machines and multiplexers. Guest lectures from industry practitioners are arranged.
+Unit 4: Sensor Networks
+Covers MQTT, smart devices and gateways; further study of sensors and LoRa. Guest lectures from industry practitioners are arranged.
+Unit 5: VLSI Design
+Covers CMOS, standard cells and timing analysis; further study of synthesis and power dissipation. Students maintain a reflective learning journal.
+
+Textbooks:
+- Anderson (2018). VLSI Design: Theory and Practice.
+- Iyer (2018). Digital Logic Design: Theory and Practice.
+- Anderson (2018). Control Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

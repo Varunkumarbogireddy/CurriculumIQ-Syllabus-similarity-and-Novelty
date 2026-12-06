@@ -1,0 +1,36 @@
+Course Title: Introduction to Control Systems
+Course Code: ECE109
+
+Prerequisites:
+- Business Strategy
+- Computer Networks
+
+Objectives:
+- To build a working understanding of electronic devices, including transistors and oscillators.
+- To enable learners to analyse problems involving PID controllers, transfer functions and stability criteria.
+- To provide exposure to embedded systems with emphasis on firmware.
+
+Learning Outcomes:
+- Apply timers and sensor interfacing to solve representative problems in microcontroller programming.
+- Apply root locus and compensators to solve representative problems in feedback control.
+- Design small solutions that combine IIR filters, windowing and FIR filters.
+
+Syllabus:
+Unit 1: Digital Signal Processing
+Covers IIR filters, FFT and spectral analysis; further study of multirate processing and windowing. Case studies and practical exercises reinforce the theory.
+Unit 2: Control Systems
+Covers steady state error, transfer functions and compensators; further study of state space and stability criteria. Students maintain a reflective learning journal.
+Unit 3: Embedded Systems
+Covers firmware, RTOS and GPIO; further study of interrupts and serial communication. Students maintain a reflective learning journal.
+Unit 4: Analog Circuits
+Covers frequency response of amplifiers, biasing and transistors; further study of operational amplifiers and diodes. Tutorial sessions focus on problem solving.
+Unit 5: Digital Logic Design
+Covers combinational circuits, multiplexers and flip flops; further study of state machines and counters. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Anderson (2018). Control Systems: Theory and Practice.
+- Chen (2018). Digital Signal Processing: Theory and Practice.
+- Iyer (2018). Embedded Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

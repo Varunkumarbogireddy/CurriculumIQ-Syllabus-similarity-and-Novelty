@@ -1,0 +1,36 @@
+Course Title: Advanced Financial Management
+Course Code: MGT312
+
+Prerequisites:
+- Intelligent Systems
+- Data Management
+
+Objectives:
+- To provide exposure to cyber security with emphasis on access control.
+- To enable learners to analyse problems involving capital budgeting, valuation and cost of capital.
+- To enable learners to analyse problems involving mergers, competitive advantage and SWOT.
+
+Learning Outcomes:
+- Apply descriptive analytics and predictive modeling to solve representative problems in data driven decisions.
+- Apply working capital and dividend policy to solve representative problems in financial management.
+- Design small solutions that combine mergers, value chain and competitive advantage.
+
+Syllabus:
+Unit 1: Information Security
+Covers intrusion detection, malware and access control; further study of authentication and firewalls. Students maintain a reflective learning journal.
+Unit 2: Human Resource Management
+Covers compensation, training and team dynamics; further study of leadership and recruitment. Case studies and practical exercises reinforce the theory.
+Unit 3: Data Driven Decisions
+Covers forecasting, descriptive analytics and dashboards; further study of KPIs and data visualization. Students maintain a reflective learning journal.
+Unit 4: Corporate Finance
+Covers dividend policy, risk and return and working capital; further study of cost of capital and capital budgeting. Tutorial sessions focus on problem solving.
+Unit 5: Strategic Management
+Covers industry analysis, competitive advantage and innovation strategy; further study of mergers and corporate strategy. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Fischer (2018). Information Security: Theory and Practice.
+- Chen (2018). Corporate Finance: Theory and Practice.
+- Dasgupta (2018). Human Resource Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

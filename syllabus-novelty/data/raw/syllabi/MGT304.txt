@@ -1,0 +1,36 @@
+Course Title: Introduction to Real Analysis
+Course Code: MGT304
+
+Prerequisites:
+- Logistics
+- Electronic Devices
+
+Objectives:
+- To provide exposure to real analysis with emphasis on measure.
+- To enable learners to analyse problems involving cost of capital, valuation and risk and return.
+- To enable learners to analyse problems involving quality management, lean manufacturing and capacity planning.
+
+Learning Outcomes:
+- Apply capital budgeting and leverage to solve representative problems in corporate finance.
+- Apply capacity planning and process design to solve representative problems in production systems.
+- Design small solutions that combine forecasting, descriptive analytics and dashboards.
+
+Syllabus:
+Unit 1: Production Systems
+Covers lean manufacturing, quality management and scheduling; further study of inventory control and process design. Students maintain a reflective learning journal.
+Unit 2: Corporate Finance
+Covers financial markets, working capital and dividend policy; further study of risk and return and leverage. Students maintain a reflective learning journal.
+Unit 3: Business Analytics
+Covers forecasting, descriptive analytics and KPIs; further study of predictive modeling and data visualization. Students maintain a reflective learning journal.
+Unit 4: Mathematical Analysis
+Covers compactness, completeness and metric spaces; further study of uniform convergence and measure. Tutorial sessions focus on problem solving.
+Unit 5: Program Delivery
+Covers stakeholders, agile delivery and work breakdown structure; further study of resource allocation and scheduling. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Chen (2018). Corporate Finance: Theory and Practice.
+- Anderson (2018). Business Analytics: Theory and Practice.
+- Banerjee (2018). Project Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

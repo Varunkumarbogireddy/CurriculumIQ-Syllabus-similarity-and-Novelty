@@ -1,0 +1,36 @@
+Course Title: Principles of Data Management
+Course Code: CSE116
+
+Prerequisites:
+- Software Development Methods
+- Electromagnetic Theory
+
+Objectives:
+- To build a working understanding of intelligent systems, including constraint satisfaction and planning.
+- To enable learners to analyse problems involving indexing, query optimization and relational model.
+- To provide exposure to operating systems with emphasis on process scheduling.
+
+Learning Outcomes:
+- Apply classification and cross validation to solve representative problems in statistical learning.
+- Apply search strategies and logic to solve representative problems in artificial intelligence.
+- Evaluate the role of transactions within data management.
+
+Syllabus:
+Unit 1: Statistical Learning
+Covers decision trees, regression and feature engineering; further study of cross validation and classification. Case studies and practical exercises reinforce the theory.
+Unit 2: Database Systems
+Covers normalization, indexing and transactions; further study of ER diagrams and SQL. Case studies and practical exercises reinforce the theory.
+Unit 3: System Software
+Covers process scheduling, paging and deadlock; further study of file systems and threads. Guest lectures from industry practitioners are arranged.
+Unit 4: Artificial Intelligence
+Covers planning, reasoning and logic; further study of knowledge representation and agents. Case studies and practical exercises reinforce the theory.
+Unit 5: Compiler Design
+Covers lexical analysis, grammars and symbol tables; further study of code generation and intermediate code. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Chen (2018). Machine Learning: Theory and Practice.
+- Gupta (2018). Compiler Design: Theory and Practice.
+- Anderson (2018). Operating Systems: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

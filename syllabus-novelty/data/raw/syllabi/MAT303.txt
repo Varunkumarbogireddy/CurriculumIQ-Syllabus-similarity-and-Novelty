@@ -1,0 +1,36 @@
+Course Title: Principles of Combinatorics
+Course Code: MAT303
+
+Prerequisites:
+- Network Protocols
+- Marketing Management
+
+Objectives:
+- To enable learners to analyse problems involving RSA, quadratic residues and congruences.
+- To provide exposure to discrete mathematics with emphasis on relations.
+- To enable learners to analyse problems involving linear maps, rank and matrix decomposition.
+
+Learning Outcomes:
+- Apply metric spaces and sequences to solve representative problems in real analysis.
+- Design small solutions that combine sets, logic and induction.
+- Design small solutions that combine scaling, business models and venture capital.
+
+Syllabus:
+Unit 1: Entrepreneurship
+Covers founder skills, venture capital and scaling; further study of lean canvas and startup funding. Guest lectures from industry practitioners are arranged.
+Unit 2: Combinatorics
+Covers logic, relations and generating functions; further study of permutations and recurrences. Case studies and practical exercises reinforce the theory.
+Unit 3: Real Analysis
+Covers measure, sequences and metric spaces; further study of completeness and continuity proofs. Tutorial sessions focus on problem solving.
+Unit 4: Number Theory
+Covers congruences, primes and Euler function; further study of modular arithmetic and quadratic residues. Case studies and practical exercises reinforce the theory.
+Unit 5: Linear Algebra
+Covers eigenvalues, vector spaces and determinants; further study of rank and linear maps. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Jensen (2018). Entrepreneurship: Theory and Practice.
+- Anderson (2018). Number Theory: Theory and Practice.
+- Anderson (2018). Linear Algebra: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

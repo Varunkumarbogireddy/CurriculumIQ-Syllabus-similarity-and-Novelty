@@ -1,0 +1,36 @@
+Course Title: Introduction to Human Resource Management
+Course Code: MGT313
+
+Prerequisites:
+- Network Science
+- Language Processors
+
+Objectives:
+- To provide exposure to corporate governance with emphasis on ethics.
+- To build a working understanding of organizational behavior, including leadership and performance appraisal.
+- To build a working understanding of operations management, including scheduling and process design.
+
+Learning Outcomes:
+- Design small solutions that combine contracts, intellectual property and regulation.
+- Design small solutions that combine capacity planning, inventory control and six sigma.
+- Design small solutions that combine data visualization, customer analytics and descriptive analytics.
+
+Syllabus:
+Unit 1: Operations Management
+Covers capacity planning, quality management and lean manufacturing; further study of six sigma and inventory control. Tutorial sessions focus on problem solving.
+Unit 2: Business Law
+Covers arbitration, compliance and regulation; further study of contracts and ethics. Students maintain a reflective learning journal.
+Unit 3: Financial Management
+Covers cost of capital, capital budgeting and dividend policy; further study of financial markets and risk and return. Case studies and practical exercises reinforce the theory.
+Unit 4: Data Driven Decisions
+Covers data visualization, customer analytics and forecasting; further study of KPIs and predictive modeling. Case studies and practical exercises reinforce the theory.
+Unit 5: Organizational Behavior
+Covers motivation, organizational culture and recruitment; further study of training and performance appraisal. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Dasgupta (2018). Human Resource Management: Theory and Practice.
+- Gupta (2018). Operations Management: Theory and Practice.
+- Chen (2018). Corporate Finance: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

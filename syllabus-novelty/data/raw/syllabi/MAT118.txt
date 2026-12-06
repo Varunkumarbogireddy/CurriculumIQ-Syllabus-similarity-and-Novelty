@@ -1,0 +1,36 @@
+Course Title: Principles of Artificial Intelligence
+Course Code: MAT118
+
+Prerequisites:
+- Business Analytics
+- Combinatorics
+
+Objectives:
+- To build a working understanding of network science, including shortest paths and connectivity.
+- To provide exposure to matrix theory with emphasis on matrix decomposition.
+- To build a working understanding of cryptographic mathematics, including modular arithmetic and RSA.
+
+Learning Outcomes:
+- Apply error analysis and stability to solve representative problems in numerical methods.
+- Design small solutions that combine planning, constraint satisfaction and knowledge representation.
+- Apply modular arithmetic and factorization to solve representative problems in number theory.
+
+Syllabus:
+Unit 1: Network Science
+Covers random graphs, spanning trees and connectivity; further study of centrality and shortest paths. Students maintain a reflective learning journal.
+Unit 2: Numerical Methods
+Covers finite differences, error analysis and iterative solvers; further study of numerical integration and stability. Students maintain a reflective learning journal.
+Unit 3: Cryptographic Mathematics
+Covers factorization, congruences and quadratic residues; further study of Euler function and primes. Tutorial sessions focus on problem solving.
+Unit 4: Matrix Theory
+Covers vectors, orthogonality and determinants; further study of vector spaces and eigenvalues. Case studies and practical exercises reinforce the theory.
+Unit 5: Artificial Intelligence
+Covers reasoning, logic and agents; further study of search strategies and heuristics. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Jensen (2018). Artificial Intelligence: Theory and Practice.
+- Chen (2018). Graph Theory: Theory and Practice.
+- Iyer (2018). Numerical Methods: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

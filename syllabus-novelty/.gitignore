@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+models/bundle.joblib
+data/raw/syllabi/*.pdf
+data/raw/syllabi/*.docx
+data/processed/annotation_sheet.csv
+.DS_Store

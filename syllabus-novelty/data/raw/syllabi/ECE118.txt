@@ -1,0 +1,38 @@
+Course Title: Principles of Energy Conversion
+Course Code: ECE118
+
+Prerequisites:
+- Accounting Principles
+- Signal Analysis
+
+Objectives:
+- To build a working understanding of energy conversion, including harmonics and PWM.
+- To enable learners to analyse problems involving FIR filters, FFT and IIR filters.
+- To build a working understanding of control systems, including PID controllers and state space.
+
+Learning Outcomes:
+- Apply harmonics and motor drives to solve representative problems in energy conversion.
+- Design small solutions that combine telemetry, gateways and MQTT.
+- Evaluate the role of multirate processing within dsp algorithms.
+
+Syllabus:
+Unit 1: Sensor Networks
+Covers low power protocols, MQTT and telemetry; further study of smart devices and edge computing. Students maintain a reflective learning journal.
+Unit 2: Digital Electronics
+Covers Boolean algebra, state machines and registers; further study of counters and multiplexers. Tutorial sessions focus on problem solving.
+Unit 3: Wireless Networks
+Covers spectrum allocation, 5G and handoff; further study of propagation models and OFDM. Case studies and practical exercises reinforce the theory.
+Unit 4: Feedback Control
+Covers root locus, Bode plots and state space; further study of steady state error and stability criteria. Tutorial sessions focus on problem solving.
+Unit 5: Digital Signal Processing
+Covers IIR filters, adaptive filters and spectral analysis; further study of windowing and multirate processing. Tutorial sessions focus on problem solving.
+Unit 6: Energy Conversion
+Covers harmonics, thyristors and PWM; further study of inverters and rectifiers. Students maintain a reflective learning journal.
+
+Textbooks:
+- Anderson (2018). Control Systems: Theory and Practice.
+- Chen (2018). Digital Signal Processing: Theory and Practice.
+- Evans (2018). Power Electronics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

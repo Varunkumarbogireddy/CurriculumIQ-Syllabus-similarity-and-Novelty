@@ -1,0 +1,34 @@
+Course Title: Advanced Algebraic Structures
+Course Code: MAT302
+
+Prerequisites:
+- Electronic Devices
+- Algebraic Structures
+
+Objectives:
+- To build a working understanding of optimization, including sensitivity analysis and convexity.
+- To provide exposure to algebraic structures with emphasis on Galois theory.
+- To build a working understanding of calculus, including multivariable functions and partial derivatives.
+
+Learning Outcomes:
+- Design small solutions that combine Galois theory, groups and homomorphisms.
+- Apply continuity and multivariable functions to solve representative problems in differential and integral calculus.
+- Evaluate the role of sensitivity analysis within operations research.
+
+Syllabus:
+Unit 1: Algebraic Structures
+Covers rings, modules and homomorphisms; further study of groups and fields. Tutorial sessions focus on problem solving.
+Unit 2: Network Science
+Covers centrality, connectivity and matching; further study of coloring and shortest paths. Students maintain a reflective learning journal.
+Unit 3: Operations Research
+Covers integer programming, Lagrange multipliers and convexity; further study of simplex and linear programming. Case studies and practical exercises reinforce the theory.
+Unit 4: Differential and Integral Calculus
+Covers limits, continuity and derivatives; further study of integration and multivariable functions. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Hoffman (2018). Calculus: Theory and Practice.
+- Banerjee (2018). Abstract Algebra: Theory and Practice.
+- Chen (2018). Graph Theory: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

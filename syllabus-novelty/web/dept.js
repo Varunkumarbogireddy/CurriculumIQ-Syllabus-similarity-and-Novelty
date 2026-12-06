@@ -1,0 +1,2 @@
+function deptBars(){const m={};R.rows.slice(0,15).forEach(r=>m[r.o.dept]=(m[r.o.dept]||0)+r.sim);const e=Object.entries(m).sort((a,b)=>b[1]-a[1]),mx=e[0][1];
+ return`<h3 style="margin-top:18px;text-align:left">Where the overlap comes from</h3>`+e.map(([d,v])=>`<div class="cb"><div class="n" style="width:60px;text-align:left">${d}</div><div class="t"><i style="left:0;width:${v/mx*100}%;background:linear-gradient(90deg,#4F46E5,#7C3AED)"></i></div></div>`).join("")+`<small>Share of the 15 closest matches by department</small>`}

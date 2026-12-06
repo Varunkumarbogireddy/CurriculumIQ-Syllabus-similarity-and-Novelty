@@ -1,0 +1,36 @@
+Course Title: Fundamentals of Accounting Principles
+Course Code: MGT115
+
+Prerequisites:
+- Analog Circuits
+- Communication Systems
+
+Objectives:
+- To build a working understanding of production systems, including forecasting and process design.
+- To enable learners to analyse problems involving recruitment, training and performance appraisal.
+- To enable learners to analyse problems involving positioning, segmentation and market research.
+
+Learning Outcomes:
+- Evaluate the role of segmentation within consumer marketing.
+- Design small solutions that combine six sigma, scheduling and quality management.
+- Evaluate the role of innovation strategy within business strategy.
+
+Syllabus:
+Unit 1: Operations Management
+Covers scheduling, quality management and capacity planning; further study of six sigma and lean manufacturing. Students maintain a reflective learning journal.
+Unit 2: Accounting Principles
+Covers ledgers, auditing basics and journal entries; further study of ratio analysis and cash flow. Guest lectures from industry practitioners are arranged.
+Unit 3: Human Resource Management
+Covers recruitment, training and organizational culture; further study of team dynamics and motivation. Students maintain a reflective learning journal.
+Unit 4: Strategic Management
+Covers innovation strategy, mergers and strategic planning; further study of value chain and industry analysis. Case studies and practical exercises reinforce the theory.
+Unit 5: Consumer Marketing
+Covers consumer behavior, segmentation and distribution channels; further study of branding and market research. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Banerjee (2018). Financial Accounting: Theory and Practice.
+- Chen (2018). Strategic Management: Theory and Practice.
+- Dasgupta (2018). Marketing Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

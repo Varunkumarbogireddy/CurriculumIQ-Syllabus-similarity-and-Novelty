@@ -1,0 +1,36 @@
+Course Title: Fundamentals of Electromagnetic Theory
+Course Code: ECE317
+
+Prerequisites:
+- Financial Accounting
+- System Software
+
+Objectives:
+- To enable learners to analyse problems involving Z transform, convolution and frequency response.
+- To provide exposure to wireless networks with emphasis on cellular systems.
+- To build a working understanding of fields and waves, including antennas and transmission lines.
+
+Learning Outcomes:
+- Evaluate the role of waveguides within fields and waves.
+- Evaluate the role of Z transform within signals and systems.
+- Evaluate the role of feedback within electronic devices.
+
+Syllabus:
+Unit 1: Electromagnetic Theory
+Covers Poynting vector, polarization and transmission lines; further study of antennas and boundary conditions. Guest lectures from industry practitioners are arranged.
+Unit 2: Power Electronics
+Covers motor drives, rectifiers and converters; further study of inverters and power quality. Guest lectures from industry practitioners are arranged.
+Unit 3: Wireless Networks
+Covers spectrum allocation, OFDM and propagation models; further study of 5G and MIMO. Tutorial sessions focus on problem solving.
+Unit 4: Analog Circuits
+Covers diodes, operational amplifiers and oscillators; further study of transistors and biasing. Case studies and practical exercises reinforce the theory.
+Unit 5: Signals and Systems
+Covers Z transform, LTI systems and filters; further study of frequency response and Laplace analysis. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Anderson (2018). Signals and Systems: Theory and Practice.
+- Dasgupta (2018). Analog Circuits: Theory and Practice.
+- Hoffman (2018). Wireless Networks: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

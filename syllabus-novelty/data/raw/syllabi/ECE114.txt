@@ -1,0 +1,36 @@
+Course Title: Advanced Power Electronics
+Course Code: ECE114
+
+Prerequisites:
+- Computer Graphics
+- Logistics
+
+Objectives:
+- To build a working understanding of energy conversion, including thyristors and harmonics.
+- To build a working understanding of digital signal processing, including FFT and multirate processing.
+- To build a working understanding of analog and digital communication, including multiplexing and AM FM.
+
+Learning Outcomes:
+- Design small solutions that combine harmonics, converters and PWM.
+- Design small solutions that combine spectral analysis, windowing and FIR filters.
+- Apply frequency response and Z transform to solve representative problems in signal analysis.
+
+Syllabus:
+Unit 1: Power Electronics
+Covers motor drives, converters and power quality; further study of thyristors and rectifiers. Tutorial sessions focus on problem solving.
+Unit 2: Microcontroller Programming
+Covers firmware, sensor interfacing and GPIO; further study of timers and interrupts. Tutorial sessions focus on problem solving.
+Unit 3: Communication Systems
+Covers noise, channel capacity and multiplexing; further study of PCM and modulation. Guest lectures from industry practitioners are arranged.
+Unit 4: DSP Algorithms
+Covers multirate processing, windowing and adaptive filters; further study of IIR filters and FFT. Case studies and practical exercises reinforce the theory.
+Unit 5: Signals and Systems
+Covers convolution, Z transform and frequency response; further study of sampling and filters. Tutorial sessions focus on problem solving.
+
+Textbooks:
+- Anderson (2018). Signals and Systems: Theory and Practice.
+- Iyer (2018). Embedded Systems: Theory and Practice.
+- Evans (2018). Power Electronics: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

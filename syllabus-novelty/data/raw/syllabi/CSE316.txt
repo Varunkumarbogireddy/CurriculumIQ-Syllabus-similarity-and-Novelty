@@ -1,0 +1,36 @@
+Course Title: Applied Language Processors
+Course Code: CSE316
+
+Prerequisites:
+- Corporate Finance
+- Differential and Integral Calculus
+
+Objectives:
+- To provide exposure to language processors with emphasis on lexical analysis.
+- To enable learners to analyse problems involving heuristics, constraint satisfaction and reasoning.
+- To enable learners to analyse problems involving indexing, SQL and transactions.
+
+Learning Outcomes:
+- Design small solutions that combine indexing, relational model and SQL.
+- Apply feature engineering and cross validation to solve representative problems in statistical learning.
+- Evaluate the role of intermediate code within compiler design.
+
+Syllabus:
+Unit 1: Machine Learning
+Covers classification, overfitting and cross validation; further study of decision trees and feature engineering. Tutorial sessions focus on problem solving.
+Unit 2: Database Systems
+Covers concurrency control, relational model and transactions; further study of ER diagrams and query optimization. Students maintain a reflective learning journal.
+Unit 3: Digital Signal Processing
+Covers adaptive filters, spectral analysis and multirate processing; further study of FIR filters and windowing. Case studies and practical exercises reinforce the theory.
+Unit 4: Intelligent Systems
+Covers heuristics, reasoning and constraint satisfaction; further study of logic and search strategies. Guest lectures from industry practitioners are arranged.
+Unit 5: Compiler Design
+Covers optimization passes, grammars and syntax trees; further study of symbol tables and code generation. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Dasgupta (2018). Database Systems: Theory and Practice.
+- Gupta (2018). Compiler Design: Theory and Practice.
+- Chen (2018). Digital Signal Processing: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

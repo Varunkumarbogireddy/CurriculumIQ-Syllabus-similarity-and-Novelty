@@ -1,0 +1,38 @@
+Course Title: Introduction to Mathematical Analysis
+Course Code: MGT332
+
+Prerequisites:
+- Mathematical Analysis
+- Network Science
+
+Objectives:
+- To build a working understanding of logistics, including demand planning and vendor selection.
+- To provide exposure to business law with emphasis on ethics.
+- To build a working understanding of real analysis, including continuity proofs and measure.
+
+Learning Outcomes:
+- Evaluate the role of forecasting within production systems.
+- Design small solutions that combine sequences, metric spaces and measure.
+- Evaluate the role of data visualization within business analytics.
+
+Syllabus:
+Unit 1: Accounting Principles
+Covers depreciation, ratio analysis and ledgers; further study of cash flow and balance sheet. Guest lectures from industry practitioners are arranged.
+Unit 2: Supply Chain Management
+Covers bullwhip effect, vendor selection and procurement; further study of distribution networks and demand planning. Guest lectures from industry practitioners are arranged.
+Unit 3: Data Driven Decisions
+Covers descriptive analytics, A/B testing and forecasting; further study of predictive modeling and customer analytics. Tutorial sessions focus on problem solving.
+Unit 4: Corporate Governance
+Covers compliance, arbitration and company law; further study of regulation and intellectual property. Students maintain a reflective learning journal.
+Unit 5: Real Analysis
+Covers metric spaces, Riemann integral and completeness; further study of compactness and uniform convergence. Tutorial sessions focus on problem solving.
+Unit 6: Operations Management
+Covers six sigma, forecasting and scheduling; further study of quality management and capacity planning. Guest lectures from industry practitioners are arranged.
+
+Textbooks:
+- Hoffman (2018). Business Law: Theory and Practice.
+- Anderson (2018). Business Analytics: Theory and Practice.
+- Banerjee (2018). Financial Accounting: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

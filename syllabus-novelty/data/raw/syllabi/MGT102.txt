@@ -1,0 +1,38 @@
+Course Title: Fundamentals of Logistics
+Course Code: MGT102
+
+Prerequisites:
+- Intelligent Systems
+- Cloud Computing
+
+Objectives:
+- To enable learners to analyse problems involving income statement, journal entries and depreciation.
+- To enable learners to analyse problems involving segmentation, consumer behavior and distribution channels.
+- To enable learners to analyse problems involving startup funding, lean canvas and founder skills.
+
+Learning Outcomes:
+- Design small solutions that combine segmentation, positioning and market research.
+- Evaluate the role of scaling within entrepreneurship.
+- Evaluate the role of tariffs within global trade.
+
+Syllabus:
+Unit 1: International Business
+Covers trade policy, cross border strategy and exchange rates; further study of cultural differences and foreign investment. Students maintain a reflective learning journal.
+Unit 2: Accounting Principles
+Covers balance sheet, ratio analysis and depreciation; further study of auditing basics and income statement. Tutorial sessions focus on problem solving.
+Unit 3: Marketing Management
+Covers positioning, market research and consumer behavior; further study of advertising and distribution channels. Students maintain a reflective learning journal.
+Unit 4: Venture Creation
+Covers lean canvas, scaling and startup funding; further study of market validation and pitching. Case studies and practical exercises reinforce the theory.
+Unit 5: Supply Chain Management
+Covers procurement, bullwhip effect and demand planning; further study of vendor selection and transportation. Case studies and practical exercises reinforce the theory.
+Unit 6: Corporate Governance
+Covers contracts, regulation and intellectual property; further study of ethics and compliance. Students maintain a reflective learning journal.
+
+Textbooks:
+- Hoffman (2018). Business Law: Theory and Practice.
+- Banerjee (2018). Financial Accounting: Theory and Practice.
+- Dasgupta (2018). Marketing Management: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.

@@ -1,0 +1,36 @@
+Course Title: Principles of Wireless Networks
+Course Code: ECE129
+
+Prerequisites:
+- Software Development Methods
+- Mathematical Analysis
+
+Objectives:
+- To provide exposure to digital logic design with emphasis on state machines.
+- To provide exposure to feedback control with emphasis on transfer functions.
+- To provide exposure to mobile communication with emphasis on 5G.
+
+Learning Outcomes:
+- Apply multiplexing and error coding to solve representative problems in analog and digital communication.
+- Design small solutions that combine boundary conditions, polarization and wave propagation.
+- Evaluate the role of propagation models within wireless networks.
+
+Syllabus:
+Unit 1: Mobile Communication
+Covers OFDM, cellular systems and 5G; further study of propagation models and MIMO. Guest lectures from industry practitioners are arranged.
+Unit 2: Digital Electronics
+Covers Karnaugh maps, combinational circuits and Boolean algebra; further study of registers and flip flops. Guest lectures from industry practitioners are arranged.
+Unit 3: Communication Systems
+Covers modulation, error coding and multiplexing; further study of PCM and noise. Students maintain a reflective learning journal.
+Unit 4: Feedback Control
+Covers compensators, Bode plots and transfer functions; further study of state space and root locus. Students maintain a reflective learning journal.
+Unit 5: Fields and Waves
+Covers wave propagation, Maxwell equations and polarization; further study of Poynting vector and antennas. Case studies and practical exercises reinforce the theory.
+
+Textbooks:
+- Anderson (2018). Control Systems: Theory and Practice.
+- Jensen (2018). Communication Systems: Theory and Practice.
+- Hoffman (2018). Wireless Networks: Theory and Practice.
+
+Assessment:
+Continuous assessment 30%, mid-term 20%, end-term 50%.
